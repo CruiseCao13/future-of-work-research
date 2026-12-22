@@ -84,12 +84,22 @@ if (Sys.getenv("RIGHTS_RAW_CHECK") == "1") {
     index <- subset(first_day,!(name %in% names(mixed)[mixed]))
     index <- index[!duplicated(index$name),]
     for (i in which(broad$fy == year)) {
-      chosen <- index[as.integer(index$name %in% prior) == broad$seen[i],]
+      present <- index$name %in% prior
+      if (broad$lookback[i] == "rolling365") {
+        history <- split(single$day,single$name)
+        present <- mapply(function(k,d) any(history[[k]] < d & history[[k]] >= d-365),
+                          index$name,index$day)
+      }
+      chosen <- index[as.integer(present) == broad$seen[i],]
       key <- broad$match[i]
       days <- split(raw$day,raw[[key]])
       wins <- mapply(function(k,d) any(days[[k]] > d & days[[k]] <= d + 730),
                      chosen[[key]],chosen$day)
       same(sum(wins),broad$expanded_repeat[i])
+      single_days <- split(single$day,single$name)
+      core <- mapply(function(k,d) any(single_days[[k]] > d & single_days[[k]] <= d + 730),
+                     chosen$name,chosen$day)
+      same(sum(core),sensitivity$any_repeat[i])
       same(nrow(chosen),broad$labels[i])
     }
   }

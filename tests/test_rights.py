@@ -94,3 +94,14 @@ def test_roll_forward_counts():
     assert (d.any_repeat + d.neither == d.labels).all()
     x = d.query("fy==2023 & prior_fys==1 & seen==0 & excluded_days==0 & to_day==730").iloc[0]
     assert x.labels == 760 and x.any_repeat == 283
+
+
+def test_horizon_definition_reverses_expanded_majority():
+    d = pd.read_csv(INPUT / "rights_followup.csv")
+    rows = d.query("fy==2023 and seen==0 and match=='name'").set_index("lookback")
+    assert rows.loc["rolling365", "labels"] == 862
+    assert rows.loc["rolling365", "expanded_repeat"] == 463
+    assert rows.loc["fiscal", "expanded_repeat"] * 2 < rows.loc["fiscal", "labels"]
+    single = repeat(pd.read_csv(INPUT / "opportunity_tenders.csv"), rolling=True)
+    z = single.query("fy==2023 and seen==0 and excluded_days==0 and to_day==730").iloc[0]
+    assert z.any_repeat == 363 and z.labels == 862

@@ -5,7 +5,7 @@ from itertools import product
 import pandas as pd
 
 
-def repeat(raw):
+def repeat(raw, rolling=False):
     if raw.tender.duplicated().any():
         raise ValueError("Need distinct tenders")
     d = raw.loc[raw.vendor.fillna("").ne("")].copy()
@@ -27,8 +27,12 @@ def repeat(raw):
             d[["vendor", "buyer", "date"]], on="vendor", suffixes=("_index", "")
         )
         observed["lag"] = (observed.date - observed.date_index).dt.days
-        for lookback in range(1, fy - 2021 + 1):
+        for lookback in [0] if rolling else range(1, fy - 2021 + 1):
             previous = d.loc[d.fy.between(fy - lookback, fy - 1), "vendor"]
+            if rolling:
+                last = d[d.fy.lt(fy)].groupby("vendor").date.max()
+                delta = (start.date - start.vendor.map(last)).dt.days
+                previous = start.loc[delta.between(1, 365), "vendor"]
             for seen, (delay, days) in product([False, True], [(0, 365), (0, 730), (30, 730)]):
                 group = unique.loc[unique.vendor.isin(previous).eq(seen), "vendor"]
                 excluded = start.loc[
@@ -82,14 +86,16 @@ def run():
     raw = pd.read_csv("data/snapshots/opportunity_tenders.csv", keep_default_na=False)
     table = repeat(raw)
     narrow = table.query("prior_fys==1 and excluded_days==0 and to_day==730")
+    rolling = repeat(raw, rolling=True).query("excluded_days==0 and to_day==730")
+    narrow = pd.concat([narrow.assign(lookback="fiscal"), rolling.assign(lookback="rolling365")])
     broad = pd.read_csv("data/snapshots/rights_followup.csv")
     check = broad.merge(
-        narrow[["fy", "seen", "labels", "any_repeat"]],
-        on=["fy", "seen", "labels"],
+        narrow[["fy", "lookback", "seen", "labels", "any_repeat"]],
+        on=["fy", "lookback", "seen", "labels"],
         how="left",
         validate="many_to_one",
     )
-    if len(check) != 8 or not check.expanded_repeat.between(check.any_repeat, check.labels).all():
+    if len(check) != 12 or not check.expanded_repeat.between(check.any_repeat, check.labels).all():
         raise ValueError("Expanded follow-up does not nest the primary counts")
     check["expanded_pct"] = check.expanded_repeat * 100 / check.labels
     check["additional"] = check.expanded_repeat - check.any_repeat

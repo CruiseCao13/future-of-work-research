@@ -30,14 +30,21 @@ def examine(path):
         first = first.loc[first.groupby("name").agency.transform("nunique").eq(1)]
         first = first.drop_duplicates("name").copy()
         first["seen"] = first.name.isin(single.loc[single.fy.eq(year - 1), "name"]).astype(int)
+        last = single[single.fy.lt(year)].groupby("name").day.max()
+        first["rolling"] = (first.day - first.name.map(last)).dt.days.between(1, 365).astype(int)
         for key in ["name", "compact"]:
             a = first[["name", "compact", "day", "seen"]].merge(
                 d[[key, "day"]], on=key, suffixes=("_index", "")
             )
             repeat = a.loc[(a.day - a.day_index).dt.days.between(1, 730), "name"]
             for seen, g in first.groupby("seen"):
-                rows.append((year, seen, key, len(g), g.name.isin(repeat).sum()))
-    return pd.DataFrame(rows, columns=["fy", "seen", "match", "labels", "expanded_repeat"])
+                rows.append((year, "fiscal", seen, key, len(g), g.name.isin(repeat).sum()))
+            if key == "name":
+                for seen, g in first.groupby("rolling"):
+                    rows.append((year, "rolling365", seen, key, len(g), g.name.isin(repeat).sum()))
+    return pd.DataFrame(
+        rows, columns=["fy", "lookback", "seen", "match", "labels", "expanded_repeat"]
+    )
 
 
 if __name__ == "__main__":
