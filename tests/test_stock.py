@@ -74,3 +74,19 @@ def test_cost_service_and_segment_reconciliation():
     sensitivity = pd.read_csv("tables/stock_contrasts.csv").set_index("policy")
     assert sensitivity.passes.lt(sensitivity.cases).all()
     assert sensitivity.loc["weekly", "premium_at_parity"] == pytest.approx(0.231165, abs=1e-6)
+
+
+def test_reviewer_challenges():
+    import pandas as pd
+
+    c = pd.read_csv("tables/stock_concentration.csv")
+    assert list(c.parts) == [2694, 2667, 2694]
+    assert list(c.cost_delta > 0) == [False, True, True]
+    assert (c.fill_change > 0).all()
+    assert abs(c.zero_mae.iloc[0] - 49353 / 280176) < 1e-6
+    a = pd.read_csv("tables/stock_challenge.csv")
+    assert a.groupby("last").requests.nunique().eq(1).all()
+    assert (
+        a.query("last==311 and policy=='weekly'").cost.item()
+        < a.query("last==311 and policy=='periodic'").cost.item()
+    )

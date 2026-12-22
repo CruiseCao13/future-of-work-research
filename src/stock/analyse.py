@@ -339,7 +339,32 @@ def run():
                     orders=window.orders.sum(),
                 )
             )
+    # Review sensitivity. Only training measurements choose dropped or capped parts.
+    spend = x[:TRAIN].sum(axis=0) * value
+    all_parts = np.ones(len(value), dtype=bool)
+    concentrations = []
+    for frame, keep, price in [
+        ("all", all_parts, value),
+        ("exclude top spend", spend <= np.quantile(spend, 0.99), value),
+        ("cap unit value", all_parts, np.minimum(value, np.quantile(value, 0.95))),
+    ]:
+        contrast = {}
+        for pol in ("periodic", "weekly"):
+            _, by_part = play(x, price, pred, pol, CASES[0])
+            contrast[pol] = by_part[keep].sum(axis=0)
+        base, test = contrast.values()
+        concentrations.append(
+            dict(
+                frame=frame,
+                parts=keep.sum(),
+                requests=base[0],
+                cost_delta=test[2] - base[2],
+                fill_change=(base[1] - test[1]) / base[0],
+                zero_mae=base[0] / keep.sum() / (END - SCORE),
+            )
+        )
     for name, rows in [
+        ("concentration", concentrations),
         ("challenge", audit),
         ("results", results),
         ("feedback", feedback),

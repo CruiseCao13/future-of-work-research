@@ -120,3 +120,9 @@ Rscript --vanilla src/stock/verify.R
 ```
 
 The independent R implementation uses a dated order ledger and checks all cost components, immediate fill and warning counts over 64 policy cases and four feedback runs. It also reconstructs the seven parity points from the central paths. Absolute tolerance is 0.000001 against six-decimal outputs. This verifies arithmetic under specified assumptions. It supplies no external validation of the cost inputs.
+
+### Does the cost advantage travel across parts?
+
+**Withdraw any general claim that more frequent review is cheaper.** The [concentration stress](../tables/stock_concentration.csv) removes 27 parts above the 99th percentile of training request value. Weekly review then costs **510.11 more** than periodic, reversing the original 484.52 advantage. Capping unit value at the training 95th percentile instead costs 492.10 more. Fill still increases about 12 percentage points. Prices affect the objective even if order timing is unchanged. These are retrospective sensitivity checks without a new holdout.
+
+An always-zero forecast achieves absolute error of 49,353 ÷ 280,176 = 0.1762, below all tabulated forecasts. A zero-stock target starting empty would fill no requests from stock. This is why forecast error alone fails as a purchasing objective. Before testing any live process, verify the value basis, unusual orders and emergency costs with the authorised decision owner.

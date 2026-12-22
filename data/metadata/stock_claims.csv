@@ -8,3 +8,4 @@ STK-C6,EXP-044,Weekly cost difference concentrates in class A,STK-1;STK-2;STK-3;
 STK-C7,EXP-044,Croston fill difference changes sign,STK-1;STK-2;STK-3;STK-4;STK-5;STK-6;STK-D;STK-M,CIRRELT equations 3–5 and separate test halves,tables/stock_stability.csv weekly versus croston
 STK-C8,EXP-044,Omitting simulated urgent purchases can improve MAE and reduce fill,STK-1;STK-2;STK-3;STK-4;STK-5;STK-6;STK-D,Post-hoc diagnostic for mean policies,tables/stock_feedback.csv versus central rows of tables/stock_results.csv
 STK-C9,EXP-044,Partial boundary and alternative safety margins affect the size of the apparent gain,STK-1;STK-2;STK-3;STK-4;STK-5;STK-6;STK-D,Masked weeks 209 to 311 or 312,stock_challenge.csv unchanged costs and alternate multipliers
+STK-C10,EXP-044,Training value concentration reverses the aggregate cost contrast,STK-1;STK-2;STK-3;STK-4;STK-5;STK-6;STK-D,Central policies over shifted bins 209 to 312,stock_concentration.csv cap or exclude by training measures
