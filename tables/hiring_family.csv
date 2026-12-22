@@ -1,0 +1,60 @@
+sample,ads,employers,largest,largest_ads,top_share_pct,hhi,sg_only,candidate_or_minimum,degree_mentions,experience_mentions,salary,annual_base,filtered_ai,python_and_sql,Python,SQL,R,C++,Java,Go,AI,ML,AWS,Docker
+Unclassified,301,63,Centre for Strategic Infocomm Technologies,42,13.95,0.05725,209,210,42,109,8,3,124,13,56,31,0,28,23,14,146,23,17,6
+Software development,110,25,Centre for Strategic Infocomm Technologies,28,25.45,0.11818,76,87,32,45,3,2,58,5,47,16,0,29,50,19,62,11,18,23
+Sales,85,32,Stripe,20,23.53,0.08817,74,61,8,41,2,0,47,0,0,4,0,0,0,0,49,9,1,0
+Product management,70,12,OKX,40,57.14,0.36571,45,64,14,33,1,0,26,6,6,18,0,0,0,0,34,10,0,0
+Cloud and systems,33,12,Centre for Strategic Infocomm Technologies,16,48.48,0.26354,27,13,5,6,1,0,17,1,26,1,1,1,4,7,17,5,13,7
+Solutions architecture,32,9,MongoDB,9,28.12,0.18555,26,15,1,13,0,0,25,11,13,12,0,7,10,2,25,13,16,2
+Compliance,23,9,OKX,6,26.09,0.16824,15,22,2,14,2,1,11,0,0,0,0,0,0,0,14,3,1,0
+Quantitative research,20,8,Squarepoint Capital,8,40.0,0.225,5,15,7,1,0,0,4,1,18,1,1,17,8,0,4,7,0,0
+AI and machine learning,17,10,Temus,5,29.41,0.14879,12,6,0,4,0,0,14,4,12,4,0,2,5,1,14,15,7,8
+Trading,17,9,Graviton Research Capital LLP,3,17.65,0.13495,11,10,5,6,0,0,1,5,14,5,1,5,1,0,2,3,0,0
+Client engineering,16,12,Binance,2,12.5,0.09375,12,11,0,6,0,0,12,0,6,0,0,0,5,2,13,4,7,2
+Data science,16,7,GoTo Group,7,43.75,0.25781,13,7,6,5,0,0,9,6,14,6,1,2,1,0,9,13,5,0
+Design,13,5,OKX,7,53.85,0.36095,9,11,1,4,0,0,6,0,0,0,0,0,0,0,7,0,0,0
+Marketing,13,12,Stripe,2,15.38,0.08876,11,11,3,5,1,0,6,0,0,1,0,0,0,0,7,0,0,0
+Data analysis,12,9,Binance,4,33.33,0.16667,6,10,5,4,1,1,7,9,9,11,5,1,1,0,8,2,0,0
+Data engineering,12,5,Centre for Strategic Infocomm Technologies,6,50.0,0.33333,10,8,3,6,0,0,6,6,7,6,0,2,7,1,6,2,3,2
+Human resources,12,9,Binance,4,33.33,0.16667,5,10,2,7,0,0,3,0,0,0,0,0,0,0,7,0,0,0
+Network and facilities,12,6,Jane Street,5,41.67,0.25,10,10,2,8,0,0,3,0,4,0,0,0,0,1,3,3,1,0
+Consulting,11,5,Capco,4,36.36,0.2562,6,7,0,3,0,0,8,1,1,4,1,0,0,0,8,1,0,0
+Recruitment,11,7,NetEase Games,4,36.36,0.20661,7,9,1,3,1,1,6,0,1,0,0,1,0,0,6,0,0,0
+Reliability,11,7,Centre for Strategic Infocomm Technologies,3,27.27,0.17355,9,7,4,3,0,0,4,3,8,4,0,2,2,2,4,3,1,0
+Account management,10,8,Ogilvy,2,20.0,0.14,8,8,2,3,0,0,2,1,1,1,0,0,0,0,2,0,1,0
+Legal,10,8,Binance,3,30.0,0.16,5,7,0,5,0,0,5,0,0,0,0,0,0,0,8,0,1,0
+Security engineering,9,5,Binance,3,33.33,0.23457,6,8,1,3,0,0,3,0,5,0,0,0,1,3,4,0,2,1
+Architecture,8,3,Binance,5,62.5,0.46875,4,7,5,3,0,0,4,0,5,0,0,1,4,4,8,0,2,2
+Strategy,8,6,Stripe,3,37.5,0.21875,6,5,0,3,0,0,6,3,3,3,2,0,0,0,7,1,0,0
+Biotechnology,7,1,GenScript,7,100.0,1.0,7,3,3,0,0,0,2,0,0,0,0,0,0,0,2,0,0,0
+Communications,7,6,Centre for Strategic Infocomm Technologies,2,28.57,0.18367,7,6,2,5,0,0,3,0,0,0,0,0,0,0,3,0,0,0
+Hardware,7,1,"Ambiq Micro, Inc.",7,100.0,1.0,7,4,2,2,0,0,7,0,4,0,0,1,0,0,7,0,0,0
+Project management,7,7,Binance,1,14.29,0.14286,5,4,0,3,0,0,3,0,0,0,0,0,0,0,4,1,0,0
+Quantitative development,7,4,Squarepoint Capital,3,42.86,0.30612,3,6,1,1,0,0,1,0,6,0,0,6,0,0,1,3,0,1
+Business development,6,5,Binance,2,33.33,0.22222,3,4,0,2,0,0,2,0,0,0,0,0,0,0,4,0,0,0
+Customer support,6,5,Lalamove,2,33.33,0.22222,5,2,0,2,0,0,1,1,1,2,0,0,0,0,1,0,0,0
+Engineering management,6,2,OKX,4,66.67,0.55556,5,6,2,5,0,0,6,0,0,0,0,0,1,0,6,0,0,0
+Teaching,6,1,General Assembly,6,100.0,1.0,6,0,0,0,0,0,2,4,4,4,0,0,0,0,2,2,0,0
+Administration,5,4,Schonfeld,2,40.0,0.28,2,4,1,1,0,0,2,0,0,0,0,0,0,0,2,0,0,0
+Business analysis,5,2,Temus,4,80.0,0.68,5,4,0,2,0,0,4,0,0,2,0,0,0,0,4,0,0,0
+Deployment engineering,5,4,Temus,2,40.0,0.28,4,4,0,0,0,0,5,3,4,3,0,0,1,1,5,1,2,0
+Programme management,5,3,Airbnb,2,40.0,0.36,3,3,1,0,0,0,2,0,0,0,0,0,0,0,2,0,1,0
+Audit,4,3,Binance,2,50.0,0.375,1,3,0,3,0,0,1,0,0,0,0,0,0,0,2,0,0,0
+Industrial engineering,4,3,Firmus Technologies,2,50.0,0.375,3,3,2,2,0,0,3,0,1,0,0,0,0,0,3,1,0,0
+Investment research,4,3,Point72,2,50.0,0.375,2,2,0,1,0,0,0,0,2,0,0,0,0,0,1,0,0,0
+Procurement,4,4,AirTrunk,1,25.0,0.25,2,4,0,2,0,0,1,0,0,1,0,0,0,0,1,0,0,0
+Economics,3,2,Point72,2,66.67,0.55556,3,1,1,0,0,0,3,1,1,1,1,0,0,0,3,1,0,0
+Risk analysis,3,2,Adyen,2,66.67,0.55556,2,3,0,2,0,0,0,1,1,1,0,0,0,0,1,0,0,0
+Risk management,3,3,Graviton Research Capital LLP,1,33.33,0.33333,3,3,1,2,0,0,1,1,2,1,0,1,0,0,1,0,0,0
+Technical operations,3,3,Binance,1,33.33,0.33333,0,2,0,1,0,0,1,0,1,0,0,0,0,0,1,0,1,0
+Technology consulting,3,2,Capco,2,66.67,0.55556,3,2,1,2,1,0,1,0,0,1,0,0,0,0,1,1,1,0
+Algorithm engineering,2,2,Binance,1,50.0,0.5,1,1,0,0,0,0,1,0,1,0,0,1,1,0,1,2,0,0
+Financial control,2,2,Reolink,1,50.0,0.5,2,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Operations analysis,2,2,Binance,1,50.0,0.5,1,2,0,2,0,0,0,1,1,1,0,0,0,0,1,0,0,0
+Quality engineering,2,2,Riot Games,1,50.0,0.5,2,2,0,1,0,0,1,0,1,0,0,0,1,0,1,0,0,1
+Content,1,1,Binance,1,100.0,1.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Database administration,1,1,OKX,1,100.0,1.0,1,1,1,1,0,0,0,1,1,1,0,0,0,0,0,0,1,0
+Engineering research,1,1,Jump Trading,1,100.0,1.0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0,0
+Logistics analysis,1,1,Jump Trading,1,100.0,1.0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0
+Product analysis,1,1,Point72,1,100.0,1.0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0
+Public policy,1,1,AirTrunk,1,100.0,1.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Research,1,1,GenScript,1,100.0,1.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

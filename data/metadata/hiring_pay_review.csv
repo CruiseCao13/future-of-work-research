@@ -1,0 +1,26 @@
+ad_id,salary_min,salary_max,frequency,pay_basis
+HG-agoda-8280925,9000,10000,monthly,base
+HG-carta-8234954003,68000,80000,,cash including possible commission
+HG-coinbase-8106071,212200,212200,annual,base
+HG-coinbase-8152576,200900,200900,annual,base
+HG-coinbase-8239099,239000,239000,annual,base
+HG-coinbase-8348533,72700,72700,annual,base
+HG-coinbase-8349028,191100,191100,annual,base
+HG-coinbase-8475722,191100,191100,annual,base
+HG-dragos-5391737008,230000,230000,,salary unspecified
+HG-generalassembly-7659553,,,annual,target earnings with uncapped commission
+HG-lightningai-7817827003,165000,220000,annual,base
+HG-reolink-4561491009,4000,6000,monthly,salary unspecified
+HG-reolink-4563381009,4000,6000,monthly,salary unspecified
+HG-stackadapt-4307524009,182920,251515,,base
+HG-stackadapt-4322791009,105179,144621,,base
+HG-stackadapt-4384966009,263405,395107,,base
+HG-stackadapt-4452783009,172160,236720,,base
+HG-yipitdata-4568876,72000,81000,annual,base
+HL-coingecko-0377eb17-81a9-426d-b2d9-eec27809935a,,,annual,multiple levels of target earnings
+HL-coingecko-9344efd9-05cd-4d1c-95a0-7dbd3cd3fc1f,21257,21257,monthly,salary unspecified
+HL-coingecko-a4815514-512a-49ec-b5cc-2fae42321ba7,,,annual,multiple levels of target earnings
+HL-palantir-3531977a-9b2f-40a0-a486-4eeb38e75fc1,8500,8500,monthly,salary estimate
+HL-palantir-c80690ca-704b-46c2-9d95-e4f6e98ce4e2,110000,200000,annual,salary estimate
+HL-lalamove-880b709c-196a-472e-ac7f-cc970a4e5084,3500,4000,monthly,salary unspecified
+HL-lalamove-c3d6cc65-d053-4e02-8742-9d760ecf1349,12,13,hourly,wage unspecified

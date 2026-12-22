@@ -1,0 +1,14 @@
+sample,ads,employers,largest,largest_ads,top_share_pct,hhi,sg_only,candidate_or_minimum,degree_mentions,experience_mentions,salary,annual_base,filtered_ai,python_and_sql,Python,SQL,R,C++,Java,Go,AI,ML,AWS,Docker
+All,1017,85,OKX,129,12.68,0.04881,719,721,169,386,22,8,473,88,288,146,13,107,126,57,538,141,102,55
+Strict Singapore,719,75,Centre for Strategic Infocomm Technologies,105,14.6,0.05622,719,470,104,264,19,8,354,65,198,99,8,62,85,40,362,94,76,40
+Technical,334,52,Centre for Strategic Infocomm Technologies,59,17.66,0.0661,235,222,76,112,5,3,184,49,191,64,8,72,100,43,195,86,77,48
+Technical strict Singapore,235,45,Centre for Strategic Infocomm Technologies,59,25.11,0.08907,235,139,39,75,5,3,135,35,133,42,4,36,68,33,137,53,59,37
+Technical excluding largest,275,51,Binance,36,13.09,0.05148,176,203,76,105,5,3,158,45,155,60,7,64,77,40,169,81,72,34
+Before collapsing,1122,85,OKX,171,15.24,0.0537,779,812,214,437,22,8,529,99,313,172,14,122,151,60,595,161,122,66
+Published 2026,755,72,OKX,117,15.5,0.05885,508,575,136,327,16,7,404,64,165,112,7,50,81,48,469,109,86,34
+Early,98,24,Centre for Strategic Infocomm Technologies,29,29.59,0.12162,69,44,23,2,1,0,26,7,52,9,1,29,16,5,26,12,2,1
+Technical early,38,14,Centre for Strategic Infocomm Technologies,11,28.95,0.13435,26,19,14,0,1,0,14,4,32,4,1,17,13,4,14,12,2,0
+Senior,389,66,OKX,106,27.25,0.09231,279,292,73,181,6,3,218,32,80,55,1,28,48,19,245,61,46,19
+Technical senior,115,29,OKX,16,13.91,0.06495,89,71,24,45,2,2,82,19,58,22,1,22,36,12,86,37,37,16
+Unclear,530,77,Binance,75,14.15,0.05176,371,385,73,203,15,5,229,49,156,82,11,50,62,33,267,68,54,35
+Technical unclear,181,41,Centre for Strategic Infocomm Technologies,35,19.34,0.09014,120,132,38,67,2,1,88,26,101,38,6,33,51,27,95,37,38,32

@@ -1,0 +1,967 @@
+skill_1,skill_2,ads
+AI,Python,139
+AI,Optimisation,113
+AI,Large language models,101
+AI,ML,97
+ML,Python,88
+Python,SQL,88
+Java,Python,82
+AI,Java,81
+C++,Python,81
+AI,AWS,80
+AI,SQL,80
+AI,Presentation,78
+AI,Kubernetes,74
+AWS,Google Cloud,69
+Kubernetes,Python,67
+AWS,Azure,63
+Optimisation,Python,60
+AWS,Python,57
+Azure,Google Cloud,57
+AI,Google Cloud,55
+Docker,Kubernetes,51
+AI,Azure,50
+Large language models,Python,50
+AWS,Kubernetes,49
+AI,Stakeholder management,46
+AI,Go,43
+Go,Python,43
+ML,SQL,43
+AI,Retrieval-augmented generation,42
+ML,Optimisation,41
+C,C++,40
+C++,Java,40
+Java,Kubernetes,40
+Google Cloud,Python,39
+AI,Docker,38
+Azure,Python,38
+Java,SQL,38
+JavaScript,Python,38
+Optimisation,SQL,38
+AWS,ML,37
+Large language models,ML,37
+Java,Large language models,36
+Docker,Python,35
+AI,JavaScript,34
+Kubernetes,Large language models,34
+Azure,Kubernetes,33
+Google Cloud,Kubernetes,33
+Java,Optimisation,33
+Large language models,Retrieval-augmented generation,33
+AI,C++,31
+AWS,Docker,31
+Java,JavaScript,31
+AI,Project management,30
+AWS,SQL,30
+C++,ML,30
+Go,Java,30
+Google Cloud,ML,30
+AWS,Java,29
+AWS,Optimisation,29
+Go,Kubernetes,29
+AI,Kafka,28
+C++,Optimisation,28
+Git,Python,28
+Java,Kafka,28
+AI,Git,27
+C,Python,27
+Docker,Java,27
+Presentation,Python,27
+AWS,Large language models,26
+AWS,Presentation,26
+Azure,ML,26
+ML,Presentation,26
+AI,Databricks,25
+AI,TypeScript,25
+Kubernetes,ML,25
+Kubernetes,Optimisation,25
+Python,Retrieval-augmented generation,25
+Java,ML,24
+Kafka,Python,24
+AWS,Go,23
+Large language models,Optimisation,23
+Large language models,SQL,23
+Python,Simulation,23
+Docker,Google Cloud,22
+Go,Large language models,22
+Java,Retrieval-augmented generation,22
+Kafka,Kubernetes,22
+Optimisation,Presentation,22
+Optimisation,Stakeholder management,22
+Presentation,SQL,22
+AI,MySQL,21
+AI,Simulation,21
+Azure,Java,21
+Google Cloud,Java,21
+Kubernetes,PostgreSQL,21
+Apache Spark,Python,20
+Python,Rust,20
+AI,C,19
+AI,Excel,19
+AWS,Retrieval-augmented generation,19
+Azure,Docker,19
+Docker,Large language models,19
+Google Cloud,Optimisation,19
+ML,PyTorch,19
+AI,PostgreSQL,18
+AI,PyTorch,18
+C++,SQL,18
+Kafka,SQL,18
+Python,TypeScript,18
+AI,Apache Spark,17
+AWS,JavaScript,17
+Azure,Presentation,17
+Docker,Go,17
+Google Cloud,Presentation,17
+Java,MySQL,17
+JavaScript,Kubernetes,17
+JavaScript,TypeScript,17
+Kubernetes,Retrieval-augmented generation,17
+Kubernetes,TypeScript,17
+PostgreSQL,Python,17
+PyTorch,Python,17
+Retrieval-augmented generation,SQL,17
+Apache Spark,SQL,16
+Azure,Optimisation,16
+Git,Kubernetes,16
+Go,Google Cloud,16
+Google Cloud,Large language models,16
+Google Cloud,SQL,16
+Java,Scala,16
+Java,TypeScript,16
+Kafka,Optimisation,16
+Kubernetes,MySQL,16
+Large language models,TypeScript,16
+ML,Retrieval-augmented generation,16
+ML,Simulation,16
+ML,TensorFlow,16
+AWS,PostgreSQL,15
+AWS,TypeScript,15
+Azure,SQL,15
+Go,Optimisation,15
+Google Cloud,Retrieval-augmented generation,15
+Optimisation,Retrieval-augmented generation,15
+PyTorch,TensorFlow,15
+SQL,Tableau,15
+AI,Rust,14
+AWS,Kafka,14
+Azure,Retrieval-augmented generation,14
+C++,Simulation,14
+Docker,ML,14
+Git,Java,14
+Go,JavaScript,14
+Go,Rust,14
+Go,TypeScript,14
+Kafka,Large language models,14
+Kafka,MySQL,14
+Presentation,Stakeholder management,14
+Python,Scala,14
+SQL,Stakeholder management,14
+AI,Tableau,13
+AI,TensorFlow,13
+Apache Spark,Java,13
+Azure,Large language models,13
+C++,Kubernetes,13
+Docker,Optimisation,13
+Excel,SQL,13
+Java,Presentation,13
+Kubernetes,SQL,13
+Large language models,PostgreSQL,13
+Large language models,Presentation,13
+MySQL,PostgreSQL,13
+PostgreSQL,SQL,13
+Python,R,13
+AI,Scala,12
+AWS,MySQL,12
+Apache Spark,ML,12
+Azure,JavaScript,12
+Databricks,SQL,12
+Deep learning,ML,12
+Deep learning,Python,12
+Docker,PostgreSQL,12
+Docker,TypeScript,12
+Go,Kafka,12
+Kubernetes,Presentation,12
+MySQL,Python,12
+MySQL,SQL,12
+Python,Tableau,12
+Python,TensorFlow,12
+AI,Deep learning,11
+Azure,Go,11
+Databricks,ML,11
+Docker,JavaScript,11
+Excel,Presentation,11
+Google Cloud,JavaScript,11
+Java,PostgreSQL,11
+JavaScript,SQL,11
+Kafka,ML,11
+Kafka,Retrieval-augmented generation,11
+Kubernetes,Rust,11
+Optimisation,Simulation,11
+Presentation,Retrieval-augmented generation,11
+Project management,Stakeholder management,11
+R,SQL,11
+AWS,C++,10
+Apache Spark,Kafka,10
+Apache Spark,Large language models,10
+Apache Spark,Scala,10
+C,Java,10
+C,Optimisation,10
+C,Presentation,10
+Go,PostgreSQL,10
+Go,Presentation,10
+Large language models,PyTorch,10
+Optimisation,PostgreSQL,10
+SQL,Scala,10
+Airflow,Python,9
+Apache Spark,Databricks,9
+C,ML,9
+C,Simulation,9
+C++,Go,9
+C++,Google Cloud,9
+C++,Kafka,9
+C++,Rust,9
+Databricks,Python,9
+Deep learning,PyTorch,9
+Docker,MySQL,9
+Go,SQL,9
+Google Cloud,Kafka,9
+Java,Rust,9
+Large language models,Natural language processing,9
+ML,Natural language processing,9
+MySQL,Optimisation,9
+Optimisation,PyTorch,9
+PostgreSQL,TypeScript,9
+Presentation,Project management,9
+Project management,SQL,9
+AI,Airflow,8
+AI,Computer vision,8
+AI,Domain expertise,8
+AI,Natural language processing,8
+AWS,Databricks,8
+AWS,PyTorch,8
+AWS,Rust,8
+AWS,Stakeholder management,8
+AWS,TensorFlow,8
+Azure,C,8
+Azure,C++,8
+C++,Docker,8
+C++,Presentation,8
+Deep learning,Large language models,8
+Docker,Git,8
+Docker,Kafka,8
+Econometrics,Python,8
+Excel,Python,8
+Git,Large language models,8
+Go,Retrieval-augmented generation,8
+JavaScript,Large language models,8
+Kafka,PostgreSQL,8
+Kubernetes,PyTorch,8
+Large language models,MySQL,8
+Large language models,TensorFlow,8
+Power BI,Tableau,8
+SQL,Snowflake,8
+AI,R,7
+AI,Snowflake,7
+AWS,Apache Spark,7
+AWS,C,7
+AWS,Git,7
+Airflow,SQL,7
+Apache Spark,Optimisation,7
+Azure,TypeScript,7
+C,Google Cloud,7
+C,Retrieval-augmented generation,7
+C,SQL,7
+Computer vision,ML,7
+Computer vision,PyTorch,7
+Deep learning,Optimisation,7
+Deep learning,TensorFlow,7
+Docker,Presentation,7
+Docker,Retrieval-augmented generation,7
+Docker,SQL,7
+Excel,Optimisation,7
+Git,Optimisation,7
+Google Cloud,TypeScript,7
+Kafka,Presentation,7
+Large language models,Stakeholder management,7
+ML,R,7
+ML,Scala,7
+ML,Stakeholder management,7
+ML,Tableau,7
+Optimisation,Project management,7
+Optimisation,TensorFlow,7
+Power BI,SQL,7
+Presentation,Simulation,7
+Project management,Python,7
+AI,Critical thinking,6
+AI,Time series,6
+Azure,Git,6
+Azure,Kafka,6
+Azure,PostgreSQL,6
+Azure,Stakeholder management,6
+C,Kubernetes,6
+C++,Econometrics,6
+C++,Retrieval-augmented generation,6
+Causal inference,ML,6
+Causal inference,SQL,6
+Computer vision,Large language models,6
+Computer vision,TensorFlow,6
+Docker,TensorFlow,6
+Econometrics,Java,6
+Git,SQL,6
+Git,TypeScript,6
+Go,MySQL,6
+Google Cloud,PostgreSQL,6
+Google Cloud,Rust,6
+Google Cloud,Stakeholder management,6
+Java,Simulation,6
+JavaScript,ML,6
+Kafka,Scala,6
+Kubernetes,TensorFlow,6
+Large language models,Rust,6
+ML,Time series,6
+Optimisation,Scala,6
+Optimisation,Tableau,6
+PostgreSQL,Presentation,6
+PostgreSQL,Retrieval-augmented generation,6
+Presentation,TypeScript,6
+Python,Snowflake,6
+Python,pandas,6
+Retrieval-augmented generation,TypeScript,6
+AI,CAD,5
+AWS,Computer vision,5
+AWS,Deep learning,5
+AWS,Natural language processing,5
+Airflow,Apache Spark,5
+Airflow,Kafka,5
+Apache Spark,C++,5
+Apache Spark,Retrieval-augmented generation,5
+C++,Git,5
+C++,JavaScript,5
+C++,Large language models,5
+Causal inference,Python,5
+Computer vision,Natural language processing,5
+Databricks,Presentation,5
+Databricks,Snowflake,5
+Docker,PyTorch,5
+Docker,Rust,5
+Excel,Project management,5
+Excel,Stakeholder management,5
+Git,Google Cloud,5
+Git,JavaScript,5
+Git,ML,5
+Git,PostgreSQL,5
+Go,ML,5
+Google Cloud,MySQL,5
+Google Cloud,PyTorch,5
+Google Cloud,TensorFlow,5
+JavaScript,Optimisation,5
+Kubernetes,Stakeholder management,5
+Large language models,Scala,5
+Large language models,Time series,5
+MATLAB,Python,5
+ML,Project management,5
+ML,Rust,5
+ML,Snowflake,5
+ML,pandas,5
+ML,scikit-learn,5
+MySQL,Retrieval-augmented generation,5
+Natural language processing,Optimisation,5
+Natural language processing,PyTorch,5
+Natural language processing,Python,5
+Natural language processing,TensorFlow,5
+Optimisation,Rust,5
+Optimisation,TypeScript,5
+PostgreSQL,Rust,5
+Presentation,Snowflake,5
+Python,Time series,5
+R,Tableau,5
+SQL,TypeScript,5
+AI,Causal inference,4
+AI,Econometrics,4
+AI,Power BI,4
+AWS,Snowflake,4
+AWS,Time series,4
+Airflow,Java,4
+Airflow,Kubernetes,4
+Airflow,Large language models,4
+Airflow,ML,4
+Airflow,Optimisation,4
+Apache Spark,Deep learning,4
+Apache Spark,Go,4
+Apache Spark,Presentation,4
+Apache Spark,Snowflake,4
+Apache Spark,TensorFlow,4
+Azure,Databricks,4
+Azure,MySQL,4
+Azure,Natural language processing,4
+Azure,PyTorch,4
+Azure,TensorFlow,4
+C,Git,4
+C,Kafka,4
+C,Rust,4
+C++,Deep learning,4
+Causal inference,Optimisation,4
+Computer vision,Docker,4
+Computer vision,Google Cloud,4
+Computer vision,Kubernetes,4
+Critical thinking,Go,4
+Databricks,Google Cloud,4
+Databricks,Optimisation,4
+Databricks,Scala,4
+Deep learning,Google Cloud,4
+Docker,Simulation,4
+Excel,Power BI,4
+Excel,Tableau,4
+Git,Go,4
+Git,Presentation,4
+Git,Retrieval-augmented generation,4
+Google Cloud,Natural language processing,4
+Java,Project management,4
+JavaScript,Presentation,4
+JavaScript,Rust,4
+JavaScript,Scala,4
+Kafka,TypeScript,4
+Kubernetes,Simulation,4
+Kubernetes,Time series,4
+Large language models,scikit-learn,4
+ML,MySQL,4
+ML,Reinforcement learning,4
+MySQL,TypeScript,4
+Natural language processing,Time series,4
+Power BI,Python,4
+Power BI,Stakeholder management,4
+Presentation,Tableau,4
+PyTorch,Time series,4
+PyTorch,scikit-learn,4
+Rust,SQL,4
+Rust,TypeScript,4
+SQL,Simulation,4
+SQL,TensorFlow,4
+Stakeholder management,Tableau,4
+TensorFlow,Time series,4
+TensorFlow,scikit-learn,4
+AI,Linear algebra,3
+AI,Monte Carlo,3
+AI,Probability,3
+AI,Reinforcement learning,3
+AI,SCADA,3
+AI,scikit-learn,3
+AWS,Airflow,3
+AWS,Critical thinking,3
+AWS,Reinforcement learning,3
+AWS,Scala,3
+AWS,scikit-learn,3
+Apache Spark,Google Cloud,3
+Apache Spark,Kubernetes,3
+Apache Spark,PyTorch,3
+Azure,Computer vision,3
+Azure,Reinforcement learning,3
+Azure,Rust,3
+Azure,Time series,3
+C,Docker,3
+C++,MATLAB,3
+C++,MySQL,3
+C++,PostgreSQL,3
+C++,PyTorch,3
+C++,R,3
+C++,TensorFlow,3
+C++,TypeScript,3
+C++,pandas,3
+CAD,ML,3
+CAD,Optimisation,3
+CAD,Simulation,3
+Causal inference,Large language models,3
+Computer vision,Deep learning,3
+Computer vision,Optimisation,3
+Computer vision,Python,3
+Computer vision,Reinforcement learning,3
+Computer vision,Time series,3
+Critical thinking,Google Cloud,3
+Critical thinking,JavaScript,3
+Critical thinking,Large language models,3
+Critical thinking,Project management,3
+Critical thinking,Python,3
+Databricks,Java,3
+Databricks,Kafka,3
+Databricks,Project management,3
+Databricks,Tableau,3
+Deep learning,Natural language processing,3
+Deep learning,SQL,3
+Docker,Natural language processing,3
+Docker,Reinforcement learning,3
+Docker,Stakeholder management,3
+Docker,Time series,3
+Domain expertise,Git,3
+Domain expertise,Java,3
+Domain expertise,Kubernetes,3
+Domain expertise,Python,3
+Domain expertise,SQL,3
+Domain expertise,Stakeholder management,3
+Econometrics,Excel,3
+Econometrics,Presentation,3
+Excel,ML,3
+Git,Kafka,3
+Git,Rust,3
+Go,Project management,3
+Go,SCADA,3
+Go,Scala,3
+Go,Simulation,3
+Java,Tableau,3
+JavaScript,Kafka,3
+JavaScript,MySQL,3
+JavaScript,PostgreSQL,3
+JavaScript,Project management,3
+Kafka,Snowflake,3
+Kubernetes,Natural language processing,3
+Kubernetes,Reinforcement learning,3
+Kubernetes,Scala,3
+Large language models,Reinforcement learning,3
+Large language models,Simulation,3
+Linear algebra,ML,3
+Linear algebra,Optimisation,3
+Linear algebra,Probability,3
+Linear algebra,Python,3
+MATLAB,R,3
+ML,Model evaluation,3
+ML,NumPy,3
+ML,PostgreSQL,3
+ML,Probability,3
+Monte Carlo,Optimisation,3
+Monte Carlo,Python,3
+Natural language processing,Reinforcement learning,3
+Natural language processing,Retrieval-augmented generation,3
+NumPy,Python,3
+NumPy,pandas,3
+Optimisation,Power BI,3
+Optimisation,Probability,3
+Optimisation,R,3
+Probability,Python,3
+Project management,Scala,3
+Project management,Simulation,3
+PyTorch,Reinforcement learning,3
+PyTorch,SQL,3
+Python,Signal processing,3
+Python,Stakeholder management,3
+Python,scikit-learn,3
+Reinforcement learning,TensorFlow,3
+Reinforcement learning,Time series,3
+Retrieval-augmented generation,Rust,3
+Retrieval-augmented generation,Scala,3
+Rust,Simulation,3
+SQL,Time series,3
+Snowflake,Stakeholder management,3
+Snowflake,Tableau,3
+Stakeholder management,TypeScript,3
+Time series,scikit-learn,3
+AI,MATLAB,2
+AI,Model evaluation,2
+AI,Robotics,2
+AWS,Causal inference,2
+AWS,Domain expertise,2
+AWS,PLC,2
+AWS,Simulation,2
+AWS,Tableau,2
+Airflow,C++,2
+Airflow,CAD,2
+Airflow,Go,2
+Airflow,PostgreSQL,2
+Airflow,PyTorch,2
+Airflow,Rust,2
+Airflow,Scala,2
+Airflow,Simulation,2
+Airflow,Snowflake,2
+Airflow,TensorFlow,2
+Apache Spark,Docker,2
+Apache Spark,Git,2
+Apache Spark,JavaScript,2
+Apache Spark,Tableau,2
+Apache Spark,TypeScript,2
+Azure,Domain expertise,2
+Azure,scikit-learn,2
+C,Go,2
+C,MATLAB,2
+C,Time series,2
+C++,Linear algebra,2
+C++,Natural language processing,2
+C++,NumPy,2
+C++,Probability,2
+C++,Scala,2
+CAD,Presentation,2
+CAD,Python,2
+Causal inference,PyTorch,2
+Causal inference,Retrieval-augmented generation,2
+Causal inference,Simulation,2
+Causal inference,TensorFlow,2
+Causal inference,Time series,2
+Commercial awareness,Stakeholder management,2
+Computer vision,scikit-learn,2
+Critical thinking,Java,2
+Critical thinking,Kubernetes,2
+Critical thinking,ML,2
+Critical thinking,Optimisation,2
+Critical thinking,Presentation,2
+Critical thinking,Scala,2
+Deep learning,Git,2
+Deep learning,Java,2
+Deep learning,Retrieval-augmented generation,2
+Deep learning,Scala,2
+Docker,Domain expertise,2
+Docker,PLC,2
+Docker,Project management,2
+Docker,scikit-learn,2
+Domain expertise,Excel,2
+Domain expertise,Google Cloud,2
+Domain expertise,Large language models,2
+Domain expertise,ML,2
+Domain expertise,PostgreSQL,2
+Domain expertise,Presentation,2
+Domain expertise,TypeScript,2
+Econometrics,Simulation,2
+Excel,Google Cloud,2
+Excel,pandas,2
+Git,MySQL,2
+Git,PyTorch,2
+Git,Simulation,2
+Go,PLC,2
+Go,Stakeholder management,2
+Go,Time series,2
+Google Cloud,Project management,2
+Google Cloud,Reinforcement learning,2
+Google Cloud,Time series,2
+Java,Natural language processing,2
+Java,R,2
+Java,TensorFlow,2
+JavaScript,Retrieval-augmented generation,2
+JavaScript,Simulation,2
+Kafka,Rust,2
+Kafka,Stakeholder management,2
+Kafka,TensorFlow,2
+Kubernetes,PLC,2
+Kubernetes,Project management,2
+Kubernetes,SCADA,2
+Kubernetes,Tableau,2
+Kubernetes,scikit-learn,2
+Large language models,Model evaluation,2
+Large language models,R,2
+Large language models,Snowflake,2
+Large language models,Tableau,2
+MATLAB,ML,2
+MATLAB,Presentation,2
+MATLAB,Simulation,2
+ML,Power BI,2
+ML,Robotics,2
+ML,TypeScript,2
+ML,XGBoost,2
+Model evaluation,Optimisation,2
+Model evaluation,Python,2
+Model evaluation,SQL,2
+Monte Carlo,Simulation,2
+MySQL,Rust,2
+Natural language processing,scikit-learn,2
+Optimisation,PLC,2
+Optimisation,SCADA,2
+Optimisation,Time series,2
+PLC,SCADA,2
+PostgreSQL,Project management,2
+PostgreSQL,Stakeholder management,2
+PostgreSQL,Time series,2
+Power BI,pandas,2
+Presentation,Rust,2
+Presentation,SCADA,2
+Presentation,Time series,2
+Project management,R,2
+PyTorch,Retrieval-augmented generation,2
+PyTorch,Simulation,2
+Python,XGBoost,2
+Reinforcement learning,scikit-learn,2
+Retrieval-augmented generation,TensorFlow,2
+Retrieval-augmented generation,Time series,2
+Retrieval-augmented generation,scikit-learn,2
+Rust,Time series,2
+SQL,XGBoost,2
+SQL,pandas,2
+Scala,Tableau,2
+Simulation,TensorFlow,2
+Tableau,pandas,2
+AI,Bayesian inference,1
+AI,Business communication,1
+AI,Commercial awareness,1
+AI,LightGBM,1
+AI,Model monitoring,1
+AI,PLC,1
+AI,Sensor integration,1
+AI,Signal processing,1
+AI,XGBoost,1
+AWS,Bayesian inference,1
+AWS,Excel,1
+AWS,LightGBM,1
+AWS,Model monitoring,1
+AWS,Project management,1
+AWS,R,1
+AWS,SCADA,1
+AWS,XGBoost,1
+Airflow,Docker,1
+Airflow,Git,1
+Airflow,Google Cloud,1
+Airflow,JavaScript,1
+Airflow,MySQL,1
+Airflow,Power BI,1
+Airflow,Presentation,1
+Airflow,Retrieval-augmented generation,1
+Airflow,Stakeholder management,1
+Airflow,Tableau,1
+Airflow,Time series,1
+Apache Spark,Azure,1
+Apache Spark,Causal inference,1
+Apache Spark,Model evaluation,1
+Apache Spark,MySQL,1
+Apache Spark,PostgreSQL,1
+Apache Spark,Power BI,1
+Apache Spark,R,1
+Apache Spark,Rust,1
+Apache Spark,Simulation,1
+Apache Spark,Stakeholder management,1
+Apache Spark,scikit-learn,1
+Azure,Deep learning,1
+Azure,Excel,1
+Azure,PLC,1
+Azure,Project management,1
+Azure,R,1
+Azure,Robotics,1
+Azure,Scala,1
+Azure,Snowflake,1
+Azure,Tableau,1
+Bayesian inference,Causal inference,1
+Bayesian inference,Large language models,1
+Bayesian inference,LightGBM,1
+Bayesian inference,ML,1
+Bayesian inference,Model monitoring,1
+Bayesian inference,Optimisation,1
+Bayesian inference,PyTorch,1
+Bayesian inference,Python,1
+Bayesian inference,Retrieval-augmented generation,1
+Bayesian inference,SQL,1
+Bayesian inference,TensorFlow,1
+Bayesian inference,Time series,1
+Bayesian inference,XGBoost,1
+Bayesian inference,scikit-learn,1
+C,Deep learning,1
+C,Large language models,1
+C,MySQL,1
+C,PostgreSQL,1
+C,PyTorch,1
+C,R,1
+C,SCADA,1
+C,TensorFlow,1
+C,pandas,1
+C++,Computer vision,1
+C++,Databricks,1
+C++,Excel,1
+C++,Tableau,1
+C++,Time series,1
+CAD,Kubernetes,1
+CAD,MATLAB,1
+CAD,PyTorch,1
+Causal inference,Databricks,1
+Causal inference,Deep learning,1
+Causal inference,Econometrics,1
+Causal inference,Java,1
+Causal inference,LightGBM,1
+Causal inference,Model evaluation,1
+Causal inference,Model monitoring,1
+Causal inference,Presentation,1
+Causal inference,R,1
+Causal inference,Reinforcement learning,1
+Causal inference,Scala,1
+Causal inference,XGBoost,1
+Causal inference,scikit-learn,1
+Commercial awareness,Presentation,1
+Computer vision,Retrieval-augmented generation,1
+Critical thinking,Docker,1
+Critical thinking,Excel,1
+Critical thinking,PostgreSQL,1
+Critical thinking,Rust,1
+Critical thinking,SQL,1
+Critical thinking,Stakeholder management,1
+Critical thinking,TypeScript,1
+Databricks,Domain expertise,1
+Databricks,Go,1
+Databricks,JavaScript,1
+Databricks,Large language models,1
+Databricks,MySQL,1
+Databricks,PostgreSQL,1
+Databricks,R,1
+Databricks,Retrieval-augmented generation,1
+Databricks,Stakeholder management,1
+Databricks,TypeScript,1
+Deep learning,Docker,1
+Deep learning,Kafka,1
+Deep learning,Kubernetes,1
+Deep learning,Presentation,1
+Deep learning,R,1
+Deep learning,Signal processing,1
+Deep learning,Tableau,1
+Deep learning,scikit-learn,1
+Docker,SCADA,1
+Docker,Scala,1
+Docker,Tableau,1
+Domain expertise,Optimisation,1
+Domain expertise,Project management,1
+Domain expertise,Retrieval-augmented generation,1
+Domain expertise,Snowflake,1
+Econometrics,Large language models,1
+Econometrics,ML,1
+Econometrics,Optimisation,1
+Econometrics,R,1
+Econometrics,SQL,1
+Econometrics,Scala,1
+Econometrics,Time series,1
+Excel,JavaScript,1
+Excel,PLC,1
+Excel,SCADA,1
+Git,PLC,1
+Git,Scala,1
+Git,Sensor integration,1
+Git,Signal processing,1
+Git,Tableau,1
+Git,TensorFlow,1
+Go,PyTorch,1
+Google Cloud,PLC,1
+Google Cloud,Scala,1
+Google Cloud,Simulation,1
+Google Cloud,Snowflake,1
+Google Cloud,scikit-learn,1
+Java,PyTorch,1
+JavaScript,Signal processing,1
+JavaScript,Stakeholder management,1
+JavaScript,Tableau,1
+JavaScript,Time series,1
+Kafka,PyTorch,1
+Kafka,SCADA,1
+Kafka,Simulation,1
+Kafka,Tableau,1
+Kafka,Time series,1
+Kubernetes,R,1
+Large language models,LightGBM,1
+Large language models,Linear algebra,1
+Large language models,Model monitoring,1
+Large language models,Monte Carlo,1
+Large language models,PLC,1
+Large language models,Power BI,1
+Large language models,Probability,1
+Large language models,Project management,1
+Large language models,Robotics,1
+Large language models,SCADA,1
+Large language models,Signal processing,1
+Large language models,XGBoost,1
+LightGBM,ML,1
+LightGBM,Model monitoring,1
+LightGBM,Optimisation,1
+LightGBM,PyTorch,1
+LightGBM,Python,1
+LightGBM,Retrieval-augmented generation,1
+LightGBM,SQL,1
+LightGBM,TensorFlow,1
+LightGBM,Time series,1
+LightGBM,XGBoost,1
+LightGBM,scikit-learn,1
+Linear algebra,Monte Carlo,1
+Linear algebra,PyTorch,1
+Linear algebra,Simulation,1
+MATLAB,Optimisation,1
+MATLAB,SQL,1
+ML,Model monitoring,1
+ML,Monte Carlo,1
+ML,SciPy,1
+ML,Signal processing,1
+Model evaluation,Reinforcement learning,1
+Model evaluation,Retrieval-augmented generation,1
+Model monitoring,Optimisation,1
+Model monitoring,PyTorch,1
+Model monitoring,Python,1
+Model monitoring,Retrieval-augmented generation,1
+Model monitoring,SQL,1
+Model monitoring,TensorFlow,1
+Model monitoring,Time series,1
+Model monitoring,XGBoost,1
+Model monitoring,scikit-learn,1
+Monte Carlo,Probability,1
+Monte Carlo,PyTorch,1
+MySQL,Simulation,1
+MySQL,TensorFlow,1
+Natural language processing,Presentation,1
+Natural language processing,Signal processing,1
+NumPy,SciPy,1
+NumPy,Simulation,1
+NumPy,scikit-learn,1
+Optimisation,Reinforcement learning,1
+Optimisation,Robotics,1
+Optimisation,Sensor integration,1
+Optimisation,Signal processing,1
+Optimisation,Snowflake,1
+Optimisation,XGBoost,1
+Optimisation,scikit-learn,1
+PLC,PostgreSQL,1
+PLC,Presentation,1
+PLC,Python,1
+PLC,Retrieval-augmented generation,1
+PLC,Rust,1
+PLC,TypeScript,1
+PostgreSQL,SCADA,1
+PostgreSQL,Simulation,1
+PostgreSQL,TensorFlow,1
+Power BI,Presentation,1
+Power BI,Project management,1
+Power BI,R,1
+Power BI,Scala,1
+Power BI,Snowflake,1
+Presentation,PyTorch,1
+Presentation,R,1
+Presentation,Scala,1
+Presentation,Technical writing,1
+Presentation,TensorFlow,1
+Presentation,scikit-learn,1
+Probability,PyTorch,1
+Probability,Simulation,1
+Project management,Rust,1
+Project management,Tableau,1
+Project management,TypeScript,1
+Project management,XGBoost,1
+PyTorch,Scala,1
+PyTorch,Signal processing,1
+PyTorch,Snowflake,1
+PyTorch,XGBoost,1
+Python,Reinforcement learning,1
+Python,SCADA,1
+Python,SciPy,1
+R,Scala,1
+R,Simulation,1
+R,Time series,1
+R,XGBoost,1
+Reinforcement learning,Retrieval-augmented generation,1
+Reinforcement learning,SQL,1
+Retrieval-augmented generation,SCADA,1
+Retrieval-augmented generation,Simulation,1
+Retrieval-augmented generation,Stakeholder management,1
+Retrieval-augmented generation,XGBoost,1
+Robotics,Simulation,1
+Rust,SCADA,1
+Rust,TensorFlow,1
+SCADA,Time series,1
+SCADA,TypeScript,1
+SQL,scikit-learn,1
+Scala,TensorFlow,1
+Scala,TypeScript,1
+SciPy,pandas,1
+SciPy,scikit-learn,1
+Signal processing,Time series,1
+Simulation,Stakeholder management,1
+Simulation,Time series,1
+Simulation,pandas,1
+Snowflake,TensorFlow,1
+Tableau,TypeScript,1
+TensorFlow,XGBoost,1
+Time series,XGBoost,1
+XGBoost,scikit-learn,1
+pandas,scikit-learn,1
