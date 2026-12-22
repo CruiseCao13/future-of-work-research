@@ -29,3 +29,9 @@ def test_payback_must_survive_later_bills():
     z = evaluate(Plan(((1, 100), (10, 2000)), real_rate=0), 3, 1, 100)
     assert z["payback"] == 21
     assert z["reserve"] == 1200
+
+
+def test_nominal_workload_does_not_reduce_cash():
+    x = evaluate(online(hours=1800, time_value=20), 10, 25, 500)
+    assert x["cash_npv"] == pytest.approx(15421.44, abs=0.01)
+    assert x["economic_threshold"] == pytest.approx(742.18, abs=0.01)

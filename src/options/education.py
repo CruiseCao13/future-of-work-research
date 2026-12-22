@@ -86,6 +86,7 @@ def cases():
     yield "Online slower", online(months=36)
     yield "Online work gap", online(gap_months=2)
     yield "Online time", online(time_value=20)
+    yield "Online credits", online(hours=1800, time_value=20)
     yield "Online zero rate", online(real_rate=0)
     yield "Online high rate", online(real_rate=0.06)
     yield "Online alternative", online(other_gain=500)

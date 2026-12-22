@@ -1,6 +1,6 @@
 # Rebuild the complete grid with period vectors, including non-monotone balances.
 x <- read.csv("tables/options_degree.csv", na.strings = "")
-stopifnot(nrow(x)==1152, !anyDuplicated(x[1:4]))
+stopifnot(nrow(x)==1248, !anyDuplicated(x[1:4]))
 for (i in seq_len(nrow(x))) {
   z <- x[i,]
   s <- z$case
@@ -15,7 +15,7 @@ for (i in seq_len(nrow(x))) {
   disc <- exp(-log1p(r)*t/12)
   loss <- 4000*(s=="Online work gap")*(t>=z$first-2 & t<z$first)
   alt <- 500*(s=="Online alternative")*(t>=7)
-  time <- sum(disc[t<=d])*960*20/d*(s=="Online time")
+  time <- sum(disc[t<=d])*20/d*(960*(s=="Online time")+1800*(s=="Online credits"))
   income <- (t>=z$first)*z$gain
   unit <- sum(disc[t>=z$first])
   cost <- sum(disc*(loss+alt)) + sum(a*c(1,head(disc,-1)))
