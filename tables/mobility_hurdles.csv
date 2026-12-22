@@ -1,0 +1,721 @@
+programme,group,study,tuition,months_studying,months_searching,assumed_monthly_cash_lost,horizon_years,annual_premium_decay,total_at_risk_sgd,earning_months,first_month_net_gain_required_sgd
+Statistics,Local eligible,PT,22562,24,0,0,1,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,24,0,0,1,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,24,0,0,3,0.000000,22562,12,1880.166667
+Statistics,Local eligible,PT,22562,24,0,0,3,0.100000,22562,12,1972.282264
+Statistics,Local eligible,PT,22562,24,0,0,5,0.000000,22562,36,626.722222
+Statistics,Local eligible,PT,22562,24,0,0,5,0.100000,22562,36,727.779433
+Statistics,Local eligible,PT,22562,24,0,0,10,0.000000,22562,96,235.020833
+Statistics,Local eligible,PT,22562,24,0,0,10,0.100000,22562,96,346.298281
+Statistics,Local eligible,PT,22562,24,0,0,20,0.000000,22562,216,104.453704
+Statistics,Local eligible,PT,22562,24,0,0,20,0.100000,22562,216,232.059044
+Statistics,Local eligible,PT,22562,24,6,0,1,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,24,6,0,1,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,24,6,0,3,0.000000,22562,6,3760.333333
+Statistics,Local eligible,PT,22562,24,6,0,3,0.100000,22562,6,3843.353506
+Statistics,Local eligible,PT,22562,24,6,0,5,0.000000,22562,30,752.066667
+Statistics,Local eligible,PT,22562,24,6,0,5,0.100000,22562,30,851.713016
+Statistics,Local eligible,PT,22562,24,6,0,10,0.000000,22562,90,250.688889
+Statistics,Local eligible,PT,22562,24,6,0,10,0.100000,22562,90,361.060045
+Statistics,Local eligible,PT,22562,24,6,0,20,0.000000,22562,210,107.438095
+Statistics,Local eligible,PT,22562,24,6,0,20,0.100000,22562,210,234.297246
+Statistics,Local eligible,PT,22562,48,0,0,1,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,48,0,0,1,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,48,0,0,3,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,48,0,0,3,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,48,0,0,5,0.000000,22562,12,1880.166667
+Statistics,Local eligible,PT,22562,48,0,0,5,0.100000,22562,12,1972.282264
+Statistics,Local eligible,PT,22562,48,0,0,10,0.000000,22562,72,313.361111
+Statistics,Local eligible,PT,22562,48,0,0,10,0.100000,22562,72,420.925062
+Statistics,Local eligible,PT,22562,48,0,0,20,0.000000,22562,192,117.510417
+Statistics,Local eligible,PT,22562,48,0,0,20,0.100000,22562,192,242.087535
+Statistics,Local eligible,PT,22562,48,6,0,1,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,48,6,0,1,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,48,6,0,3,0.000000,22562,0,
+Statistics,Local eligible,PT,22562,48,6,0,3,0.100000,22562,0,
+Statistics,Local eligible,PT,22562,48,6,0,5,0.000000,22562,6,3760.333333
+Statistics,Local eligible,PT,22562,48,6,0,5,0.100000,22562,6,3843.353506
+Statistics,Local eligible,PT,22562,48,6,0,10,0.000000,22562,66,341.848485
+Statistics,Local eligible,PT,22562,48,6,0,10,0.100000,22562,66,448.437575
+Statistics,Local eligible,PT,22562,48,6,0,20,0.000000,22562,186,121.301075
+Statistics,Local eligible,PT,22562,48,6,0,20,0.100000,22562,186,245.103108
+Statistics,International alumni eligible,PT,41856,24,0,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,24,0,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,24,0,0,3,0.000000,41856,12,3488.000000
+Statistics,International alumni eligible,PT,41856,24,0,0,3,0.100000,41856,12,3658.888681
+Statistics,International alumni eligible,PT,41856,24,0,0,5,0.000000,41856,36,1162.666667
+Statistics,International alumni eligible,PT,41856,24,0,0,5,0.100000,41856,36,1350.143425
+Statistics,International alumni eligible,PT,41856,24,0,0,10,0.000000,41856,96,436.000000
+Statistics,International alumni eligible,PT,41856,24,0,0,10,0.100000,41856,96,642.436879
+Statistics,International alumni eligible,PT,41856,24,0,0,20,0.000000,41856,216,193.777778
+Statistics,International alumni eligible,PT,41856,24,0,0,20,0.100000,41856,216,430.505423
+Statistics,International alumni eligible,PT,41856,24,6,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,24,6,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,24,6,0,3,0.000000,41856,6,6976.000000
+Statistics,International alumni eligible,PT,41856,24,6,0,3,0.100000,41856,6,7130.015262
+Statistics,International alumni eligible,PT,41856,24,6,0,5,0.000000,41856,30,1395.200000
+Statistics,International alumni eligible,PT,41856,24,6,0,5,0.100000,41856,30,1580.059391
+Statistics,International alumni eligible,PT,41856,24,6,0,10,0.000000,41856,90,465.066667
+Statistics,International alumni eligible,PT,41856,24,6,0,10,0.100000,41856,90,669.822235
+Statistics,International alumni eligible,PT,41856,24,6,0,20,0.000000,41856,210,199.314286
+Statistics,International alumni eligible,PT,41856,24,6,0,20,0.100000,41856,210,434.657633
+Statistics,International alumni eligible,PT,41856,48,0,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,0,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,0,0,3,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,0,0,3,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,0,0,5,0.000000,41856,12,3488.000000
+Statistics,International alumni eligible,PT,41856,48,0,0,5,0.100000,41856,12,3658.888681
+Statistics,International alumni eligible,PT,41856,48,0,0,10,0.000000,41856,72,581.333333
+Statistics,International alumni eligible,PT,41856,48,0,0,10,0.100000,41856,72,780.881102
+Statistics,International alumni eligible,PT,41856,48,0,0,20,0.000000,41856,192,218.000000
+Statistics,International alumni eligible,PT,41856,48,0,0,20,0.100000,41856,192,449.109825
+Statistics,International alumni eligible,PT,41856,48,6,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,6,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,6,0,3,0.000000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,6,0,3,0.100000,41856,0,
+Statistics,International alumni eligible,PT,41856,48,6,0,5,0.000000,41856,6,6976.000000
+Statistics,International alumni eligible,PT,41856,48,6,0,5,0.100000,41856,6,7130.015262
+Statistics,International alumni eligible,PT,41856,48,6,0,10,0.000000,41856,66,634.181818
+Statistics,International alumni eligible,PT,41856,48,6,0,10,0.100000,41856,66,831.921068
+Statistics,International alumni eligible,PT,41856,48,6,0,20,0.000000,41856,186,225.032258
+Statistics,International alumni eligible,PT,41856,48,6,0,20,0.100000,41856,186,454.704179
+Statistics,International list,PT,52320,24,0,0,1,0.000000,52320,0,
+Statistics,International list,PT,52320,24,0,0,1,0.100000,52320,0,
+Statistics,International list,PT,52320,24,0,0,3,0.000000,52320,12,4360.000000
+Statistics,International list,PT,52320,24,0,0,3,0.100000,52320,12,4573.610851
+Statistics,International list,PT,52320,24,0,0,5,0.000000,52320,36,1453.333333
+Statistics,International list,PT,52320,24,0,0,5,0.100000,52320,36,1687.679281
+Statistics,International list,PT,52320,24,0,0,10,0.000000,52320,96,545.000000
+Statistics,International list,PT,52320,24,0,0,10,0.100000,52320,96,803.046099
+Statistics,International list,PT,52320,24,0,0,20,0.000000,52320,216,242.222222
+Statistics,International list,PT,52320,24,0,0,20,0.100000,52320,216,538.131778
+Statistics,International list,PT,52320,24,6,0,1,0.000000,52320,0,
+Statistics,International list,PT,52320,24,6,0,1,0.100000,52320,0,
+Statistics,International list,PT,52320,24,6,0,3,0.000000,52320,6,8720.000000
+Statistics,International list,PT,52320,24,6,0,3,0.100000,52320,6,8912.519078
+Statistics,International list,PT,52320,24,6,0,5,0.000000,52320,30,1744.000000
+Statistics,International list,PT,52320,24,6,0,5,0.100000,52320,30,1975.074239
+Statistics,International list,PT,52320,24,6,0,10,0.000000,52320,90,581.333333
+Statistics,International list,PT,52320,24,6,0,10,0.100000,52320,90,837.277793
+Statistics,International list,PT,52320,24,6,0,20,0.000000,52320,210,249.142857
+Statistics,International list,PT,52320,24,6,0,20,0.100000,52320,210,543.322042
+Statistics,International list,PT,52320,48,0,0,1,0.000000,52320,0,
+Statistics,International list,PT,52320,48,0,0,1,0.100000,52320,0,
+Statistics,International list,PT,52320,48,0,0,3,0.000000,52320,0,
+Statistics,International list,PT,52320,48,0,0,3,0.100000,52320,0,
+Statistics,International list,PT,52320,48,0,0,5,0.000000,52320,12,4360.000000
+Statistics,International list,PT,52320,48,0,0,5,0.100000,52320,12,4573.610851
+Statistics,International list,PT,52320,48,0,0,10,0.000000,52320,72,726.666667
+Statistics,International list,PT,52320,48,0,0,10,0.100000,52320,72,976.101377
+Statistics,International list,PT,52320,48,0,0,20,0.000000,52320,192,272.500000
+Statistics,International list,PT,52320,48,0,0,20,0.100000,52320,192,561.387282
+Statistics,International list,PT,52320,48,6,0,1,0.000000,52320,0,
+Statistics,International list,PT,52320,48,6,0,1,0.100000,52320,0,
+Statistics,International list,PT,52320,48,6,0,3,0.000000,52320,0,
+Statistics,International list,PT,52320,48,6,0,3,0.100000,52320,0,
+Statistics,International list,PT,52320,48,6,0,5,0.000000,52320,6,8720.000000
+Statistics,International list,PT,52320,48,6,0,5,0.100000,52320,6,8912.519078
+Statistics,International list,PT,52320,48,6,0,10,0.000000,52320,66,792.727273
+Statistics,International list,PT,52320,48,6,0,10,0.100000,52320,66,1039.901335
+Statistics,International list,PT,52320,48,6,0,20,0.000000,52320,186,281.290323
+Statistics,International list,PT,52320,48,6,0,20,0.100000,52320,186,568.380224
+Statistics,Local eligible,FT,22562,12,0,0,1,0.000000,22562,0,
+Statistics,Local eligible,FT,22562,12,0,3000,1,0.000000,58562,0,
+Statistics,Local eligible,FT,22562,12,0,0,1,0.100000,22562,0,
+Statistics,Local eligible,FT,22562,12,0,3000,1,0.100000,58562,0,
+Statistics,Local eligible,FT,22562,12,0,0,3,0.000000,22562,24,940.083333
+Statistics,Local eligible,FT,22562,12,0,3000,3,0.000000,58562,24,2440.083333
+Statistics,Local eligible,FT,22562,12,0,0,3,0.100000,22562,24,1038.043297
+Statistics,Local eligible,FT,22562,12,0,3000,3,0.100000,58562,24,2694.348530
+Statistics,Local eligible,FT,22562,12,0,0,5,0.000000,22562,48,470.041667
+Statistics,Local eligible,FT,22562,12,0,3000,5,0.000000,58562,48,1220.041667
+Statistics,Local eligible,FT,22562,12,0,0,5,0.100000,22562,48,573.504584
+Statistics,Local eligible,FT,22562,12,0,3000,5,0.100000,58562,48,1488.590348
+Statistics,Local eligible,FT,22562,12,0,0,10,0.000000,22562,108,208.907407
+Statistics,Local eligible,FT,22562,12,0,3000,10,0.000000,58562,108,542.240741
+Statistics,Local eligible,FT,22562,12,0,0,10,0.100000,22562,108,321.963472
+Statistics,Local eligible,FT,22562,12,0,3000,10,0.100000,58562,108,835.689427
+Statistics,Local eligible,FT,22562,12,0,0,20,0.000000,22562,228,98.956140
+Statistics,Local eligible,FT,22562,12,0,3000,20,0.000000,58562,228,256.850877
+Statistics,Local eligible,FT,22562,12,0,0,20,0.100000,22562,228,228.031963
+Statistics,Local eligible,FT,22562,12,0,3000,20,0.100000,58562,228,591.880500
+Statistics,Local eligible,FT,22562,12,6,0,1,0.000000,22562,0,
+Statistics,Local eligible,FT,22562,12,6,3000,1,0.000000,76562,0,
+Statistics,Local eligible,FT,22562,12,6,0,1,0.100000,22562,0,
+Statistics,Local eligible,FT,22562,12,6,3000,1,0.100000,76562,0,
+Statistics,Local eligible,FT,22562,12,6,0,3,0.000000,22562,18,1253.444444
+Statistics,Local eligible,FT,22562,12,6,3000,3,0.000000,76562,18,4253.444444
+Statistics,Local eligible,FT,22562,12,6,0,3,0.100000,22562,18,1349.168407
+Statistics,Local eligible,FT,22562,12,6,3000,3,0.100000,76562,18,4578.274601
+Statistics,Local eligible,FT,22562,12,6,0,5,0.000000,22562,42,537.190476
+Statistics,Local eligible,FT,22562,12,6,3000,5,0.000000,76562,42,1822.904762
+Statistics,Local eligible,FT,22562,12,6,0,5,0.100000,22562,42,639.500359
+Statistics,Local eligible,FT,22562,12,6,3000,5,0.100000,76562,42,2170.083615
+Statistics,Local eligible,FT,22562,12,6,0,10,0.000000,22562,102,221.196078
+Statistics,Local eligible,FT,22562,12,6,3000,10,0.000000,76562,102,750.607843
+Statistics,Local eligible,FT,22562,12,6,0,10,0.100000,22562,102,333.368114
+Statistics,Local eligible,FT,22562,12,6,3000,10,0.100000,76562,102,1131.252972
+Statistics,Local eligible,FT,22562,12,6,0,20,0.000000,22562,222,101.630631
+Statistics,Local eligible,FT,22562,12,6,3000,20,0.000000,76562,222,344.873874
+Statistics,Local eligible,FT,22562,12,6,0,20,0.100000,22562,222,229.974871
+Statistics,Local eligible,FT,22562,12,6,3000,20,0.100000,76562,222,780.397841
+Statistics,Local eligible,FT,22562,24,0,0,1,0.000000,22562,0,
+Statistics,Local eligible,FT,22562,24,0,3000,1,0.000000,94562,0,
+Statistics,Local eligible,FT,22562,24,0,0,1,0.100000,22562,0,
+Statistics,Local eligible,FT,22562,24,0,3000,1,0.100000,94562,0,
+Statistics,Local eligible,FT,22562,24,0,0,3,0.000000,22562,12,1880.166667
+Statistics,Local eligible,FT,22562,24,0,3000,3,0.000000,94562,12,7880.166667
+Statistics,Local eligible,FT,22562,24,0,0,3,0.100000,22562,12,1972.282264
+Statistics,Local eligible,FT,22562,24,0,3000,3,0.100000,94562,12,8266.242151
+Statistics,Local eligible,FT,22562,24,0,0,5,0.000000,22562,36,626.722222
+Statistics,Local eligible,FT,22562,24,0,3000,5,0.000000,94562,36,2626.722222
+Statistics,Local eligible,FT,22562,24,0,0,5,0.100000,22562,36,727.779433
+Statistics,Local eligible,FT,22562,24,0,3000,5,0.100000,94562,36,3050.273856
+Statistics,Local eligible,FT,22562,24,0,0,10,0.000000,22562,96,235.020833
+Statistics,Local eligible,FT,22562,24,0,3000,10,0.000000,94562,96,985.020833
+Statistics,Local eligible,FT,22562,24,0,0,10,0.100000,22562,96,346.298281
+Statistics,Local eligible,FT,22562,24,0,3000,10,0.100000,94562,96,1451.407592
+Statistics,Local eligible,FT,22562,24,0,0,20,0.000000,22562,216,104.453704
+Statistics,Local eligible,FT,22562,24,0,3000,20,0.000000,94562,216,437.787037
+Statistics,Local eligible,FT,22562,24,0,0,20,0.100000,22562,216,232.059044
+Statistics,Local eligible,FT,22562,24,0,3000,20,0.100000,94562,216,972.607362
+Statistics,Local eligible,FT,22562,24,6,0,1,0.000000,22562,0,
+Statistics,Local eligible,FT,22562,24,6,3000,1,0.000000,112562,0,
+Statistics,Local eligible,FT,22562,24,6,0,1,0.100000,22562,0,
+Statistics,Local eligible,FT,22562,24,6,3000,1,0.100000,112562,0,
+Statistics,Local eligible,FT,22562,24,6,0,3,0.000000,22562,6,3760.333333
+Statistics,Local eligible,FT,22562,24,6,3000,3,0.000000,112562,6,18760.333333
+Statistics,Local eligible,FT,22562,24,6,0,3,0.100000,22562,6,3843.353506
+Statistics,Local eligible,FT,22562,24,6,3000,3,0.100000,112562,6,19174.521645
+Statistics,Local eligible,FT,22562,24,6,0,5,0.000000,22562,30,752.066667
+Statistics,Local eligible,FT,22562,24,6,3000,5,0.000000,112562,30,3752.066667
+Statistics,Local eligible,FT,22562,24,6,0,5,0.100000,22562,30,851.713016
+Statistics,Local eligible,FT,22562,24,6,3000,5,0.100000,112562,30,4249.203105
+Statistics,Local eligible,FT,22562,24,6,0,10,0.000000,22562,90,250.688889
+Statistics,Local eligible,FT,22562,24,6,3000,10,0.000000,112562,90,1250.688889
+Statistics,Local eligible,FT,22562,24,6,0,10,0.100000,22562,90,361.060045
+Statistics,Local eligible,FT,22562,24,6,3000,10,0.100000,112562,90,1801.331479
+Statistics,Local eligible,FT,22562,24,6,0,20,0.000000,22562,210,107.438095
+Statistics,Local eligible,FT,22562,24,6,3000,20,0.000000,112562,210,536.009524
+Statistics,Local eligible,FT,22562,24,6,0,20,0.100000,22562,210,234.297246
+Statistics,Local eligible,FT,22562,24,6,3000,20,0.100000,112562,210,1168.910850
+Statistics,International alumni eligible,FT,41856,12,0,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,FT,41856,12,0,3000,1,0.000000,77856,0,
+Statistics,International alumni eligible,FT,41856,12,0,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,FT,41856,12,0,3000,1,0.100000,77856,0,
+Statistics,International alumni eligible,FT,41856,12,0,0,3,0.000000,41856,24,1744.000000
+Statistics,International alumni eligible,FT,41856,12,0,3000,3,0.000000,77856,24,3244.000000
+Statistics,International alumni eligible,FT,41856,12,0,0,3,0.100000,41856,24,1925.730885
+Statistics,International alumni eligible,FT,41856,12,0,3000,3,0.100000,77856,24,3582.036118
+Statistics,International alumni eligible,FT,41856,12,0,0,5,0.000000,41856,48,872.000000
+Statistics,International alumni eligible,FT,41856,12,0,3000,5,0.000000,77856,48,1622.000000
+Statistics,International alumni eligible,FT,41856,12,0,0,5,0.100000,41856,48,1063.939715
+Statistics,International alumni eligible,FT,41856,12,0,3000,5,0.100000,77856,48,1979.025480
+Statistics,International alumni eligible,FT,41856,12,0,0,10,0.000000,41856,108,387.555556
+Statistics,International alumni eligible,FT,41856,12,0,3000,10,0.000000,77856,108,720.888889
+Statistics,International alumni eligible,FT,41856,12,0,0,10,0.100000,41856,108,597.292044
+Statistics,International alumni eligible,FT,41856,12,0,3000,10,0.100000,77856,108,1111.017999
+Statistics,International alumni eligible,FT,41856,12,0,0,20,0.000000,41856,228,183.578947
+Statistics,International alumni eligible,FT,41856,12,0,3000,20,0.000000,77856,228,341.473684
+Statistics,International alumni eligible,FT,41856,12,0,0,20,0.100000,41856,228,423.034565
+Statistics,International alumni eligible,FT,41856,12,0,3000,20,0.100000,77856,228,786.883101
+Statistics,International alumni eligible,FT,41856,12,6,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,FT,41856,12,6,3000,1,0.000000,95856,0,
+Statistics,International alumni eligible,FT,41856,12,6,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,FT,41856,12,6,3000,1,0.100000,95856,0,
+Statistics,International alumni eligible,FT,41856,12,6,0,3,0.000000,41856,18,2325.333333
+Statistics,International alumni eligible,FT,41856,12,6,3000,3,0.000000,95856,18,5325.333333
+Statistics,International alumni eligible,FT,41856,12,6,0,3,0.100000,41856,18,2502.916090
+Statistics,International alumni eligible,FT,41856,12,6,3000,3,0.100000,95856,18,5732.022284
+Statistics,International alumni eligible,FT,41856,12,6,0,5,0.000000,41856,42,996.571429
+Statistics,International alumni eligible,FT,41856,12,6,3000,5,0.000000,95856,42,2282.285714
+Statistics,International alumni eligible,FT,41856,12,6,0,5,0.100000,41856,42,1186.372088
+Statistics,International alumni eligible,FT,41856,12,6,3000,5,0.100000,95856,42,2716.955343
+Statistics,International alumni eligible,FT,41856,12,6,0,10,0.000000,41856,102,410.352941
+Statistics,International alumni eligible,FT,41856,12,6,3000,10,0.000000,95856,102,939.764706
+Statistics,International alumni eligible,FT,41856,12,6,0,10,0.100000,41856,102,618.449419
+Statistics,International alumni eligible,FT,41856,12,6,3000,10,0.100000,95856,102,1416.334277
+Statistics,International alumni eligible,FT,41856,12,6,0,20,0.000000,41856,222,188.540541
+Statistics,International alumni eligible,FT,41856,12,6,3000,20,0.000000,95856,222,431.783784
+Statistics,International alumni eligible,FT,41856,12,6,0,20,0.100000,41856,222,426.638960
+Statistics,International alumni eligible,FT,41856,12,6,3000,20,0.100000,95856,222,977.061929
+Statistics,International alumni eligible,FT,41856,24,0,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,FT,41856,24,0,3000,1,0.000000,113856,0,
+Statistics,International alumni eligible,FT,41856,24,0,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,FT,41856,24,0,3000,1,0.100000,113856,0,
+Statistics,International alumni eligible,FT,41856,24,0,0,3,0.000000,41856,12,3488.000000
+Statistics,International alumni eligible,FT,41856,24,0,3000,3,0.000000,113856,12,9488.000000
+Statistics,International alumni eligible,FT,41856,24,0,0,3,0.100000,41856,12,3658.888681
+Statistics,International alumni eligible,FT,41856,24,0,3000,3,0.100000,113856,12,9952.848569
+Statistics,International alumni eligible,FT,41856,24,0,0,5,0.000000,41856,36,1162.666667
+Statistics,International alumni eligible,FT,41856,24,0,3000,5,0.000000,113856,36,3162.666667
+Statistics,International alumni eligible,FT,41856,24,0,0,5,0.100000,41856,36,1350.143425
+Statistics,International alumni eligible,FT,41856,24,0,3000,5,0.100000,113856,36,3672.637848
+Statistics,International alumni eligible,FT,41856,24,0,0,10,0.000000,41856,96,436.000000
+Statistics,International alumni eligible,FT,41856,24,0,3000,10,0.000000,113856,96,1186.000000
+Statistics,International alumni eligible,FT,41856,24,0,0,10,0.100000,41856,96,642.436879
+Statistics,International alumni eligible,FT,41856,24,0,3000,10,0.100000,113856,96,1747.546189
+Statistics,International alumni eligible,FT,41856,24,0,0,20,0.000000,41856,216,193.777778
+Statistics,International alumni eligible,FT,41856,24,0,3000,20,0.000000,113856,216,527.111111
+Statistics,International alumni eligible,FT,41856,24,0,0,20,0.100000,41856,216,430.505423
+Statistics,International alumni eligible,FT,41856,24,0,3000,20,0.100000,113856,216,1171.053741
+Statistics,International alumni eligible,FT,41856,24,6,0,1,0.000000,41856,0,
+Statistics,International alumni eligible,FT,41856,24,6,3000,1,0.000000,131856,0,
+Statistics,International alumni eligible,FT,41856,24,6,0,1,0.100000,41856,0,
+Statistics,International alumni eligible,FT,41856,24,6,3000,1,0.100000,131856,0,
+Statistics,International alumni eligible,FT,41856,24,6,0,3,0.000000,41856,6,6976.000000
+Statistics,International alumni eligible,FT,41856,24,6,3000,3,0.000000,131856,6,21976.000000
+Statistics,International alumni eligible,FT,41856,24,6,0,3,0.100000,41856,6,7130.015262
+Statistics,International alumni eligible,FT,41856,24,6,3000,3,0.100000,131856,6,22461.183401
+Statistics,International alumni eligible,FT,41856,24,6,0,5,0.000000,41856,30,1395.200000
+Statistics,International alumni eligible,FT,41856,24,6,3000,5,0.000000,131856,30,4395.200000
+Statistics,International alumni eligible,FT,41856,24,6,0,5,0.100000,41856,30,1580.059391
+Statistics,International alumni eligible,FT,41856,24,6,3000,5,0.100000,131856,30,4977.549481
+Statistics,International alumni eligible,FT,41856,24,6,0,10,0.000000,41856,90,465.066667
+Statistics,International alumni eligible,FT,41856,24,6,3000,10,0.000000,131856,90,1465.066667
+Statistics,International alumni eligible,FT,41856,24,6,0,10,0.100000,41856,90,669.822235
+Statistics,International alumni eligible,FT,41856,24,6,3000,10,0.100000,131856,90,2110.093668
+Statistics,International alumni eligible,FT,41856,24,6,0,20,0.000000,41856,210,199.314286
+Statistics,International alumni eligible,FT,41856,24,6,3000,20,0.000000,131856,210,627.885714
+Statistics,International alumni eligible,FT,41856,24,6,0,20,0.100000,41856,210,434.657633
+Statistics,International alumni eligible,FT,41856,24,6,3000,20,0.100000,131856,210,1369.271237
+Statistics,International list,FT,52320,12,0,0,1,0.000000,52320,0,
+Statistics,International list,FT,52320,12,0,3000,1,0.000000,88320,0,
+Statistics,International list,FT,52320,12,0,0,1,0.100000,52320,0,
+Statistics,International list,FT,52320,12,0,3000,1,0.100000,88320,0,
+Statistics,International list,FT,52320,12,0,0,3,0.000000,52320,24,2180.000000
+Statistics,International list,FT,52320,12,0,3000,3,0.000000,88320,24,3680.000000
+Statistics,International list,FT,52320,12,0,0,3,0.100000,52320,24,2407.163606
+Statistics,International list,FT,52320,12,0,3000,3,0.100000,88320,24,4063.468840
+Statistics,International list,FT,52320,12,0,0,5,0.000000,52320,48,1090.000000
+Statistics,International list,FT,52320,12,0,3000,5,0.000000,88320,48,1840.000000
+Statistics,International list,FT,52320,12,0,0,5,0.100000,52320,48,1329.924644
+Statistics,International list,FT,52320,12,0,3000,5,0.100000,88320,48,2245.010409
+Statistics,International list,FT,52320,12,0,0,10,0.000000,52320,108,484.444444
+Statistics,International list,FT,52320,12,0,3000,10,0.000000,88320,108,817.777778
+Statistics,International list,FT,52320,12,0,0,10,0.100000,52320,108,746.615055
+Statistics,International list,FT,52320,12,0,3000,10,0.100000,88320,108,1260.341010
+Statistics,International list,FT,52320,12,0,0,20,0.000000,52320,228,229.473684
+Statistics,International list,FT,52320,12,0,3000,20,0.000000,88320,228,387.368421
+Statistics,International list,FT,52320,12,0,0,20,0.100000,52320,228,528.793206
+Statistics,International list,FT,52320,12,0,3000,20,0.100000,88320,228,892.641743
+Statistics,International list,FT,52320,12,6,0,1,0.000000,52320,0,
+Statistics,International list,FT,52320,12,6,3000,1,0.000000,106320,0,
+Statistics,International list,FT,52320,12,6,0,1,0.100000,52320,0,
+Statistics,International list,FT,52320,12,6,3000,1,0.100000,106320,0,
+Statistics,International list,FT,52320,12,6,0,3,0.000000,52320,18,2906.666667
+Statistics,International list,FT,52320,12,6,3000,3,0.000000,106320,18,5906.666667
+Statistics,International list,FT,52320,12,6,0,3,0.100000,52320,18,3128.645113
+Statistics,International list,FT,52320,12,6,3000,3,0.100000,106320,18,6357.751307
+Statistics,International list,FT,52320,12,6,0,5,0.000000,52320,42,1245.714286
+Statistics,International list,FT,52320,12,6,3000,5,0.000000,106320,42,2531.428571
+Statistics,International list,FT,52320,12,6,0,5,0.100000,52320,42,1482.965110
+Statistics,International list,FT,52320,12,6,3000,5,0.100000,106320,42,3013.548365
+Statistics,International list,FT,52320,12,6,0,10,0.000000,52320,102,512.941176
+Statistics,International list,FT,52320,12,6,3000,10,0.000000,106320,102,1042.352941
+Statistics,International list,FT,52320,12,6,0,10,0.100000,52320,102,773.061774
+Statistics,International list,FT,52320,12,6,3000,10,0.100000,106320,102,1570.946632
+Statistics,International list,FT,52320,12,6,0,20,0.000000,52320,222,235.675676
+Statistics,International list,FT,52320,12,6,3000,20,0.000000,106320,222,478.918919
+Statistics,International list,FT,52320,12,6,0,20,0.100000,52320,222,533.298699
+Statistics,International list,FT,52320,12,6,3000,20,0.100000,106320,222,1083.721669
+Statistics,International list,FT,52320,24,0,0,1,0.000000,52320,0,
+Statistics,International list,FT,52320,24,0,3000,1,0.000000,124320,0,
+Statistics,International list,FT,52320,24,0,0,1,0.100000,52320,0,
+Statistics,International list,FT,52320,24,0,3000,1,0.100000,124320,0,
+Statistics,International list,FT,52320,24,0,0,3,0.000000,52320,12,4360.000000
+Statistics,International list,FT,52320,24,0,3000,3,0.000000,124320,12,10360.000000
+Statistics,International list,FT,52320,24,0,0,3,0.100000,52320,12,4573.610851
+Statistics,International list,FT,52320,24,0,3000,3,0.100000,124320,12,10867.570739
+Statistics,International list,FT,52320,24,0,0,5,0.000000,52320,36,1453.333333
+Statistics,International list,FT,52320,24,0,3000,5,0.000000,124320,36,3453.333333
+Statistics,International list,FT,52320,24,0,0,5,0.100000,52320,36,1687.679281
+Statistics,International list,FT,52320,24,0,3000,5,0.100000,124320,36,4010.173704
+Statistics,International list,FT,52320,24,0,0,10,0.000000,52320,96,545.000000
+Statistics,International list,FT,52320,24,0,3000,10,0.000000,124320,96,1295.000000
+Statistics,International list,FT,52320,24,0,0,10,0.100000,52320,96,803.046099
+Statistics,International list,FT,52320,24,0,3000,10,0.100000,124320,96,1908.155409
+Statistics,International list,FT,52320,24,0,0,20,0.000000,52320,216,242.222222
+Statistics,International list,FT,52320,24,0,3000,20,0.000000,124320,216,575.555556
+Statistics,International list,FT,52320,24,0,0,20,0.100000,52320,216,538.131778
+Statistics,International list,FT,52320,24,0,3000,20,0.100000,124320,216,1278.680097
+Statistics,International list,FT,52320,24,6,0,1,0.000000,52320,0,
+Statistics,International list,FT,52320,24,6,3000,1,0.000000,142320,0,
+Statistics,International list,FT,52320,24,6,0,1,0.100000,52320,0,
+Statistics,International list,FT,52320,24,6,3000,1,0.100000,142320,0,
+Statistics,International list,FT,52320,24,6,0,3,0.000000,52320,6,8720.000000
+Statistics,International list,FT,52320,24,6,3000,3,0.000000,142320,6,23720.000000
+Statistics,International list,FT,52320,24,6,0,3,0.100000,52320,6,8912.519078
+Statistics,International list,FT,52320,24,6,3000,3,0.100000,142320,6,24243.687217
+Statistics,International list,FT,52320,24,6,0,5,0.000000,52320,30,1744.000000
+Statistics,International list,FT,52320,24,6,3000,5,0.000000,142320,30,4744.000000
+Statistics,International list,FT,52320,24,6,0,5,0.100000,52320,30,1975.074239
+Statistics,International list,FT,52320,24,6,3000,5,0.100000,142320,30,5372.564328
+Statistics,International list,FT,52320,24,6,0,10,0.000000,52320,90,581.333333
+Statistics,International list,FT,52320,24,6,3000,10,0.000000,142320,90,1581.333333
+Statistics,International list,FT,52320,24,6,0,10,0.100000,52320,90,837.277793
+Statistics,International list,FT,52320,24,6,3000,10,0.100000,142320,90,2277.549227
+Statistics,International list,FT,52320,24,6,0,20,0.000000,52320,210,249.142857
+Statistics,International list,FT,52320,24,6,3000,20,0.000000,142320,210,677.714286
+Statistics,International list,FT,52320,24,6,0,20,0.100000,52320,210,543.322042
+Statistics,International list,FT,52320,24,6,3000,20,0.100000,142320,210,1477.935645
+DSML,Local eligible,PT,29866,24,0,0,1,0.000000,29866,0,
+DSML,Local eligible,PT,29866,24,0,0,1,0.100000,29866,0,
+DSML,Local eligible,PT,29866,24,0,0,3,0.000000,29866,12,2488.833333
+DSML,Local eligible,PT,29866,24,0,0,3,0.100000,29866,12,2610.769528
+DSML,Local eligible,PT,29866,24,0,0,5,0.000000,29866,36,829.611111
+DSML,Local eligible,PT,29866,24,0,0,5,0.100000,29866,36,963.383590
+DSML,Local eligible,PT,29866,24,0,0,10,0.000000,29866,96,311.104167
+DSML,Local eligible,PT,29866,24,0,0,10,0.100000,29866,96,458.405481
+DSML,Local eligible,PT,29866,24,0,0,20,0.000000,29866,216,138.268519
+DSML,Local eligible,PT,29866,24,0,0,20,0.100000,29866,216,307.183557
+DSML,Local eligible,PT,29866,24,6,0,1,0.000000,29866,0,
+DSML,Local eligible,PT,29866,24,6,0,1,0.100000,29866,0,
+DSML,Local eligible,PT,29866,24,6,0,3,0.000000,29866,6,4977.666667
+DSML,Local eligible,PT,29866,24,6,0,3,0.100000,29866,6,5087.562974
+DSML,Local eligible,PT,29866,24,6,0,5,0.000000,29866,30,995.533333
+DSML,Local eligible,PT,29866,24,6,0,5,0.100000,29866,30,1127.438211
+DSML,Local eligible,PT,29866,24,6,0,10,0.000000,29866,90,331.844444
+DSML,Local eligible,PT,29866,24,6,0,10,0.100000,29866,90,477.946074
+DSML,Local eligible,PT,29866,24,6,0,20,0.000000,29866,210,142.219048
+DSML,Local eligible,PT,29866,24,6,0,20,0.100000,29866,210,310.146332
+DSML,Local eligible,PT,29866,48,0,0,1,0.000000,29866,0,
+DSML,Local eligible,PT,29866,48,0,0,1,0.100000,29866,0,
+DSML,Local eligible,PT,29866,48,0,0,3,0.000000,29866,0,
+DSML,Local eligible,PT,29866,48,0,0,3,0.100000,29866,0,
+DSML,Local eligible,PT,29866,48,0,0,5,0.000000,29866,12,2488.833333
+DSML,Local eligible,PT,29866,48,0,0,5,0.100000,29866,12,2610.769528
+DSML,Local eligible,PT,29866,48,0,0,10,0.000000,29866,72,414.805556
+DSML,Local eligible,PT,29866,48,0,0,10,0.100000,29866,72,557.191203
+DSML,Local eligible,PT,29866,48,0,0,20,0.000000,29866,192,155.552083
+DSML,Local eligible,PT,29866,48,0,0,20,0.100000,29866,192,320.458573
+DSML,Local eligible,PT,29866,48,6,0,1,0.000000,29866,0,
+DSML,Local eligible,PT,29866,48,6,0,1,0.100000,29866,0,
+DSML,Local eligible,PT,29866,48,6,0,3,0.000000,29866,0,
+DSML,Local eligible,PT,29866,48,6,0,3,0.100000,29866,0,
+DSML,Local eligible,PT,29866,48,6,0,5,0.000000,29866,6,4977.666667
+DSML,Local eligible,PT,29866,48,6,0,5,0.100000,29866,6,5087.562974
+DSML,Local eligible,PT,29866,48,6,0,10,0.000000,29866,66,452.515152
+DSML,Local eligible,PT,29866,48,6,0,10,0.100000,29866,66,593.610345
+DSML,Local eligible,PT,29866,48,6,0,20,0.000000,29866,186,160.569892
+DSML,Local eligible,PT,29866,48,6,0,20,0.100000,29866,186,324.450378
+DSML,International alumni eligible,PT,47088,24,0,0,1,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,24,0,0,1,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,24,0,0,3,0.000000,47088,12,3924.000000
+DSML,International alumni eligible,PT,47088,24,0,0,3,0.100000,47088,12,4116.249766
+DSML,International alumni eligible,PT,47088,24,0,0,5,0.000000,47088,36,1308.000000
+DSML,International alumni eligible,PT,47088,24,0,0,5,0.100000,47088,36,1518.911353
+DSML,International alumni eligible,PT,47088,24,0,0,10,0.000000,47088,96,490.500000
+DSML,International alumni eligible,PT,47088,24,0,0,10,0.100000,47088,96,722.741489
+DSML,International alumni eligible,PT,47088,24,0,0,20,0.000000,47088,216,218.000000
+DSML,International alumni eligible,PT,47088,24,0,0,20,0.100000,47088,216,484.318600
+DSML,International alumni eligible,PT,47088,24,6,0,1,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,24,6,0,1,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,24,6,0,3,0.000000,47088,6,7848.000000
+DSML,International alumni eligible,PT,47088,24,6,0,3,0.100000,47088,6,8021.267170
+DSML,International alumni eligible,PT,47088,24,6,0,5,0.000000,47088,30,1569.600000
+DSML,International alumni eligible,PT,47088,24,6,0,5,0.100000,47088,30,1777.566815
+DSML,International alumni eligible,PT,47088,24,6,0,10,0.000000,47088,90,523.200000
+DSML,International alumni eligible,PT,47088,24,6,0,10,0.100000,47088,90,753.550014
+DSML,International alumni eligible,PT,47088,24,6,0,20,0.000000,47088,210,224.228571
+DSML,International alumni eligible,PT,47088,24,6,0,20,0.100000,47088,210,488.989837
+DSML,International alumni eligible,PT,47088,48,0,0,1,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,48,0,0,1,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,48,0,0,3,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,48,0,0,3,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,48,0,0,5,0.000000,47088,12,3924.000000
+DSML,International alumni eligible,PT,47088,48,0,0,5,0.100000,47088,12,4116.249766
+DSML,International alumni eligible,PT,47088,48,0,0,10,0.000000,47088,72,654.000000
+DSML,International alumni eligible,PT,47088,48,0,0,10,0.100000,47088,72,878.491239
+DSML,International alumni eligible,PT,47088,48,0,0,20,0.000000,47088,192,245.250000
+DSML,International alumni eligible,PT,47088,48,0,0,20,0.100000,47088,192,505.248554
+DSML,International alumni eligible,PT,47088,48,6,0,1,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,48,6,0,1,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,48,6,0,3,0.000000,47088,0,
+DSML,International alumni eligible,PT,47088,48,6,0,3,0.100000,47088,0,
+DSML,International alumni eligible,PT,47088,48,6,0,5,0.000000,47088,6,7848.000000
+DSML,International alumni eligible,PT,47088,48,6,0,5,0.100000,47088,6,8021.267170
+DSML,International alumni eligible,PT,47088,48,6,0,10,0.000000,47088,66,713.454545
+DSML,International alumni eligible,PT,47088,48,6,0,10,0.100000,47088,66,935.911201
+DSML,International alumni eligible,PT,47088,48,6,0,20,0.000000,47088,186,253.161290
+DSML,International alumni eligible,PT,47088,48,6,0,20,0.100000,47088,186,511.542202
+DSML,International list,PT,58860,24,0,0,1,0.000000,58860,0,
+DSML,International list,PT,58860,24,0,0,1,0.100000,58860,0,
+DSML,International list,PT,58860,24,0,0,3,0.000000,58860,12,4905.000000
+DSML,International list,PT,58860,24,0,0,3,0.100000,58860,12,5145.312208
+DSML,International list,PT,58860,24,0,0,5,0.000000,58860,36,1635.000000
+DSML,International list,PT,58860,24,0,0,5,0.100000,58860,36,1898.639191
+DSML,International list,PT,58860,24,0,0,10,0.000000,58860,96,613.125000
+DSML,International list,PT,58860,24,0,0,10,0.100000,58860,96,903.426861
+DSML,International list,PT,58860,24,0,0,20,0.000000,58860,216,272.500000
+DSML,International list,PT,58860,24,0,0,20,0.100000,58860,216,605.398250
+DSML,International list,PT,58860,24,6,0,1,0.000000,58860,0,
+DSML,International list,PT,58860,24,6,0,1,0.100000,58860,0,
+DSML,International list,PT,58860,24,6,0,3,0.000000,58860,6,9810.000000
+DSML,International list,PT,58860,24,6,0,3,0.100000,58860,6,10026.583963
+DSML,International list,PT,58860,24,6,0,5,0.000000,58860,30,1962.000000
+DSML,International list,PT,58860,24,6,0,5,0.100000,58860,30,2221.958519
+DSML,International list,PT,58860,24,6,0,10,0.000000,58860,90,654.000000
+DSML,International list,PT,58860,24,6,0,10,0.100000,58860,90,941.937517
+DSML,International list,PT,58860,24,6,0,20,0.000000,58860,210,280.285714
+DSML,International list,PT,58860,24,6,0,20,0.100000,58860,210,611.237297
+DSML,International list,PT,58860,48,0,0,1,0.000000,58860,0,
+DSML,International list,PT,58860,48,0,0,1,0.100000,58860,0,
+DSML,International list,PT,58860,48,0,0,3,0.000000,58860,0,
+DSML,International list,PT,58860,48,0,0,3,0.100000,58860,0,
+DSML,International list,PT,58860,48,0,0,5,0.000000,58860,12,4905.000000
+DSML,International list,PT,58860,48,0,0,5,0.100000,58860,12,5145.312208
+DSML,International list,PT,58860,48,0,0,10,0.000000,58860,72,817.500000
+DSML,International list,PT,58860,48,0,0,10,0.100000,58860,72,1098.114049
+DSML,International list,PT,58860,48,0,0,20,0.000000,58860,192,306.562500
+DSML,International list,PT,58860,48,0,0,20,0.100000,58860,192,631.560692
+DSML,International list,PT,58860,48,6,0,1,0.000000,58860,0,
+DSML,International list,PT,58860,48,6,0,1,0.100000,58860,0,
+DSML,International list,PT,58860,48,6,0,3,0.000000,58860,0,
+DSML,International list,PT,58860,48,6,0,3,0.100000,58860,0,
+DSML,International list,PT,58860,48,6,0,5,0.000000,58860,6,9810.000000
+DSML,International list,PT,58860,48,6,0,5,0.100000,58860,6,10026.583963
+DSML,International list,PT,58860,48,6,0,10,0.000000,58860,66,891.818182
+DSML,International list,PT,58860,48,6,0,10,0.100000,58860,66,1169.889002
+DSML,International list,PT,58860,48,6,0,20,0.000000,58860,186,316.451613
+DSML,International list,PT,58860,48,6,0,20,0.100000,58860,186,639.427752
+DSML,Local eligible,FT,29866,12,0,0,1,0.000000,29866,0,
+DSML,Local eligible,FT,29866,12,0,3000,1,0.000000,65866,0,
+DSML,Local eligible,FT,29866,12,0,0,1,0.100000,29866,0,
+DSML,Local eligible,FT,29866,12,0,3000,1,0.100000,65866,0,
+DSML,Local eligible,FT,29866,12,0,0,3,0.000000,29866,24,1244.416667
+DSML,Local eligible,FT,29866,12,0,3000,3,0.000000,65866,24,2744.416667
+DSML,Local eligible,FT,29866,12,0,0,3,0.100000,29866,24,1374.089225
+DSML,Local eligible,FT,29866,12,0,3000,3,0.100000,65866,24,3030.394459
+DSML,Local eligible,FT,29866,12,0,0,5,0.000000,29866,48,622.208333
+DSML,Local eligible,FT,29866,12,0,3000,5,0.000000,65866,48,1372.208333
+DSML,Local eligible,FT,29866,12,0,0,5,0.100000,29866,48,759.165318
+DSML,Local eligible,FT,29866,12,0,3000,5,0.100000,65866,48,1674.251082
+DSML,Local eligible,FT,29866,12,0,0,10,0.000000,29866,108,276.537037
+DSML,Local eligible,FT,29866,12,0,3000,10,0.000000,65866,108,609.870370
+DSML,Local eligible,FT,29866,12,0,0,10,0.100000,29866,108,426.192760
+DSML,Local eligible,FT,29866,12,0,3000,10,0.100000,65866,108,939.918716
+DSML,Local eligible,FT,29866,12,0,0,20,0.000000,29866,228,130.991228
+DSML,Local eligible,FT,29866,12,0,3000,20,0.000000,65866,228,288.885965
+DSML,Local eligible,FT,29866,12,0,0,20,0.100000,29866,228,301.852789
+DSML,Local eligible,FT,29866,12,0,3000,20,0.100000,65866,228,665.701325
+DSML,Local eligible,FT,29866,12,6,0,1,0.000000,29866,0,
+DSML,Local eligible,FT,29866,12,6,3000,1,0.000000,83866,0,
+DSML,Local eligible,FT,29866,12,6,0,1,0.100000,29866,0,
+DSML,Local eligible,FT,29866,12,6,3000,1,0.100000,83866,0,
+DSML,Local eligible,FT,29866,12,6,0,3,0.000000,29866,18,1659.222222
+DSML,Local eligible,FT,29866,12,6,3000,3,0.000000,83866,18,4659.222222
+DSML,Local eligible,FT,29866,12,6,0,3,0.100000,29866,18,1785.934919
+DSML,Local eligible,FT,29866,12,6,3000,3,0.100000,83866,18,5015.041113
+DSML,Local eligible,FT,29866,12,6,0,5,0.000000,29866,42,711.095238
+DSML,Local eligible,FT,29866,12,6,3000,5,0.000000,83866,42,1996.809524
+DSML,Local eligible,FT,29866,12,6,0,5,0.100000,29866,42,846.525917
+DSML,Local eligible,FT,29866,12,6,3000,5,0.100000,83866,42,2377.109172
+DSML,Local eligible,FT,29866,12,6,0,10,0.000000,29866,102,292.803922
+DSML,Local eligible,FT,29866,12,6,3000,10,0.000000,83866,102,822.215686
+DSML,Local eligible,FT,29866,12,6,0,10,0.100000,29866,102,441.289429
+DSML,Local eligible,FT,29866,12,6,3000,10,0.100000,83866,102,1239.174287
+DSML,Local eligible,FT,29866,12,6,0,20,0.000000,29866,222,134.531532
+DSML,Local eligible,FT,29866,12,6,3000,20,0.000000,83866,222,377.774775
+DSML,Local eligible,FT,29866,12,6,0,20,0.100000,29866,222,304.424674
+DSML,Local eligible,FT,29866,12,6,3000,20,0.100000,83866,222,854.847644
+DSML,Local eligible,FT,29866,24,0,0,1,0.000000,29866,0,
+DSML,Local eligible,FT,29866,24,0,3000,1,0.000000,101866,0,
+DSML,Local eligible,FT,29866,24,0,0,1,0.100000,29866,0,
+DSML,Local eligible,FT,29866,24,0,3000,1,0.100000,101866,0,
+DSML,Local eligible,FT,29866,24,0,0,3,0.000000,29866,12,2488.833333
+DSML,Local eligible,FT,29866,24,0,3000,3,0.000000,101866,12,8488.833333
+DSML,Local eligible,FT,29866,24,0,0,3,0.100000,29866,12,2610.769528
+DSML,Local eligible,FT,29866,24,0,3000,3,0.100000,101866,12,8904.729415
+DSML,Local eligible,FT,29866,24,0,0,5,0.000000,29866,36,829.611111
+DSML,Local eligible,FT,29866,24,0,3000,5,0.000000,101866,36,2829.611111
+DSML,Local eligible,FT,29866,24,0,0,5,0.100000,29866,36,963.383590
+DSML,Local eligible,FT,29866,24,0,3000,5,0.100000,101866,36,3285.878013
+DSML,Local eligible,FT,29866,24,0,0,10,0.000000,29866,96,311.104167
+DSML,Local eligible,FT,29866,24,0,3000,10,0.000000,101866,96,1061.104167
+DSML,Local eligible,FT,29866,24,0,0,10,0.100000,29866,96,458.405481
+DSML,Local eligible,FT,29866,24,0,3000,10,0.100000,101866,96,1563.514792
+DSML,Local eligible,FT,29866,24,0,0,20,0.000000,29866,216,138.268519
+DSML,Local eligible,FT,29866,24,0,3000,20,0.000000,101866,216,471.601852
+DSML,Local eligible,FT,29866,24,0,0,20,0.100000,29866,216,307.183557
+DSML,Local eligible,FT,29866,24,0,3000,20,0.100000,101866,216,1047.731875
+DSML,Local eligible,FT,29866,24,6,0,1,0.000000,29866,0,
+DSML,Local eligible,FT,29866,24,6,3000,1,0.000000,119866,0,
+DSML,Local eligible,FT,29866,24,6,0,1,0.100000,29866,0,
+DSML,Local eligible,FT,29866,24,6,3000,1,0.100000,119866,0,
+DSML,Local eligible,FT,29866,24,6,0,3,0.000000,29866,6,4977.666667
+DSML,Local eligible,FT,29866,24,6,3000,3,0.000000,119866,6,19977.666667
+DSML,Local eligible,FT,29866,24,6,0,3,0.100000,29866,6,5087.562974
+DSML,Local eligible,FT,29866,24,6,3000,3,0.100000,119866,6,20418.731113
+DSML,Local eligible,FT,29866,24,6,0,5,0.000000,29866,30,995.533333
+DSML,Local eligible,FT,29866,24,6,3000,5,0.000000,119866,30,3995.533333
+DSML,Local eligible,FT,29866,24,6,0,5,0.100000,29866,30,1127.438211
+DSML,Local eligible,FT,29866,24,6,3000,5,0.100000,119866,30,4524.928301
+DSML,Local eligible,FT,29866,24,6,0,10,0.000000,29866,90,331.844444
+DSML,Local eligible,FT,29866,24,6,3000,10,0.000000,119866,90,1331.844444
+DSML,Local eligible,FT,29866,24,6,0,10,0.100000,29866,90,477.946074
+DSML,Local eligible,FT,29866,24,6,3000,10,0.100000,119866,90,1918.217507
+DSML,Local eligible,FT,29866,24,6,0,20,0.000000,29866,210,142.219048
+DSML,Local eligible,FT,29866,24,6,3000,20,0.000000,119866,210,570.790476
+DSML,Local eligible,FT,29866,24,6,0,20,0.100000,29866,210,310.146332
+DSML,Local eligible,FT,29866,24,6,3000,20,0.100000,119866,210,1244.759936
+DSML,International alumni eligible,FT,47088,12,0,0,1,0.000000,47088,0,
+DSML,International alumni eligible,FT,47088,12,0,3000,1,0.000000,83088,0,
+DSML,International alumni eligible,FT,47088,12,0,0,1,0.100000,47088,0,
+DSML,International alumni eligible,FT,47088,12,0,3000,1,0.100000,83088,0,
+DSML,International alumni eligible,FT,47088,12,0,0,3,0.000000,47088,24,1962.000000
+DSML,International alumni eligible,FT,47088,12,0,3000,3,0.000000,83088,24,3462.000000
+DSML,International alumni eligible,FT,47088,12,0,0,3,0.100000,47088,24,2166.447245
+DSML,International alumni eligible,FT,47088,12,0,3000,3,0.100000,83088,24,3822.752479
+DSML,International alumni eligible,FT,47088,12,0,0,5,0.000000,47088,48,981.000000
+DSML,International alumni eligible,FT,47088,12,0,3000,5,0.000000,83088,48,1731.000000
+DSML,International alumni eligible,FT,47088,12,0,0,5,0.100000,47088,48,1196.932180
+DSML,International alumni eligible,FT,47088,12,0,3000,5,0.100000,83088,48,2112.017944
+DSML,International alumni eligible,FT,47088,12,0,0,10,0.000000,47088,108,436.000000
+DSML,International alumni eligible,FT,47088,12,0,3000,10,0.000000,83088,108,769.333333
+DSML,International alumni eligible,FT,47088,12,0,0,10,0.100000,47088,108,671.953549
+DSML,International alumni eligible,FT,47088,12,0,3000,10,0.100000,83088,108,1185.679504
+DSML,International alumni eligible,FT,47088,12,0,0,20,0.000000,47088,228,206.526316
+DSML,International alumni eligible,FT,47088,12,0,3000,20,0.000000,83088,228,364.421053
+DSML,International alumni eligible,FT,47088,12,0,0,20,0.100000,47088,228,475.913886
+DSML,International alumni eligible,FT,47088,12,0,3000,20,0.100000,83088,228,839.762422
+DSML,International alumni eligible,FT,47088,12,6,0,1,0.000000,47088,0,
+DSML,International alumni eligible,FT,47088,12,6,3000,1,0.000000,101088,0,
+DSML,International alumni eligible,FT,47088,12,6,0,1,0.100000,47088,0,
+DSML,International alumni eligible,FT,47088,12,6,3000,1,0.100000,101088,0,
+DSML,International alumni eligible,FT,47088,12,6,0,3,0.000000,47088,18,2616.000000
+DSML,International alumni eligible,FT,47088,12,6,3000,3,0.000000,101088,18,5616.000000
+DSML,International alumni eligible,FT,47088,12,6,0,3,0.100000,47088,18,2815.780601
+DSML,International alumni eligible,FT,47088,12,6,3000,3,0.100000,101088,18,6044.886796
+DSML,International alumni eligible,FT,47088,12,6,0,5,0.000000,47088,42,1121.142857
+DSML,International alumni eligible,FT,47088,12,6,3000,5,0.000000,101088,42,2406.857143
+DSML,International alumni eligible,FT,47088,12,6,0,5,0.100000,47088,42,1334.668599
+DSML,International alumni eligible,FT,47088,12,6,3000,5,0.100000,101088,42,2865.251854
+DSML,International alumni eligible,FT,47088,12,6,0,10,0.000000,47088,102,461.647059
+DSML,International alumni eligible,FT,47088,12,6,3000,10,0.000000,101088,102,991.058824
+DSML,International alumni eligible,FT,47088,12,6,0,10,0.100000,47088,102,695.755596
+DSML,International alumni eligible,FT,47088,12,6,3000,10,0.100000,101088,102,1493.640454
+DSML,International alumni eligible,FT,47088,12,6,0,20,0.000000,47088,222,212.108108
+DSML,International alumni eligible,FT,47088,12,6,3000,20,0.000000,101088,222,455.351351
+DSML,International alumni eligible,FT,47088,12,6,0,20,0.100000,47088,222,479.968830
+DSML,International alumni eligible,FT,47088,12,6,3000,20,0.100000,101088,222,1030.391799
+DSML,International alumni eligible,FT,47088,24,0,0,1,0.000000,47088,0,
+DSML,International alumni eligible,FT,47088,24,0,3000,1,0.000000,119088,0,
+DSML,International alumni eligible,FT,47088,24,0,0,1,0.100000,47088,0,
+DSML,International alumni eligible,FT,47088,24,0,3000,1,0.100000,119088,0,
+DSML,International alumni eligible,FT,47088,24,0,0,3,0.000000,47088,12,3924.000000
+DSML,International alumni eligible,FT,47088,24,0,3000,3,0.000000,119088,12,9924.000000
+DSML,International alumni eligible,FT,47088,24,0,0,3,0.100000,47088,12,4116.249766
+DSML,International alumni eligible,FT,47088,24,0,3000,3,0.100000,119088,12,10410.209654
+DSML,International alumni eligible,FT,47088,24,0,0,5,0.000000,47088,36,1308.000000
+DSML,International alumni eligible,FT,47088,24,0,3000,5,0.000000,119088,36,3308.000000
+DSML,International alumni eligible,FT,47088,24,0,0,5,0.100000,47088,36,1518.911353
+DSML,International alumni eligible,FT,47088,24,0,3000,5,0.100000,119088,36,3841.405776
+DSML,International alumni eligible,FT,47088,24,0,0,10,0.000000,47088,96,490.500000
+DSML,International alumni eligible,FT,47088,24,0,3000,10,0.000000,119088,96,1240.500000
+DSML,International alumni eligible,FT,47088,24,0,0,10,0.100000,47088,96,722.741489
+DSML,International alumni eligible,FT,47088,24,0,3000,10,0.100000,119088,96,1827.850799
+DSML,International alumni eligible,FT,47088,24,0,0,20,0.000000,47088,216,218.000000
+DSML,International alumni eligible,FT,47088,24,0,3000,20,0.000000,119088,216,551.333333
+DSML,International alumni eligible,FT,47088,24,0,0,20,0.100000,47088,216,484.318600
+DSML,International alumni eligible,FT,47088,24,0,3000,20,0.100000,119088,216,1224.866919
+DSML,International alumni eligible,FT,47088,24,6,0,1,0.000000,47088,0,
+DSML,International alumni eligible,FT,47088,24,6,3000,1,0.000000,137088,0,
+DSML,International alumni eligible,FT,47088,24,6,0,1,0.100000,47088,0,
+DSML,International alumni eligible,FT,47088,24,6,3000,1,0.100000,137088,0,
+DSML,International alumni eligible,FT,47088,24,6,0,3,0.000000,47088,6,7848.000000
+DSML,International alumni eligible,FT,47088,24,6,3000,3,0.000000,137088,6,22848.000000
+DSML,International alumni eligible,FT,47088,24,6,0,3,0.100000,47088,6,8021.267170
+DSML,International alumni eligible,FT,47088,24,6,3000,3,0.100000,137088,6,23352.435309
+DSML,International alumni eligible,FT,47088,24,6,0,5,0.000000,47088,30,1569.600000
+DSML,International alumni eligible,FT,47088,24,6,3000,5,0.000000,137088,30,4569.600000
+DSML,International alumni eligible,FT,47088,24,6,0,5,0.100000,47088,30,1777.566815
+DSML,International alumni eligible,FT,47088,24,6,3000,5,0.100000,137088,30,5175.056904
+DSML,International alumni eligible,FT,47088,24,6,0,10,0.000000,47088,90,523.200000
+DSML,International alumni eligible,FT,47088,24,6,3000,10,0.000000,137088,90,1523.200000
+DSML,International alumni eligible,FT,47088,24,6,0,10,0.100000,47088,90,753.550014
+DSML,International alumni eligible,FT,47088,24,6,3000,10,0.100000,137088,90,2193.821447
+DSML,International alumni eligible,FT,47088,24,6,0,20,0.000000,47088,210,224.228571
+DSML,International alumni eligible,FT,47088,24,6,3000,20,0.000000,137088,210,652.800000
+DSML,International alumni eligible,FT,47088,24,6,0,20,0.100000,47088,210,488.989837
+DSML,International alumni eligible,FT,47088,24,6,3000,20,0.100000,137088,210,1423.603441
+DSML,International list,FT,58860,12,0,0,1,0.000000,58860,0,
+DSML,International list,FT,58860,12,0,3000,1,0.000000,94860,0,
+DSML,International list,FT,58860,12,0,0,1,0.100000,58860,0,
+DSML,International list,FT,58860,12,0,3000,1,0.100000,94860,0,
+DSML,International list,FT,58860,12,0,0,3,0.000000,58860,24,2452.500000
+DSML,International list,FT,58860,12,0,3000,3,0.000000,94860,24,3952.500000
+DSML,International list,FT,58860,12,0,0,3,0.100000,58860,24,2708.059057
+DSML,International list,FT,58860,12,0,3000,3,0.100000,94860,24,4364.364290
+DSML,International list,FT,58860,12,0,0,5,0.000000,58860,48,1226.250000
+DSML,International list,FT,58860,12,0,3000,5,0.000000,94860,48,1976.250000
+DSML,International list,FT,58860,12,0,0,5,0.100000,58860,48,1496.165225
+DSML,International list,FT,58860,12,0,3000,5,0.100000,94860,48,2411.250989
+DSML,International list,FT,58860,12,0,0,10,0.000000,58860,108,545.000000
+DSML,International list,FT,58860,12,0,3000,10,0.000000,94860,108,878.333333
+DSML,International list,FT,58860,12,0,0,10,0.100000,58860,108,839.941937
+DSML,International list,FT,58860,12,0,3000,10,0.100000,94860,108,1353.667892
+DSML,International list,FT,58860,12,0,0,20,0.000000,58860,228,258.157895
+DSML,International list,FT,58860,12,0,3000,20,0.000000,94860,228,416.052632
+DSML,International list,FT,58860,12,0,0,20,0.100000,58860,228,594.892357
+DSML,International list,FT,58860,12,0,3000,20,0.100000,94860,228,958.740893
+DSML,International list,FT,58860,12,6,0,1,0.000000,58860,0,
+DSML,International list,FT,58860,12,6,3000,1,0.000000,112860,0,
+DSML,International list,FT,58860,12,6,0,1,0.100000,58860,0,
+DSML,International list,FT,58860,12,6,3000,1,0.100000,112860,0,
+DSML,International list,FT,58860,12,6,0,3,0.000000,58860,18,3270.000000
+DSML,International list,FT,58860,12,6,3000,3,0.000000,112860,18,6270.000000
+DSML,International list,FT,58860,12,6,0,3,0.100000,58860,18,3519.725752
+DSML,International list,FT,58860,12,6,3000,3,0.100000,112860,18,6748.831946
+DSML,International list,FT,58860,12,6,0,5,0.000000,58860,42,1401.428571
+DSML,International list,FT,58860,12,6,3000,5,0.000000,112860,42,2687.142857
+DSML,International list,FT,58860,12,6,0,5,0.100000,58860,42,1668.335748
+DSML,International list,FT,58860,12,6,3000,5,0.100000,112860,42,3198.919004
+DSML,International list,FT,58860,12,6,0,10,0.000000,58860,102,577.058824
+DSML,International list,FT,58860,12,6,3000,10,0.000000,112860,102,1106.470588
+DSML,International list,FT,58860,12,6,0,10,0.100000,58860,102,869.694495
+DSML,International list,FT,58860,12,6,3000,10,0.100000,112860,102,1667.579354
+DSML,International list,FT,58860,12,6,0,20,0.000000,58860,222,265.135135
+DSML,International list,FT,58860,12,6,3000,20,0.000000,112860,222,508.378378
+DSML,International list,FT,58860,12,6,0,20,0.100000,58860,222,599.961037
+DSML,International list,FT,58860,12,6,3000,20,0.100000,112860,222,1150.384007
+DSML,International list,FT,58860,24,0,0,1,0.000000,58860,0,
+DSML,International list,FT,58860,24,0,3000,1,0.000000,130860,0,
+DSML,International list,FT,58860,24,0,0,1,0.100000,58860,0,
+DSML,International list,FT,58860,24,0,3000,1,0.100000,130860,0,
+DSML,International list,FT,58860,24,0,0,3,0.000000,58860,12,4905.000000
+DSML,International list,FT,58860,24,0,3000,3,0.000000,130860,12,10905.000000
+DSML,International list,FT,58860,24,0,0,3,0.100000,58860,12,5145.312208
+DSML,International list,FT,58860,24,0,3000,3,0.100000,130860,12,11439.272095
+DSML,International list,FT,58860,24,0,0,5,0.000000,58860,36,1635.000000
+DSML,International list,FT,58860,24,0,3000,5,0.000000,130860,36,3635.000000
+DSML,International list,FT,58860,24,0,0,5,0.100000,58860,36,1898.639191
+DSML,International list,FT,58860,24,0,3000,5,0.100000,130860,36,4221.133615
+DSML,International list,FT,58860,24,0,0,10,0.000000,58860,96,613.125000
+DSML,International list,FT,58860,24,0,3000,10,0.000000,130860,96,1363.125000
+DSML,International list,FT,58860,24,0,0,10,0.100000,58860,96,903.426861
+DSML,International list,FT,58860,24,0,3000,10,0.100000,130860,96,2008.536171
+DSML,International list,FT,58860,24,0,0,20,0.000000,58860,216,272.500000
+DSML,International list,FT,58860,24,0,3000,20,0.000000,130860,216,605.833333
+DSML,International list,FT,58860,24,0,0,20,0.100000,58860,216,605.398250
+DSML,International list,FT,58860,24,0,3000,20,0.100000,130860,216,1345.946569
+DSML,International list,FT,58860,24,6,0,1,0.000000,58860,0,
+DSML,International list,FT,58860,24,6,3000,1,0.000000,148860,0,
+DSML,International list,FT,58860,24,6,0,1,0.100000,58860,0,
+DSML,International list,FT,58860,24,6,3000,1,0.100000,148860,0,
+DSML,International list,FT,58860,24,6,0,3,0.000000,58860,6,9810.000000
+DSML,International list,FT,58860,24,6,3000,3,0.000000,148860,6,24810.000000
+DSML,International list,FT,58860,24,6,0,3,0.100000,58860,6,10026.583963
+DSML,International list,FT,58860,24,6,3000,3,0.100000,148860,6,25357.752102
+DSML,International list,FT,58860,24,6,0,5,0.000000,58860,30,1962.000000
+DSML,International list,FT,58860,24,6,3000,5,0.000000,148860,30,4962.000000
+DSML,International list,FT,58860,24,6,0,5,0.100000,58860,30,2221.958519
+DSML,International list,FT,58860,24,6,3000,5,0.100000,148860,30,5619.448608
+DSML,International list,FT,58860,24,6,0,10,0.000000,58860,90,654.000000
+DSML,International list,FT,58860,24,6,3000,10,0.000000,148860,90,1654.000000
+DSML,International list,FT,58860,24,6,0,10,0.100000,58860,90,941.937517
+DSML,International list,FT,58860,24,6,3000,10,0.100000,148860,90,2382.208951
+DSML,International list,FT,58860,24,6,0,20,0.000000,58860,210,280.285714
+DSML,International list,FT,58860,24,6,3000,20,0.000000,148860,210,708.857143
+DSML,International list,FT,58860,24,6,0,20,0.100000,58860,210,611.237297
+DSML,International list,FT,58860,24,6,3000,20,0.100000,148860,210,1545.850901
