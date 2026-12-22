@@ -1,0 +1,36 @@
+source_id,employer,grade,analytic,transport_preferred,broad,supplier,blocked_experience,formal_pass,combined
+GT-R01,SMRT,U,1,False,False,False,False,False,False
+GT-R02,SMRT,U,1,True,True,True,False,False,True
+GT-R03,SMRT,E,1,True,True,True,True,False,True
+GT-R04,SMRT,E,1,True,True,True,True,False,True
+GT-R05,SMRT,U,1,False,True,False,False,False,False
+GT-R06,SMRT,E,1,False,True,False,True,False,False
+GT-R07,SMRT,U,1,False,False,True,False,False,False
+GT-R08,SMRT,E,1,False,False,True,True,False,False
+GT-R09,SMRT,U,1,True,True,False,False,False,False
+GT-R10,SMRT,P,1,False,False,True,False,True,False
+GT-R11,SMRT,U,1,False,False,False,False,False,False
+GT-R12,SMRT,U,0,False,True,False,False,False,False
+GT-R13,SMRT,U,0,False,False,False,False,False,False
+GT-R14,SMRT,U,0,False,False,False,False,False,False
+GT-R15,SMRT,E,1,False,False,True,True,False,False
+GT-R16,SMRT,U,1,False,False,True,False,False,False
+GT-R17,SMRT,E,0,False,False,False,True,False,False
+GT-R18,SMRT,U,1,False,False,False,False,False,False
+GT-R19,SMRT,U,1,False,False,False,False,False,False
+GT-R20,Hitachi Rail,E,1,False,False,True,True,False,False
+GT-R22,Hitachi Rail,E,1,True,True,True,True,False,True
+GT-R23,Hitachi Rail,E,1,False,False,False,True,False,False
+GT-R24,Hitachi Rail,E,1,False,False,False,True,False,False
+GT-R25,SMRT,E,1,False,False,True,True,False,False
+GT-R26,SMRT,U,1,True,True,True,False,False,True
+GT-R27,SMRT,E,1,False,False,True,True,False,False
+GT-R28,SMRT,E,1,True,True,False,True,False,False
+GT-R29,SMRT,E,1,False,False,False,True,False,False
+GT-R30,SMRT,E,0,False,False,False,True,False,False
+GT-R31,SMRT,U,1,False,False,True,False,False,False
+GT-R32,SMRT,E,1,False,False,True,True,False,False
+GT-R33,SMRT,E,1,False,False,False,True,False,False
+GT-R34,SMRT,U,0,True,True,False,False,False,False
+GT-R35,SMRT,U,1,False,False,False,False,False,False
+GT-R36,SMRT,E,1,False,True,False,True,False,False

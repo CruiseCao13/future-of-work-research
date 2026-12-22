@@ -29,3 +29,12 @@ for (i in seq_len(nrow(x))) {
   stopifnot(all(is.na(observed)==is.na(target)),max(abs(observed-target),na.rm=TRUE)<0.00001)
 }
 cat("Verified",nrow(x),"fee schedules, reserves, discounted thresholds, NPVs and paybacks.\n")
+
+x <- read.csv("data/processed/gates_new.csv",na.strings="")
+y <- subset(x, grepl("^GT-R",source_id) & include==1)
+transport <- grepl("rail|transport", y$preferred,ignore.case=TRUE)
+transport[is.na(y$preferred)] <- FALSE
+z <- read.csv("tables/options_bridge.csv")
+stopifnot(nrow(y)==35, sum(transport)==8,sum(transport & y$grade=="E")==4,
+          sum(as.logical(z$combined))==5,all(transport==as.logical(z$transport_preferred[match(y$source_id,z$source_id)])))
+cat("Transport experience wording and four specialist gaps verified.\n")

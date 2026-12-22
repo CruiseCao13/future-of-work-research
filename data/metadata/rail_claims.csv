@@ -1,0 +1,5 @@
+claim_id,report,claim,source_ids,locator,calculation
+RAIL01,12,Contracts and ownership are separable across rail renewal and operations,RAIL-NRFF;RAIL-FLEET;RAIL-CRL;RAIL-TRIAL,NRFF ownership and TEL exception plus fleet paragraph 6 and CRL paragraphs 2 to 6,Contract and control map
+RAIL02,12,Training pathways exist but transfers are not established,RAIL-SGRA;RAIL-TRACK;IRAIL,Training paragraphs 3 to 9 and reliability paragraphs 6 to 7,Compare announcements and published role gates
+RAIL03,12,Some listings prefer rail experience but still require specialist evidence,GT-R02;GT-R03;GT-R04;GT-R09;GT-R22;GT-R26;GT-R28;GT-R34,Employer qualification and preference sections,EXP-046 tables/options_bridge.csv
+RAIL04,12,Operations analysis and system implementation impose different gates,ISMRTR;GT-R05;GT-R06;GT-R10;GT-R16;GT-R20;GT-S01;GT-S09,Qualifications and task descriptions,Compare conditional routes in EXP-046
