@@ -1,5 +1,11 @@
 # Validation ledger
 
+## Phase IV · 22 December 2026
+
+Start from a clean checkout of v0.4.0. Run `make setup`, `make reproduce` and `make verify-r`. Check `git diff --exit-code`. Setup requires the package index, subsequent analysis uses 73 reviewed inputs and no external credentials. Offline replication begins with coded advertisements, masked weekly order counts, public facts and aggregate follow-up cells. A source check is different from a rerun of the derived estimates. See [stock collection](../experiments/stock.md), [wider award checks](../experiments/rights.md) and [internal challenges](../updates/review-0.4.0.md).
+
+The four additional R scripts separately reconstruct screen totals, stock ledgers, selected rights, supplier follow-up, time limits, regrets and education costs. Charge cash amounts once. Tolerances are absolute and tied to CSV rounding. At most 0.00002 for combined opportunity-cost regressions, 0.00001 for individual tuition cases and 0.000001 for six-decimal inventory outputs. Human judgement, causal interpretation and commercial acceptance cannot be tested this way. Do not publish personal journals.
+
 ## Phase II verification
 
 The v0.1.0 baseline reproduced before analysis, with 33 tests, four R scripts and a clean working tree. The expanded release passes 59 tests and eight R scripts locally. The review checked all 133 populated source or extract digests at the analytical checkpoint, including three public archive revisions. Earlier and current records can describe the same survey. Eight additional SingStat datasets were independently reacquired. The [frozen manifest](../data/metadata/frozen_inputs.json) covers a different population of files, the 40 public observation inputs.

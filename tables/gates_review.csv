@@ -1,0 +1,7 @@
+source_id,blind_grade,blind_invitation,grade,invitation,grade_agreement,invitation_agreement
+GT-S01,E,0,E,0,1,1
+GT-S02,U,0,U,0,1,1
+GT-S05,U,1,U,1,1,1
+GT-S06,U,0,U,0,1,1
+GT-S09,U,0,P,0,0,1
+GT-S20,E,0,E,0,1,1

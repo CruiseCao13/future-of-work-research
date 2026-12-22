@@ -1,0 +1,6 @@
+claim_id,report,claim,source_ids,locator,calculation
+OPT01,56,An online degree with module payments changes funding and recovery relative to the local reference programmes,OPT-FEE;MOB-LOCAL;MOB-INTL,Fees and duration and PT schedules,EXP-043 tables/options_degree.csv
+OPT02,56,If the alternative pays the same from the same date no common earnings can be credited to tuition,OPT-FEE,Conditional cash-flow identity,EXP-043 matched path test and R vector check
+OPT03,56,Notional time load substantially exceeds the earlier sensitivity case,OPT-CREDIT;OPT-PLAN,Rule 3.2 and 180 programme credits,180 times 10 hours divided by 104 weeks
+OPT04,EXP-047,Reversing the signal can cost more than no experiment,OPT-FEE;OPT-CREDIT;OPT-PLAN,Four conditional job states and three information policies,options_regret.csv and options_time.csv
+OPT05,EXP-047,Better records and a better realised single-path outcome can come apart,STK-1;STK-2;STK-3;STK-4;STK-5;STK-6;STK-D,Shifted weeks 157 to 212 with hypothetical split and inventory,src/options/practice.py and offline decision exercise

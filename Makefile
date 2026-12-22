@@ -49,6 +49,12 @@ analyse:
 	$(P) -m src.viability.rights
 	$(P) -m src.viability.demand
 	$(P) -m src.viability.capital
+	$(P) -m src.gates.analyse
+	$(P) -m src.options.education
+	$(P) -m src.stock.analyse
+	$(P) -m src.claims.analyse
+	$(P) -m src.options.bridge
+	$(P) -m src.options.budget
 
 figures:
 	$(P) -m src.hiring.analyse
@@ -61,8 +67,10 @@ figures:
 	$(P) -m src.mobility.analyse
 	$(P) -m src.opportunity.figures
 	$(P) -m src.viability.figure
+	$(P) -m src.stock.figure
 
 reports:
+	$(P) -m src.options.practice
 	$(P) -m src.validation.publication
 	$(P) -m src.validation.links
 
@@ -83,6 +91,10 @@ verify-r:
 	$(RSCRIPT) --vanilla src/atlas/verify.R
 	$(RSCRIPT) --vanilla src/ownership/verify.R
 	$(RSCRIPT) --vanilla src/viability/verify.R
+	$(RSCRIPT) --vanilla src/gates/verify.R
+	$(RSCRIPT) --vanilla src/stock/verify.R
+	$(RSCRIPT) --vanilla src/claims/verify.R
+	$(RSCRIPT) --vanilla src/options/verify.R
 
 monitor:
 	$(P) -m src.monitor

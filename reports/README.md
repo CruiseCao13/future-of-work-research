@@ -1,6 +1,6 @@
 # Research reports
 
-Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)
+Release 0.4.0 · 22 December 2026 · [Claim index](../references/claims.csv)
 
 - [00 · Where does employment growth translate into opportunity?](00-executive-summary.md)
 - [01 · Did the labour market regain its pre-pandemic footing?](01-global-macroeconomics.md)
@@ -61,4 +61,4 @@ Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)
 - [56 · Can a worker finance a transition that eventually pays?](56-capital-and-time.md)
 - [57 · When does a job create an asset?](57-ownership-tests.md)
 - [58 · A costly exception is only the first link](58-buyer-and-dependency-tests.md)
-- [59 · What to do before buying a qualification or leaving a job](59-validation-decisions.md)
+- [59 · One decision before the next commitment](59-validation-decisions.md)

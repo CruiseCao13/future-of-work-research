@@ -1,0 +1,5 @@
+distribution_year,dividend_percent,source,assumed_sgd,scenario_dividend_sgd,cumulative_after_entry_before_dues_sgd
+2022,5.500000,RT-F23,20,1.100000,-1.900000
+2023,10.000000,RT-F23,20,2.000000,0.100000
+2024,8.500000,RT-F25,20,1.700000,1.800000
+2025,10.000000,RT-F25,20,2.000000,3.800000

@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Decision lab · One operating exception</title>
+<style>
+body{font:16px/1.55 system-ui;background:#eff4f3;color:#102e3b;margin:0}main{max-width:880px;margin:auto;padding:22px}section{background:white;border-radius:14px;padding:20px;margin:16px 0}h1{font:normal clamp(27px,5vw,46px) Georgia;margin:10px 0}h2{font-size:20px;margin-top:0}b,.key{color:#00655e}.key{letter-spacing:.14em;font-weight:bold;font-size:12px}table{width:100%;font-variant-numeric:tabular-nums;text-align:right;border-collapse:collapse}td,th{padding:5px 8px;border-bottom:1px solid #e0eae8}th{background:#e9f4f2}th:first-child,td:first-child{text-align:left}textarea,input,button{box-sizing:border-box;border:1px solid #67878b;border-radius:5px;padding:8px;width:100%;font:inherit;color:inherit;margin:4px 0 13px}button{background:#005d59;color:white;cursor:pointer;width:auto;padding:10px 14px}button:disabled{opacity:.5}small{color:#3a5557}textarea{resize:vertical}label{display:block;font-weight:600}p{max-width:78ch}aside{padding:12px;background:#fef3dc;border-left:4px solid #a56c20}code{overflow-wrap:anywhere} @media print{textarea{overflow:visible}button{display:none}}
+</style><main>
+<div class="key">FIELD EXERCISE &nbsp; / &nbsp; 22 DEC 2026 &nbsp; / &nbsp; OFFLINE</div>
+<h1>Should the reorder quantity change?</h1>
+<p>Spend 25 minutes on one decision. Write in English for an operations manager. No submission, purchase or customer contact occurs. Avoid real names, financial records and workplace information. Entries stay in this tab until you download a local copy or close it.</p>
+<section><h2>1 &nbsp; Reconcile two feeds before ordering</h2>
+<p>It is the start of shifted week 209. Five units are available. No deliveries are outstanding. A regular order placed now arrives before demand in week 211. The rule covers three weeks at the mean of the previous eight weeks, rounded up, less stock. Do not order negative quantities.</p>
+<table><thead><tr><th>Week</th><th>Store issues</th><th>Urgent purchases</th></tr></thead><tbody>$table</tbody></table>
+<p>Issues and urgent purchases are disjoint fulfilments of parts requests. Each request counts as one unit. Compare ordering from store issues alone with using all requests. What should be verified before changing the rule?</p>
+<aside>Empirical input is the weekly order count for part row $part, the busiest over weeks 157–208. The split at three issues per week, stock, lead time, unit size and costs are simulated. This short exercise differs from the main 52-week model.</aside></section>
+<section><h2>2 &nbsp; Record a decision before viewing outcomes</h2>
+<form autocomplete="off" id="decision">
+<label>Quantity using issues only<input name="issues" type="number" min="0" max="500" required></label>
+<label>Quantity using both feeds<input name="both" type="number" min="0" max="500" required></label>
+<label>Chosen quantity<input name="order" type="number" min="0" max="500" required></label>
+<label>Decision note · include the alternative, evidence, assumptions, expected benefit, cash tied up and worst case<textarea name="memo" rows="5" required></textarea></label>
+<label>What could reverse the decision? State a release check, an exit condition and whether the order is reversible.<textarea name="stop" rows="3" required></textarea></label>
+<label>Review date<input required type="date" name="review"></label>
+<p>Each unit has a normalised value of 1. Charge 0.005 per closing unit per week, 0.25 per regular order and 0.25 per emergency unit. No more regular orders during the four-week replay. Treat these as hypothetical costs.</p>
+<button type="button" id="reveal">Lock the decision and reveal the outcome</button></form></section>
+<section hidden id="outcome"><h2>3 &nbsp; Score process before luck</h2>
+<p id="score"></p>
+<p>The next four observed request counts were $actual. This is one historical trace already inspected by researchers. It is a learning exercise, with no performance claim.</p>
+<table><thead><tr><th>Route</th><th>Order</th><th>Urgent units</th><th>End stock</th><th>Cost index</th></tr></thead><tbody id="paths"></tbody></table>
+<p>A smaller order may win on this path even with incomplete data. Evaluate whether urgent orders were counted once, whether the chosen action could change service before receipt and whether real records, prices and criticality are available.</p>
+<label>Review the decision separately from the realised cost. Record time spent, one better English explanation, what evidence is missing and whether to stop.<textarea rows="5" id="reflection" autocomplete="off"></textarea></label>
+<button type="button" id="export">Save a local decision journal</button></section>
+<small>Adapted from B2B-Parts-Rec v1, F. Stefano, F. Zanichelli and D. Jannach, CC BY 4.0. DOI 10.5281/zenodo.19492687. Dates were shifted by the source. Order lines were grouped and this exercise simulates stock flows. Licence at https://creativecommons.org/licenses/by/4.0/</small></main>
+<script>
+const el=x=>document.getElementById(x);
+function replay(q){
+ let stock=5,cost=q>0?.25:0,miss=0;
+ $actual.forEach((d,i)=>{if(i===2)stock+=q;let emergency=Math.max(0,d-stock);miss+=emergency;stock+=emergency-d;cost+=.005*stock+.25*emergency});
+ return [q,miss,stock,cost.toFixed(3)]
+}
+let record;
+el('reveal').onclick=()=>{
+ const f=el('decision');if(!f.reportValidity()||record)return;
+ const info=Object.fromEntries(new FormData(f));
+ record={at:new Date().toISOString(),cutoff:'Shifted week 208',evidence:'Observed orders and simulated split, eight weeks. Single public exercise.',...info};
+ for(const c of f.elements)c.disabled=true;
+ const ok=+info.issues===$incomplete && +info.both===$full;
+ el('score').textContent=(ok?'Both quantities reconcile. ':'Recheck the quantities. ')+'Store issues total $count. Combined requests total $total. The reference quantities are $incomplete and $full.';
+ record.reconciled=ok;record.observed=$actual;record.routes={Issues:replay($incomplete),Combined:replay($full),Chosen:replay(+info.order)};
+ for(const [name,r] of Object.entries(record.routes))el('paths').insertAdjacentHTML('beforeend','<tr><td>'+[name,...r].join('</td><td>')+'</td></tr>');
+ el('outcome').hidden=false;el('outcome').scrollIntoView()
+};
+el('export').onclick=()=>{
+ const note={...record,reviewNote:el('reflection').value,exported:new Date().toISOString()};
+ const blob=URL.createObjectURL(new Blob([JSON.stringify(note,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=blob;a.download='operating-decision.json';a.click();URL.revokeObjectURL(blob)
+};
+</script></html>

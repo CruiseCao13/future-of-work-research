@@ -1,0 +1,10 @@
+# Decision tests · 22 December 2026
+
+Read before collecting the targeted rail sample or running the new cost grid. Preserve Phase III, including its negative prototype results. These are research protocols, without an external registration timestamp.
+
+- EXP-042 audits the entry screen separately. EXP-043 compares a generic GBP 15,000 online budget with published local and international fees. Test whether a full post-completion premium survives an earlier equally paid move without study. Model start months 7, 25 and 55, 0–3,000 Singapore dollars of additional disposable income, four fixed horizons, FX, interruptions and time costs. Primary output is incremental NPV against the explicit next best alternative. Report minimum funding and sustained discounted payback separately. Keep personal records outside the repository.
+- EXP-044 tests replenishment decisions. No commercial savings claim without observed intervention and cost data. EXP-045 tests productive rights and customer access. Separate pay formulas, vested rights, transfer and realised residual income.
+- EXP-046 searches employers SMRT, SBS Transit, Alstom, Siemens Mobility, Hitachi Rail and ST Engineering for public Singapore vacancies. Include individual pages with job duties and requirements plus an application route. Exclude closed or non-local jobs. Track separate evidence for supplier contracts and operating rules. Compare co-requirements for operations, engineering, analysis and commercial tasks against single resources. Do not infer a hiring premium, access to internal systems or use the targeted roster for market shares.
+- EXP-047 tests whether the next hour can change a decision. Compare protected employment, rest and fixed study with a flexible experiment budget. Bound avoidable loss and require a result that changes an action before extending the trial. No probabilities from anecdotes. Log process and outcomes separately.
+
+Stop broad research after this release. Retain monitoring and corrections. Reopen one question only upon an observable change in access, task performance, recognition, language, earnings or enforceable rights.

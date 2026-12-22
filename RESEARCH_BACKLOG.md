@@ -1,5 +1,20 @@
 # Research backlog
 
+## Paused at v0.4.0
+
+These are conditional questions, not an active queue. Record only the changed fact and decision in a private journal. No new sector survey, bulk posting target or model upgrade is due.
+
+| Trigger | Smallest useful response |
+|---|---|
+| Formal lead or task rejection | Identify which skill or eligibility condition actually bound. |
+| Authorised operational test | Compare with current practice including missed emergencies, order workload and value concentration. |
+| Actual reviewer feedback or changed English performance | Repeat the handover once against the same rubric. Avoid inferring general progress from a single sample. |
+| Credible fee, funding or wage change | Recompute the incremental gain net of the best attainable alternative. |
+| Signed right or distribution already documented | Check transferability, control and replacement costs without retaining private records. |
+| Official data revision or changed methodology | Preserve the earlier vintage. Review the specific decision affected. |
+
+All historical queues below are suspended.
+
 ## Phase III decisions still at risk
 
 1. Measure incremental **eligible** leads per search hour on new employers, including SMEs, physical commodity operations and power markets. Keep expired and undated pages and linked duplicates separate. Test whether nine invitations translate into feasible access.
