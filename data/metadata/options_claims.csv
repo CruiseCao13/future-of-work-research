@@ -1,0 +1,3 @@
+claim_id,report,claim,source_ids,locator,calculation
+OPT01,56,An online degree with module payments changes funding and recovery relative to the local reference programmes,OPT-FEE;MOB-LOCAL;MOB-INTL,Fees and duration and PT schedules,EXP-043 tables/options_degree.csv
+OPT02,56,If the alternative pays the same from the same date no common earnings can be credited to tuition,OPT-FEE,Conditional cash-flow identity,EXP-043 matched path test and R vector check
