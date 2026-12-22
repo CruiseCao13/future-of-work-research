@@ -2,11 +2,20 @@
 
 *An Empirical and Scenario-Based Study of Employment, Skills Demand, Technological Disruption and Structural Economic Change.*
 
-**[v0.2.0 · 22 December 2026](updates/release-0.2.0.md)** · [Opportunity synthesis](reports/46-strategic-synthesis-2027-2036.md) · [All 50 reports](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
+**[v0.3.0 · 22 December 2026](updates/release-0.3.0.md)** · [Decisions and 90-day trial](reports/59-validation-decisions.md) · [Report index](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
 
 Which kinds of work are expanding, how accessible are the new jobs, and who captures the gains from technology? This Singapore-led study compares employment changes, vacancies, wages, graduate outcomes and employer advertisements with investment commitments and international evidence. Five scenarios test where today's signals could break down.
 
-## How can a worker test an opportunity before committing capital?
+## Can a worker reach ownership income?
+
+[Current entry tests](reports/50-current-access.md) · [Real transitions and setbacks](reports/51-transition-atlas.md) · [Operating economics](reports/52-value-capture.md) · [Small firms](reports/53-small-business.md) · [Ownership tests](reports/57-ownership-tests.md)
+
+- **Access.** Nine of 105 inspected Singapore listings on 22 December invited newcomers. Three of those imposed citizenship or permanent residence conditions. Forty-six listings overlap the same day's first sample. No estimate of national eligibility follows.
+- **Income.** Among re-employed retrenched resident PMETs who changed industries in 2023–25, [60.2% earned less](reports/51-transition-atlas.md). A cheaper or overlapping [education path](reports/56-capital-and-time.md) can lower the hurdle, but cannot guarantee a raise.
+- **Ownership.** US data show how conclusions change with the denominator. Of firms starting without employees, [1.37% both hired at some point and survived](reports/53-small-business.md) through the observation window. A payroll does not demonstrate independent operation. [Test what remains after replacing the owner's labour](reports/57-ownership-tests.md).
+- **Commercial validation.** [Tender matching](reports/54-tender-validation.md) missed scope changes. [Building forecasting](reports/55-energy-validation.md) failed to beat last year's value. [Documented buyer problems](reports/58-buyer-and-dependency-tests.md) justify low-cost tests. Neither prototype has a confirmed buyer.
+
+## Earlier opportunity discovery
 
 [Five entry routes and 90-day tests](reports/47-actionable-pathways.md) · [Two working prototypes](reports/45-opportunity-discovery-and-commercial-validation.md) · [Time and tuition](reports/43-economic-mobility-simulation.md) · [Internal critique](reports/48-independent-critique.md)
 
@@ -45,7 +54,7 @@ Which kinds of work are expanding, how accessible are the new jobs, and who capt
 
 The [study design](methodology/research-design.md) uses repeated industry windows, matched programme cells, text rules, descriptive contrasts and fixed time-series benchmarks. [Independent calculations](methodology/validation.md) check numerical results. The recruitment sample is purposive. It cannot identify national demand, an AI employment effect, degree returns or a salary premium. Read the [limitations](methodology/limitations.md) before reusing results.
 
-Use Python 3.13 and GNU Make. Installation needs the package index. Reproduction after setup uses only the published snapshots and derived advert features.
+Use Python 3.13 and GNU Make. Installation needs the package index. Reproduction after setup uses published snapshots, coded observations and aggregate error cells. Re-estimating the building model requires the original restricted workbook.
 
 ```sh
 make setup
@@ -57,6 +66,6 @@ Individual targets include `clean-data`, `analyse`, `figures`, `reports`, `valid
 
 ## Citation and reuse
 
-Cite *Future of Work Research contributors (2026), The Future of Work*, v0.2.0, dataset 2026.12.22-2, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
+Cite *Future of Work Research contributors (2026), The Future of Work*, v0.3.0, dataset 2026.12.22-3, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
 
 Original software is MIT licensed. Original research prose and visual designs use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party terms remain separate. Contains information from eight MOM, MOE and SingStat datasets accessed 22 December 2026 via [data.gov.sg](https://data.gov.sg/) under the [Singapore Open Data Licence 1.0](https://data.gov.sg/open-data-licence). See [dataset titles](data/metadata/sg_sources.csv), [O*NET and international attribution](methodology/classification.md) and [licensing scope](LICENSE). This independent study has not undergone external peer review.

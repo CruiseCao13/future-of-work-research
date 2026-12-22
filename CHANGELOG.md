@@ -1,5 +1,12 @@
 # Research changes
 
+## 0.3.0 · 22 December 2026 · Dataset 2026.12.22-3
+
+- Separated the dated employer screen from cached advertisements. Rechecked graduate waivers, specialist requirements and shared application links.
+- Added real transitions, earnings losses, owner exit cohorts, supplier cash flow and tests of the dependence on founder labour.
+- Evaluated tender scope with 72 additional pairs and two internal readings. Tested 2025 building outcomes with the original workbook. Kept original building records private.
+- Added monthly funding, opportunity-cost and vesting calculations. Recorded rejected claims, scope limits, verified checks and [decisions](updates/release-0.3.0.md).
+
 ## 0.2.0 · 22 December 2026 · Dataset 2026.12.22-2
 
 - Added reports 26–49 and EXP-018 through EXP-032. [Release details](updates/release-0.2.0.md).

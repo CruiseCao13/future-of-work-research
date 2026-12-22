@@ -1,5 +1,13 @@
 # Resume the study
 
+## Resume from v0.3.0
+
+Read [the release](updates/release-0.3.0.md), [decisions](reports/59-validation-decisions.md), [open problems](RESEARCH_BACKLOG.md) and [corrections](updates/review-0.3.0.md). Verify the published tag, branches, reviews and actual workflow events. Clone the release and run the three commands below. Compare 62 frozen inputs, 76 tests and 12 R scripts. Do not refresh the ledger during replication.
+
+**EXP-042** should predeclare a new employer roster and measure eligible leads per search hour against title-only search. Record unavailable pages, permissions, rule conflicts, repeated targets, SMEs and closing dates separately. Reuse [the dated screen protocol](experiments/access.md) with a fresh labelled file. No outreach, form submissions or paid work. The public aggregate BCA release cannot replace the restricted original model input. Preserve the [input boundaries](experiments/validation.md).
+
+## Archived instructions from earlier releases
+
 ## Resume from v0.2.0
 
 Check [the release](updates/release-0.2.0.md), [current experiments](RESEARCH_STATUS.md) and [decision priorities](RESEARCH_BACKLOG.md). Repeat the baseline steps below against the current branch. Confirm a clean pre-run Git tree and the 40-input ledger. The [Phase II method](methodology/opportunities.md) describes optional dated collection. Current Workable data are incomplete. Check access terms and supplier rate limits before a fresh transfer. The three HRP snapshots lack worksites and remain outside ad totals.
