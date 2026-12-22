@@ -31,6 +31,7 @@ class Case:
     hidden: bool = False
     equal_values: bool = False
     sales_only: bool = False
+    buffer: float = 1.28
 
 
 CASES = [
@@ -154,7 +155,7 @@ def play(x, value, pred, policy, case):
             else:
                 eligible = (t - TRAIN) % window == 0
                 h = 2 + window
-                safety = 0 if policy == "periodic" else 1.28 * np.sqrt(h) * sigma
+                safety = 0 if policy == "periodic" else case.buffer * np.sqrt(h) * sigma
                 target = units(h * mu + safety)
             order = np.where(eligible, (target - position).clip(min=0), 0)
             events = order > 0
@@ -313,7 +314,33 @@ def run():
                             average_stock=s / (END - SCORE),
                         )
                     )
+    # Review challenges fixed after seeing central scores. Never pick a winning buffer here.
+    audit = []
+    pred = predictions(x)
+    for policy, multiplier in [
+        ("periodic", 0),
+        ("weekly", 1.28),
+        ("buffered", 0.5),
+        ("buffered", 1),
+        ("buffered", 1.28),
+    ]:
+        log, _ = play(x, value, pred, policy, Case("challenge", buffer=multiplier))
+        for stop in (311, 312):
+            window = log.loc[log.period <= stop]
+            audit.append(
+                dict(
+                    policy=policy,
+                    multiplier=multiplier,
+                    last=stop,
+                    requests=window.requests.sum(),
+                    cost=window.cost.sum(),
+                    fill=1 - window.shortage.sum() / window.requests.sum(),
+                    stock=window.stock.mean(),
+                    orders=window.orders.sum(),
+                )
+            )
     for name, rows in [
+        ("challenge", audit),
         ("results", results),
         ("feedback", feedback),
         ("segments", groups),

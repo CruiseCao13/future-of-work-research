@@ -4,7 +4,7 @@
 
 **Question.** Does modelling intermittent industrial requests justify changing orders? A candidate passes only if it beats a four-week mean replenishment rule on total relevant cost without reducing immediate fill, both in the central case and under each stated stress. Also compare against a buffered periodic rule and a simple frequent review. An advantage over an unbuffered rule alone does not justify adopting a more complex forecast.
 
-Freeze the following choices before computing results. Use all six files of [B2B-Parts-Rec v1](https://doi.org/10.5281/zenodo.19492687), in shifted time. Form 312 complete seven-day periods beginning on the first day of the first file year. For each part retain one request per order. In the first 156 weeks require at least eight requests and four active weeks. Freeze membership and ABC by training value, XYZ by training variation. Allow 52 weeks to establish operating state. Score the last 104 in order, with no resets at the midpoint. Keep items that cease trading. Show the fraction of all later requests represented by the training cohort.
+Freeze the following choices before computing results. Use all six files of [B2B-Parts-Rec v1](https://doi.org/10.5281/zenodo.19492687), in shifted time. Form 312 fixed seven-day bins beginning on the first day of the first file year. For each part retain one request per order. In the first 156 weeks require at least eight requests and four active weeks. Freeze membership and ABC by training value, XYZ by training variation. Allow 52 weeks to establish operating state. Score the last 104 in order, with no resets at the midpoint. Keep items that cease trading. Show the fraction of all later requests represented by the training cohort.
 
 Use one hypothetical unit per request. Model regular deliveries in two weeks. Compare four-week periodic policies, frequent review, reorder points with safety stock, min–max, economic order quantities and intermittent forecasts. Keep the review rule fixed for forecast comparisons. Charge simulated order, holding and emergency costs. Stress supplier delays, cheaper emergency cover, more expensive capital, larger batches and possible unrecorded demand. Report fill, misses, interventions, stock, stability and sensitivity. No physical quantities, receipt dates, opening stock, rejected orders, procurement costs or transport premiums are observed. No commercial or Singapore savings claim is possible.
 
@@ -92,6 +92,12 @@ Relevant cost equals the sum of three charges over 104 weeks. Pay 0.25 index uni
 ### Follow-up diagnostic after initial scoring
 
 What happens if the planner sees only warehouse issues, while another buyer handles shortages? For four mean-based rules, start the test with the same state and drop urgent purchases from the history used to make subsequent forecasts. Keep all requests for scoring. Under [periodic review](../tables/stock_feedback.csv), MAE falls from 0.250 to 0.236 even as fill drops from 77.31% to 72.16% and emergency units rise from 11,198 to 13,739. With mostly quiet weeks a smaller forecast can look better on absolute error. This extra scenario was added after inspecting the main outputs. It does not establish that the source records missed any requests.
+
+### Internal challenge after the main test
+
+The initial protocol called the bins complete. The last observed shifted request is on 20 December of file year six, three days before the end of the last bin. This could be a real quiet period or incomplete capture. Removing the final week leaves 48,445 requests and a weekly cost advantage of 572.73 (26,041.07 against 26,613.81). The direction survives.
+
+**Frequency was confounded with buffer size.** Keep four-week reviews and change only the safety multiplier. At 0.50 the simulated cost is 25,559 with 85.48% fill. At 1.00 it is 26,652 with 91.15% fill. Both are cheaper than no buffer under central prices. The 1.28 setting costs 27,849. A plan to increase review frequency should first be compared with adjusting the buffer in the existing process. This post-hoc challenge cannot nominate a winner without another test. [Ten challenge rows](../tables/stock_challenge.csv) are independently reconstructed in R.
 
 ## Smallest decision-changing exercise
 

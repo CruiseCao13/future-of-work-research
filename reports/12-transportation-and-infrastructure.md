@@ -57,6 +57,8 @@ The maritime authority describes remotely managed cranes and guided vehicles in 
 
 In 36 purpose-selected transport pages one internship requires enrolment. Among the 35 other pages, eight explicitly favour rail or transport experience (R02, 03, 04, 09, 22, 26, 28 and 34). Four still require specialist experience. Four have unresolved gates. Widening the definition to track or civil knowledge, control-room familiarity and mobility or automotive experience adds four. This broader measure cannot be read as direct credit for frontline tenure. ISMRTR and GT-R05 are the same requisition observed under different URL encodings.
 
+R20 requires railway engineering and R14 accepts experience as an alternative to a diploma. Those are gates, excluded from the preference count. Supplier exposure requires selection, oversight, commercial administration or technical coordination. Access checks (R12) and dispatch messages (R17) alone fail this definition.
+
 Five of the strict eight involve both analysis and an identifiable procurement, contract, contractor or supplier task. Three require specialist experience. Two are unresolved. Remove SMRT and **only one** of the strict eight remains, an experienced [Hitachi Rail integration position](https://careers.hitachi.com/it-ot-systems-engineer/job/R0139382). This is joint demand in a purposive sample. It gives no estimate of how much more an employer would pay for two skills together.
 
 | Candidate use of existing resources | Evidence that changes the test | What can defeat it |

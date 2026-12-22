@@ -35,3 +35,9 @@ def test_nominal_workload_does_not_reduce_cash():
     x = evaluate(online(hours=1800, time_value=20), 10, 25, 500)
     assert x["cash_npv"] == pytest.approx(15421.44, abs=0.01)
     assert x["economic_threshold"] == pytest.approx(742.18, abs=0.01)
+
+
+def test_combined_costs():
+    z = evaluate(online(other_gain=500, hours=1800, time_value=20), 10, 25, 500)
+    assert z["economic_threshold"] == pytest.approx(1349.82, abs=0.01)
+    assert z["economic_npv"] == pytest.approx(-68399, abs=0.01)

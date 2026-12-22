@@ -25,7 +25,7 @@ features <- function(x,i) {
     cbind(1, lagged[,52], rowMeans(lagged[,49:52]), rowMeans(lagged[,40:52]),
           rowMeans(lagged), rowMeans(lagged>0))
 }
-ledger <- function(policy,case,y,price,mean52,sd52,croston,ridge) {
+ledger <- function(policy,case,y,price,mean52,sd52,croston,ridge,z=1.28,stop_week=312) {
     v <- if (case=="equal_values") rep(1,N) else price
     lead <- if (case=="lead_four") 4 else 2
     carry <- if (case=="high_carry") .52 else .26
@@ -40,7 +40,7 @@ ledger <- function(policy,case,y,price,mean52,sd52,croston,ridge) {
     balance <- liquid <- rep(0,N)
     holding <- cover <- place <- 0
     missing <- requested <- warns <- failures <- 0
-    for (t in 157:312) {
+    for (t in 157:stop_week) {
         liquid <- liquid+planned[,t-lead]
         if (case=="feedback" && t>=209) {
             history <- visible[,(t-52):(t-1)]
@@ -52,7 +52,7 @@ ledger <- function(policy,case,y,price,mean52,sd52,croston,ridge) {
         sigma <- sd52[,t]
         aim <- switch(policy,
             periodic=if ((t-157)%%4==0) up(6*mu) else 0,
-            buffered=if ((t-157)%%4==0) up(6*mu+1.28*sqrt(6)*sigma) else 0,
+            buffered=if ((t-157)%%4==0) up(6*mu+z*sqrt(6)*sigma) else 0,
             minmax=ifelse(balance<=up(2*mu+1.28*sqrt(2)*sigma),
                           up(6*mu+1.28*sqrt(6)*sigma),0),
             event_eoq=balance+lot*ceiling(pmax(0,threshold+1-balance)/lot),
@@ -78,6 +78,7 @@ ledger <- function(policy,case,y,price,mean52,sd52,croston,ridge) {
             failures <- failures+sum(!warning & urgent>0)
         }
     }
+    if (case=="challenge") return(c(requested,place+holding+cover,1-missing/requested,holding*52/carry/(stop_week-208),place/fee))
     out <- target[target$case==case & target$policy==policy,]
     if (case=="feedback") out <- feedback[feedback$policy==policy,]
     check(c(place,holding,cover,place+holding+cover,1-missing/requested,warns,failures),
@@ -109,6 +110,12 @@ for (batch in 1:2) {
         last[use] <- i
     }
     if (batch==1) {
+        audit <- read.csv("tables/stock_challenge.csv")
+        for(j in seq_len(nrow(audit))) {
+            a <- audit[j,]
+            check(ledger(a$policy,"challenge",y,price,mean52,sd52,croston,ridge,a$multiplier,a$last),
+                  as.numeric(a[4:8]))
+        }
         for (policy in feedback$policy)
             ledger(policy,"feedback",y,price,mean52,sd52,croston,ridge)
     }
