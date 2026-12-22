@@ -1,0 +1,5 @@
+event,pairs_survived_only,event_count,estimate,se,comparison_mean,ownership_pct,reported_pct
+Death,0,765,-20591,5886,38401,65.7,-81.6
+Death,1,390,-13252,7074,41813,57.7,-55.0
+Retirement,0,5312,-37210,4000,59996,75.2,-82.5
+Retirement,1,2969,-23192,5003,67044,75.8,-45.6
