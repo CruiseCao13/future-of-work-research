@@ -1,0 +1,7 @@
+measure,numerator,denominator,percent,cutoff,source
+No purchase among concluded searches,80,296,27.027027,2025-12-31,RT-SF
+Negative exit among observed exits,11,49,22.448980,2025-12-31,RT-SF
+Still operating among acquisitions,167,216,77.314815,2025-12-31,RT-SF
+Positive exit among observed exits,38,49,77.551020,2025-12-31,RT-SF
+Observed positive exit among all funds,38,492,7.723577,2025-12-31,RT-SF
+Acquisition among concluded searches,216,296,72.972973,2025-12-31,RT-SF

@@ -1,0 +1,11 @@
+scenario,unit,base,deduction_pct,registration,replacement,conditional_balance,source
+NTU contributor pool,units,0,0.000000,0,0,0.000000,RT-NTU
+NTU contributor pool,units,0,20.000000,0,0,0.000000,RT-NTU
+NTU contributor pool,units,100,0.000000,0,0,33.333333,RT-NTU
+NTU contributor pool,units,100,20.000000,0,0,26.666667,RT-NTU
+Standard app over 1 month(s),USD,100,2.900000,19,0,78.100000,RT-APP
+Standard app over 1 month(s),USD,100,2.900000,19,40,38.100000,RT-APP
+Standard app over 1 month(s),USD,100,2.900000,19,100,-21.900000,RT-APP
+Standard app over 12 month(s),USD,1200,2.900000,19,0,1146.200000,RT-APP
+Standard app over 12 month(s),USD,1200,2.900000,19,480,666.200000,RT-APP
+Standard app over 12 month(s),USD,1200,2.900000,19,1200,-53.800000,RT-APP
