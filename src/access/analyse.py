@@ -17,18 +17,31 @@ def screen(d):
     x["junior_title"] = x.title.str.contains(
         r"\b(?:entry|graduate|trainee|junior|apprentice|fresh)\b", case=False
     ).astype(int)
-    x["contract_flag"] = x.employment_type.str.contains(
-        "contract|part-time", case=False
-    ).astype(int)
+    x["contract_flag"] = x.employment_type.str.contains("contract|part-time", case=False).astype(
+        int
+    )
     x["fresh_90"] = x.first_published.between("2026-09-24", DATE).astype(int)
     x["class_unknown_rights"] = 2
     x.loc[pd.to_numeric(x.years, errors="coerce").gt(1), "class_unknown_rights"] = 4
-    # Two unnumbered requirements supported by the manual register.
-    x.loc[x.ad_id.isin(["HG-carta-8234954003", "HG-datadog-8442250"]), "class_unknown_rights"] = 4
+    # Four unnumbered requirements supported by the manual register.
+    x.loc[
+        x.ad_id.isin(["HG-carta-8234954003", "HG-datadog-8442250", "PSA-493825", "PSA-493791"]),
+        "class_unknown_rights",
+    ] = 4
     # An existing graduate without another programme cannot meet the graduation window.
     x.loc[x.ad_id.eq("HG-drweng-8461535"), "class_unknown_rights"] = 5
     x["class_needs_new_pass"] = x.class_unknown_rights
     x.loc[x.citizenship.ne(""), "class_needs_new_pass"] = 5
+    # Stress additional hands-on technical requirements that could include project work.
+    x["class_strict_tools"] = x.class_unknown_rights
+    x.loc[
+        x.ad_id.isin(
+            ["HG-okx-8039618003", "HG-ultimagenomics-6301955004", "HG-janestreet-6102180002"]
+        ),
+        "class_strict_tools",
+    ] = 4
+    # Distinct postings may share a visible application link. Do not infer headcount.
+    x["target_group"] = x.ad_id.replace({"PL-14740": "PL-14739", "PL-12039": "PL-14538"})
     return x
 
 

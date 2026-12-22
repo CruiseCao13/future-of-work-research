@@ -14,16 +14,16 @@ Assume a worker already holding a general engineering degree, a year in physical
 
 | Work sought | Cases | Employers | Stated floor of 2+ years | Unresolved | Substantial experience gap | Explicit conflict if a new work pass is needed |
 |---|---:|---:|---:|---:|---:|---:|
-| Industrial equipment and facilities | 17 | 6 | 8 | 9 | 8 | 0 |
+| Industrial equipment and facilities | 17 | 6 | 8 | 8 | 9 | 0 |
 | Implementation, support and technical presales | 16 | 11 | 12 | 3 | 13 | 1 |
-| Supply chain and commercial operations | 26 | 8 | 12 | 14 | 12 | 0 |
-| Electrical systems and generation | 12 | 2 | 7 | 5 | 7 | 3 |
+| Supply chain and commercial operations | 26 | 8 | 12 | 13 | 13 | 0 |
+| Electrical systems and generation | 12 | 2 | 6 | 6 | 6 | 3 |
 | Financial risk and controls | 15 | 6 | 13 | 1 | 14 | 0 |
 | Infrastructure operations and deployment | 15 | 4 | 3 | 12 | 3 | 0 |
 | Commodity data and tanker research, adjacent | 2 | 2 | 1 | 0 | 1 | 1 |
 | Trading support and execution, adjacent | 2 | 2 | 0 | 2 | 0 | 0 |
 
-The final column is a separate test. Across the sample, 46 cases had unresolved gates (class 2), 58 had substantial experience barriers (4) and one required graduation in a window incompatible with the reference case (5). No case verified every gate (1) or showed that only short training stood in the way (3). Requiring new permission changes the counts to 44, 56 and five, respectively. A vacancy with no explicit conflict may still be unavailable. Counting only quantitative floors identifies 56 barriers, two fewer than the reviewed experience screen.
+The final column is a separate test. Across the sample, 45 cases had unresolved gates (class 2), 59 had substantial experience barriers (4) and one required graduation in a window incompatible with the reference case (5). No case verified every gate (1) or showed that only short training stood in the way (3). Requiring new permission changes the counts to 42, 58 and five, respectively. A vacancy with no explicit conflict may still be unavailable. Counting only quantitative floors identifies 55 barriers, four fewer than the reviewed experience screen.
 
 A separate [commodity operations check](../tables/access_crosscheck.csv) after the main screen found [an advertised Singapore route](https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Operator-98633/1453288500/). An engineering degree is acceptable. The one-to-five-year criterion concerns relevant operating experience. A year in an unrelated setting cannot establish that condition. Check supply and transport exposure and SAP capability first. This single case stays outside all table totals. The two adjacent groups provide no estimate of demand for physical trading operators. The search fell short of 15 direct cases each in commodities and energy.
 
@@ -36,13 +36,17 @@ A separate [commodity operations check](../tables/access_crosscheck.csv) after t
 
 ## Search quality and adverse checks
 
-Seven invitations appeared across PacificLight, PSA and Lalamove. None had a junior title under the stated rule. Two required citizens or permanent residents. A title search would miss meaningful leads, yet the result depends on source choice. Removing PSA leaves one unresolved infrastructure case out of three and one unresolved equipment case out of five. PSA alone supplied 46 listings and 31 unresolved cases. There is no basis for ranking the sectors by ease of hiring.
+Nine role-specific invitations appeared across PacificLight, PSA, Lalamove and DV Trading. Only the [trading assistant](https://job-boards.greenhouse.io/dvtrading/jobs/4686253005) had a junior title. Its explicit waiver concerns trading experience. Three power roles required citizens or permanent residents. Among the 101 core cases, eight invited beginners, all outside the junior-title screen. Generic [Twilio encouragement](https://job-boards.greenhouse.io/twilio/jobs/8114393) would add one under a broader definition. A title search would miss meaningful leads, yet the result depends on source choice. Removing PSA leaves one unresolved infrastructure case out of three and one unresolved equipment case out of five. PSA alone supplied 46 listings and 29 unresolved cases. There is no basis for ranking the sectors by ease of hiring.
 
-Only 46 records disclosed publication within the last 90 days. Excluding explicit contract and part-time flags leaves 11 unresolved cases among recent listings. None of the seven invitations had a documented publication in that interval. An undated live page and a newly posted vacancy answer different questions. Restricting observations to published closing dates leaves the 46 PSA cases alone.
+Only 46 records disclosed publication within the last 90 days. Excluding explicit contract and part-time flags leaves 11 unresolved cases among recent listings. None of the nine invitations had a documented publication in that interval. An undated live page and a newly posted vacancy answer different questions. Restricting observations to published closing dates leaves the 46 PSA cases alone.
+
+The [field operations invitation](https://pacificlight.com.sg/our-team/job-details/12039) is conditional on technical preparation. Two pairs of PacificLight pages share application targets (14739/14740 and 14538/12039). Combining those pairs leaves 103 units and eight invitations. These are different specifications, so do not infer a single eligibility rule for each merged pair. No forms were opened.
+
+A requirement for prior SCADA platform work or inbound and outbound freight experience counts as a specialist gap. A tighter reading of three other tool requirements raises the experience count to 62. This is a sensitivity test, not a claim that the employer excludes practice projects.
 
 ## Pay and work rights
 
-Two PSA equipment roles advertised an upper starting gross amount of S$3,700 per month. One Carta posting reported a cash range with possible commission and no verified period. No comparison of fixed pay is defensible. Eleven PSA advertisements restricted a bonus by status. That condition alone was never coded as a hiring exclusion.
+Two PSA equipment postings with similar duties and differing shift terms advertised an upper starting gross amount of S$3,700 per month. One Carta posting reported a cash range with possible commission and no verified period. No comparison of fixed pay is defensible. Eleven PSA advertisements restricted a bonus by status. That condition alone was never coded as a hiring exclusion.
 
 In the [original board sample](../tables/access_disclosure.csv), just 11 of 85 labels supplied the 22 numerical SGD disclosures. Logistics supplied two of 16, trading and investment zero of 143 and public technology zero of 105. Pay disclosure varies with employer and sector. Whether missing pay is systematically higher or lower within a role remains unidentified.
 

@@ -20,6 +20,27 @@ def contract(price, repeats, labour, replacement, materials=20, outreach=15):
 
 
 def run():
+    by_route = (
+        pd.read_csv("data/snapshots/atlas_industries.csv")
+        .query('origin=="Lower" and changed_industry==1')
+        .set_index("destination")
+    )
+    by_change = pd.read_csv("data/snapshots/viability_mover_profile.csv").set_index("destination")
+    cross = []
+    for year, source, up, down in [
+        (2024, by_route, "gain_pct", "loss_pct"),
+        (2025, by_change, "among_gain", "among_loss"),
+    ]:
+        a, b = source.loc["Higher", [up, down]]
+        c, d = source.loc["Lower", [up, down]]
+        cross.append(
+            dict(
+                year=year,
+                rows="Industry changers" if year == 2024 else "Job changers",
+                ratio=a * d / (b * c),
+            )
+        )
+    pd.DataFrame(cross).to_csv("tables/viability_reversal.csv", index=False, float_format="%.6f")
     plan = pd.read_csv("data/snapshots/viability_equity.csv")
     assert (
         plan.opening + plan.grant + plan.adjustment - plan.vested - plan.forfeit == plan.closing

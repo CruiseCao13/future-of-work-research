@@ -28,7 +28,7 @@ The [US Federal Reserve's 2022 Survey of Consumer Finances, Box on business owne
 | More than five | 22.4% | 400,000 | 1,250,700 | 34.5% |
 | Other families | — | — | 155,700 | 33.9% |
 
-The nonemployer **mean** is US$142,700. A typical value inferred from that average would be misleading. Classification includes self-employed respondents without a separately reported business and uses the largest workforce for multiple holdings. Measures are self-reported stocks, not realised sales. The survey cannot tell whether capital preceded hiring, whether a worker could have reached the same wealth by saving, or whether an equivalent Singapore business would sell. The [business cohorts](53-small-business.md) track a different unit and add failures omitted from current-owner comparisons.
+The nonemployer **mean** is US$142,700. A typical value inferred from that average would be misleading. Classification includes self-employed respondents without a separately reported business and uses the largest workforce for multiple holdings. Box 4 footnote 3 also assigns exclusively passive interests to the largest group, further limiting any inference about hiring. Measures are self-reported stocks, not realised sales. The survey cannot tell whether capital preceded hiring, whether a worker could have reached the same wealth by saving, or whether an equivalent Singapore business would sell. The [business cohorts](53-small-business.md) track a different unit and add failures omitted from current-owner comparisons.
 
 ## 3. Can the service pay a replacement?
 
