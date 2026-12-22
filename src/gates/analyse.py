@@ -159,6 +159,13 @@ def samples(d):
         ("No PSA", f[f.employer.ne("PSA Singapore")]),
         ("Neither PSA nor SMRT", f[~f.employer.isin(["PSA Singapore", "SMRT"])]),
         ("Listed in last 90 days", f[f.first_published.between("2026-09-24", AS_OF)]),
+        (
+            "Listed in last 90 days without SIA",
+            f[
+                f.first_published.between("2026-09-24", AS_OF)
+                & f.employer_group.ne("Singapore Airlines")
+            ],
+        ),
         ("Additional employers only", f[f.panel.eq("Additional employer review")]),
         ("No express rights conflict", f[f.new_pass_conflict.eq(0)]),
     ]:

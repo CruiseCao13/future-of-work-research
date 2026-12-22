@@ -28,6 +28,10 @@ def test_hidden_invitations_are_not_verified_leads():
     assert (h["ads"], h["U"], h["T"], h["P"]) == (12, 11, 1, 0)
     assert "GT-R21" not in set(x.ad_id)
     assert len(sub["E without adjacent trading"]) == 28
+    recent = sub["Listed in last 90 days without SIA"]
+    assert len(recent) == 65
+    assert not recent.grade.eq("P").any()
+    assert recent.hidden_invitation.sum() == 0
     assert f["new_pass_conflict"] == 4
     assert not sub["Focused"].query('grade=="P"').pay_cue.sum()
 

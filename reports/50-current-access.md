@@ -1,5 +1,59 @@
 # 50 · Which Singapore openings survive an entry screen?
 
+22 December 2026 · EXP-042 · Singapore · [Method and scope](../experiments/gates.md) · [Role-level evidence](../tables/gates_cases.csv) · [Sensitivity table](../tables/gates_samples.csv)
+
+**Keep the inventory exercise as a test of analytical work. Withdraw any preference for inventory as a career on these data.** The strongest immediate alternatives to examine are an airport performance brief and a transport system requirements exercise. Both have examples where a general engineering degree fits and industry tenure is preferred. Both still require judgement and communication. These are observable entry conditions, with no applicant outcome or established pay improvement.
+
+## Why the earlier screen gave zero
+
+The [original function](../src/access/analyse.py) initialises every case to unresolved and can only change it to an experience gap or an explicit conflict. Its two positive states were unreachable. This reflected the rule requiring known work rights, but the code could never discover even a technical match. Interpreting zero as a measured absence of accessible jobs would be circular.
+
+On the same 105 ads, the 45 unresolved cases split into **one formal screen pass, three narrow tool gaps, 40 unresolved and one additional experience gap**. The latter requires equipment assembly and server installation experience despite a merely preferred year range. The original 59 experience gaps and one graduation conflict remain. See the [revised readings](../data/processed/gates_audit.csv) alongside the unchanged [prior decisions](../tables/access_cases.csv).
+
+## What survives a broader employer check?
+
+Of 76 additional employer readings, one internship was excluded. Combine 75 additional ads with the same day's 105. Remove 19 adjacent comparisons to obtain 161 focused ads across 37 grouped employer labels. Two pairs share application links, leaving 159 application targets under that test. Only cluster A requires an analytical, planning or diagnostic duty. The other four include operational and implementation roles without analytical duties. These counts cannot establish the number of distinct posts or the probability of hiring.
+
+| Focus | Ads | Employer groups | Formal pass | Experience gap | Tool exercise | Explicit conflict | Other unresolved |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A · Infrastructure and transport analysis or planning | 33 | 5 | 2 | 17 | 1 | 0 | 13 |
+| B · Supply, procurement and inventory | 32 | 11 | 0 | 16 | 4 | 0 | 12 |
+| C · Industrial engineering and reliability | 31 | 9 | 0 | 16 | 1 | 0 | 14 |
+| D · Enterprise implementation and technical support | 33 | 17 | 1 | 27 | 1 | 0 | 4 |
+| E · Energy, markets and controls | 32 | 12 | 1 | 22 | 0 | 1 | 8 |
+| Total | 161 | 37 | 4 | 98 | 7 | 1 | 51 |
+
+**Formal pass means the stated education and tenure filters appear compatible.** All four still lack observed evidence of one or more abilities. With that stricter requirement, 55 cases have insufficient information, seven have a testable tool gap and zero are technically verified. The result measures the limits of the available evidence. Assessments, work rights and actual applications are unobserved.
+
+- [SMRT system integration and support](https://careers.smrt.com.sg/job/Singapore-Executive%2C-System-Integration-%26-Support/1210298801) accepts engineering, with three to four years preferred. Can a candidate translate an operations problem into a functional specification, budget and supplier acceptance test?
+- [SIA airport operations](https://careers.singaporeair.com/sia/job/Executive-Snr-Executive-Asst-Manager-Airport-Operations-%28Development%2C-Procedures-%26-Performance%29/61339344) accepts any bachelor. Airport experience is preferred. Test a written response to a turnaround delay, including a passenger service trade-off.
+- [SIA cargo revenue planning](https://careers.singaporeair.com/sia/job/Cargo-Revenue-Planning-Analyst/61932444/) accepts any bachelor. Explain a capacity and yield decision. The [second reader](../tables/gates_review.csv) rejected a pass without demonstrated commercial judgement. Five of six selected review roles came from the SIA group. Five grades and all six invitation judgements agreed. No external human assessment was obtained.
+- [DV Trading](https://job-boards.greenhouse.io/dvtrading/jobs/4686253005) explicitly waives prior trading work. Engineering is listed and Python is preferred. Numerical ability, interest in markets and English communication are required. No specific graduation window appears in these requirements. A question about sponsorship provides no commitment. This is adjacent trading, not physical commodity operations. Removing four adjacent trading and data roles leaves **28 E cases, no formal passes**.
+
+## Did reading beyond the title work?
+
+Thirteen focused postings invited newcomers or waived specified experience. Twelve fell outside the junior title rule. **Eleven of those twelve remain unresolved and one is a tool exercise.** The exercise is the earlier PSA inventory role. None of the twelve passes the formal screen. Reading the text still matters. The three formal passes outside the title rule came from distinguishing preferred from mandatory experience without an explicit newcomer invitation. Human search time and eligible leads per hour are unobserved.
+
+PSA supplied 46 of 105 earlier ads, 37 of 161 focused ads and 14 of 32 supply ads. Removing PSA retains all four formal passes and reduces tool exercises from seven to four. But 31 of the 75 additional ads came from SMRT. Only 84 focused cases have displayed dates in the last 90 days. **Remove the Singapore Airlines group from these 84 and the remaining 65 have zero formal passes and zero hidden invitations.** This joint sensitivity also drops undated roles. It diagnoses dependence on one group and on date coverage. It cannot show that undated roles were closed.
+
+## What resource combinations are actually requested?
+
+[SMRT procurement digitalisation](https://careers.smrt.com.sg/job/Singapore-Executive-%2C-Procurement-Projects-%26-Digitalization/1371016766/) explicitly values public transport exposure alongside procurement systems knowledge, analytics and communication. It welcomes fresh graduates while requesting one to three relevant years. A worker already employed cannot assume the exception. The [train material planner](https://careers.smrt.com.sg/job/Singapore-Material-Planner-%28Train%29-Executive/1364622166) also calls for management systems and inventory performance metrics. Prior attendance at a workplace does not demonstrate either skill.
+
+[Airline purchasing](https://careers.singaporeair.com/sia/job/Engineering-Material-Management-Associate-%28Purchasing%29/60534744/) asks for SAP transactions, pivot analysis and shift availability. [Aircraft inventory analytics](https://careers.singaporeair.com/siaec/job/Assistant-Manager-Senior-Executive%2C-Supply-Chain-%28Inventory-Analytics-%26-Optimisation%29/62166744/) requires three years. A portfolio can test an analytical skill. It does not create this tenure. A different test is [first-line technical support](https://groupcareers.singtel.com/job/IT-Service-Desk-Engineer-Sing/945428710/), where Office literacy appears in the profile but a year in technology administration is preferred. No wage premium, commercial advantage or customer demand is identified.
+
+## Pay and permission
+
+Only four focused ads provided numeric pay cues. None of the four formal passes or seven tool exercises disclosed one. [Wise](https://wise.jobs/job/kyc-operations-analyst-platform-in-singapore-jid-4535) lists SGD 4,950 monthly, asks for two to three operations years and KYC knowledge, and treats finance education as desirable. The fixed component is unverified. Two gross ceilings and a cash range without an established period account for the other three observations.
+
+Work authorisation remains unresolved for the reference profile. Four roles would conflict with a need for a new work pass. One explicitly excludes EP sponsorship. Preference for existing rights elsewhere is not a prohibition. The [MOM EP](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility) and [S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility) age and sector thresholds in the archived section were rechecked. Even the youngest EP threshold exceeds the Wise cue. This arithmetic cannot establish S Pass availability. [MOM](https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts) requires an employer or agent application and imposes quota and levy requirements. No claim of eligibility follows from silence.
+
+**Decision rule.** Spend effort only on a transferable sample that tests a stated gap. Preserve existing income. Drop a lead when a binding requirement cannot be satisfied. Reopen sector comparisons only with comparable employers, observed skill assessments, work rights and documented after-cost offers.
+
+---
+
+## Archived EXP-033 reading
+
 22 December 2026 · EXP-033 · Employer listings on the observation date only
 
 ## What changes a decision?

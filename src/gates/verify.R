@@ -25,10 +25,11 @@ headword <- grepl("\\b(entry|graduate|trainee|junior|apprentice|fresh)\\b",title
                   ignore.case=TRUE,perl=TRUE)
 body <- c(b$invitation,new$invitation)=="1"
 results <- get_csv("tables/gates_samples.csv")
-for (sample in c("All","Focused",paste("Focused",LETTERS[1:5]),"Listed in last 90 days","No PSA")) {
+for (sample in c("All","Focused",paste("Focused",LETTERS[1:5]),"Listed in last 90 days","Listed in last 90 days without SIA","No PSA")) {
     sel <- switch(sample,
         All=rep(TRUE,length(ids)), Focused=focus,
         "Listed in last 90 days"=focus & dates>="2026-09-24",
+        "Listed in last 90 days without SIA"=focus & dates>="2026-09-24" & employee!="Singapore Airlines",
         "No PSA"=focus & employee!="PSA Singapore",
         focus & cluster==substring(sample,9))
     obs <- results[results$sample==sample,]
