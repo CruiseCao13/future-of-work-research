@@ -1,0 +1,51 @@
+role,onet,title,candidate_parent,candidate_basis,other_task_or_boundary,task_id
+Data Analyst,15-2051.01,Business Intelligence Analysts,15-2051,Reporting and query analysis,Inference may fit 15-2041.00,16150
+Data Scientist,15-2051.00,Data Scientists,15-2051,Model building and data preparation,Research computing may fit 15-1221.00,21823
+Data Engineer,15-1243.01,Data Warehousing Specialists,15-1243,Warehouse pipelines,Infrastructure programming may fit 15-1252.00,16121
+Analytics Engineer,15-1243.01,Data Warehousing Specialists,15-1243,Transforming data for analysis,Dashboard work may fit 15-2051.01,16121
+Statistician,15-2041.00,Statisticians,15-2041,Statistical design and inference,Biostatistics has 15-2041.01,8956
+Applied Scientist,15-1221.00,Computer and Information Research Scientists,15-1221,Computer research,Other sciences need a discipline,14623
+Machine Learning Engineer,15-1252.00,Software Developers,15-1252,Software deployment,Model research may fit 15-1221.00,21671
+AI Engineer,15-1252.00,Software Developers,15-1252,Application implementation,Research may fit 15-1221.00,21671
+AI Research Scientist,15-1221.00,Computer and Information Research Scientists,15-1221,Original computer science research,Implementation may fit 15-1252.00,14623
+MLOps Engineer,15-1299.08,Computer Systems Engineers/Architects,15-1299,Systems integration,Release engineering may fit 15-1252.00,14666
+Software Engineer,15-1252.00,Software Developers,15-1252,Software design and development,Hardware needs a different code,21671
+Cloud Engineer,15-1299.08,Computer Systems Engineers/Architects,15-1299,Infrastructure integration,Network design may fit 15-1241.00,14666
+Database Engineer,15-1243.00,Database Architects,15-1243,Architecture and schemas,Administration may fit 15-1242.00,16115
+Business Intelligence Analyst,15-2051.01,Business Intelligence Analysts,15-2051,BI reports,Parent aggregates data scientists,16150
+Quantitative Researcher,13-2099.01,Financial Quantitative Analysts,13-2099,Financial quantitative modelling,Other research requires a discipline,15997
+Quantitative Developer,15-1252.00,Software Developers,15-1252,Trading software implementation,Financial modelling may fit 13-2099.01,21671
+Financial Analyst,13-2051.00,Financial and Investment Analysts,13-2051,Analysing investment alternatives,Budget analysis may fit 13-2031.00,
+Risk Analyst,13-2054.00,Financial Risk Specialists,13-2054,Financial risk exposure,Nonfinancial risks need a domain,
+Credit Risk Modeller,13-2054.00,Financial Risk Specialists,13-2054,Portfolio risk measurement,Loan evaluation may fit 13-2041.00,
+Actuary,15-2011.00,Actuaries,15-2011,Insurance loss analysis,Credential route needs separate verification,24015
+Investment Analyst,13-2051.00,Financial and Investment Analysts,13-2051,Evaluating securities,Asset advice may fit 13-2052.00,
+Economist,19-3011.00,Economists,19-3011,Economic interpretation,Statistical support may fit 15-2041.00,7536
+Econometrician,19-3011.00,Economists,19-3011,Modelling economic relationships,Methods research may fit 15-2041.00,7536
+Operations Research Analyst,15-2031.00,Operations Research Analysts,15-2031,Optimisation under constraints,Generic analysis needs task review,20952
+Decision Scientist,15-2031.00,Operations Research Analysts,15-2031,Decision models,Product experiments may fit 15-2051.00,20952
+Product Analyst,13-1161.00,Market Research Analysts and Marketing Specialists,13-1161,Customer and market research,Reporting may fit 15-2051.01,5434
+Supply Chain Analyst,13-1081.02,Logistics Analysts,13-1081,Delivery and inventory analysis,Network optimisation may fit 15-2031.00,15898
+Transportation Analyst,19-3099.01,Transportation Planners,19-3099,Route and demand planning,Freight analysis may fit 13-1081.02,16953
+Railway Engineer,17-2051.01,Transportation Engineers,17-2051,Transport infrastructure design,Train driving is 53-4011.00,16323
+Reliability Engineer,17-2112.00,Industrial Engineers,17-2112,Industrial system performance,Machine design may fit 17-2141.00,18607
+Maintenance Engineer,17-2141.00,Mechanical Engineers,17-2141,Mechanical system engineering,Plant repair may fit 49-9041.00,1411
+Systems Engineer,15-1299.08,Computer Systems Engineers/Architects,15-1299,Computing systems integration,Physical systems need a discipline,14666
+Control Engineer,17-2071.00,Electrical Engineers,17-2071,Electrical control design,Integrated control may fit 17-2199.05,1348
+Automation Engineer,17-2199.05,Mechatronics Engineers,17-2199,Integrated mechanical and electrical control,Software automation may fit 15-1252.00,16467
+Robotics Engineer,17-2199.08,Robotics Engineers,17-2199,Robotic systems design,Parent engineering residual is too broad,16512
+Embedded Systems Engineer,17-2061.00,Computer Hardware Engineers,17-2061,Hardware architecture,Firmware may fit 15-1252.00,7391
+Firmware Engineer,15-1252.00,Software Developers,15-1252,Embedded software,Board design may fit 17-2061.00,21671
+Computer Vision Engineer,15-1252.00,Software Developers,15-1252,Vision application development,Research may fit 15-1221.00,21671
+Manufacturing Engineer,17-2112.03,Manufacturing Engineers,17-2112,Production process integration,Parent includes industrial engineering,18181
+Process Engineer,17-2041.00,Chemical Engineers,17-2041,Chemical process design,Production layout may fit 17-2112.03,3552
+Semiconductor Engineer,17-2072.00,"Electronics Engineers, Except Computer",17-2072,Electronic component design,Fabrication may fit 17-2131.00,5339
+Quality Engineer,17-2112.02,Validation Engineers,17-2112,Validation methods,Process improvement may fit 17-2112.00,21051
+Energy Analyst,17-2199.03,"Energy Engineers, Except Wind and Solar",17-2199,Engineering energy efficiency,Market analysis may fit 19-3011.00,20854
+Power Systems Engineer,17-2071.00,Electrical Engineers,17-2071,Electrical distribution,Operations need task review,1348
+Battery Engineer,17-2131.00,Materials Engineers,17-2131,Cell materials,Pack circuits may fit 17-2071.00,9006
+Electrical Engineer,17-2071.00,Electrical Engineers,17-2071,Electrical system design,Electronics may fit 17-2072.00,1348
+Technical Product Manager,15-1299.09,Information Technology Project Managers,15-1299,IT delivery only,Commercial product strategy falls outside this proxy,16169
+Solutions Architect,15-1299.08,Computer Systems Engineers/Architects,15-1299,Computing systems architecture,Network design may fit 15-1241.00,14666
+Technology Consultant,15-1211.00,Computer Systems Analysts,15-1211,IT systems advisory,Organisation design may fit 13-1111.00,20950
+AI Governance Specialist,13-1041.00,Compliance Officers,13-1041,Compliance review only,Model testing may fit 15-1253.00,21452

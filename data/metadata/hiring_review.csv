@@ -1,0 +1,218 @@
+ad_a,ad_b,similarity,same_title,same_group,collapse,reason
+HG-agoda-7009865,HG-agoda-8229408,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-agoda-7009865,HG-agoda-8238989,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-agoda-8229408,HG-agoda-8238989,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-binance-5002575101,HG-binance-5002729101,1.0,1,0,1,Repeated title and close description
+HG-binance-5002248101,HG-binance-5008234101,0.94,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-binance-5002635101,HG-binance-5009522101,0.2438,0,1,1,Shared Greenhouse job ID
+HG-binance-5002687101,HG-binance-5014488101,1.0,0,1,1,Shared Greenhouse job ID
+HG-binance-5015530101,HG-binance-5024711101,1.0,0,1,1,Shared Greenhouse job ID
+HG-binance-5002683101,HG-binance-5025513101,0.9197,0,0,1,Close variants in the same function
+HG-binance-5056195101,HG-binance-5086471101,0.32,0,1,1,Shared Greenhouse job ID
+HG-cloudflare-8219758,HG-cloudflare-8471711,1.0,1,0,1,Repeated title and close description
+HG-databricks-8783420002,HG-databricks-8783421002,0.2965,0,1,1,Shared Greenhouse job ID
+HG-databricks-8789428002,HG-databricks-8849932002,0.9179,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-databricks-8880406002,HG-databricks-8910842002,0.8534,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-databricks-8910842002,HG-databricks-8910854002,0.8594,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-databricks-8783421002,HG-databricks-8937340002,0.9749,1,0,1,Repeated title and close description
+HG-datadog-7439145,HG-datadog-7442122,0.9555,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-7439145,HG-datadog-8247518,0.8694,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-7442122,HG-datadog-8247518,0.8662,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-7439145,HG-datadog-8255788,0.9073,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-7442122,HG-datadog-8255788,0.9091,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-8247518,HG-datadog-8255788,0.8771,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-8394802,HG-datadog-8414181,1.0,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-7439145,HG-datadog-8440132,0.9723,1,0,1,Repeated title and close description
+HG-datadog-7442122,HG-datadog-8440132,0.9625,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-8247518,HG-datadog-8440132,0.8707,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-8255788,HG-datadog-8440132,0.9223,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-datadog-8440361,HG-datadog-8456955,0.9571,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-generalassembly-6567321,HG-generalassembly-6567330,0.8746,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-generalassembly-6567316,HG-generalassembly-6567341,0.893,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-generalassembly-6569764,HG-generalassembly-6569792,0.8906,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-genscript-5184103007,HG-genscript-5297206007,1.0,1,1,1,Shared Greenhouse job ID
+HG-gitlab-8640151002,HG-gitlab-8887399002,0.9739,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-gitlab-8627768002,HG-gitlab-8977518002,0.9363,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-janestreet-5791948002,HG-janestreet-8632392002,0.0237,1,0,0,Distinct content under same title
+HG-janestreet-5791948002,HG-janestreet-8646746002,0.1448,1,0,0,Distinct content under same title
+HG-janestreet-8632392002,HG-janestreet-8646746002,0.0873,1,0,0,Distinct content under same title
+HG-mixpanel-8222194,HG-mixpanel-8222210,0.9448,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-mongodb-8230043,HG-mongodb-8331146,0.9896,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-mongodb-8331143,HG-mongodb-8500534,0.9417,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-neteasegames-5226056007,HG-neteasegames-5238470007,0.7665,1,0,1,Repeated title and close description
+HG-okx-6246527003,HG-okx-6278887003,0.2226,0,1,1,Shared Greenhouse job ID
+HG-okx-6543530003,HG-okx-6543531003,0.6002,0,1,1,Shared Greenhouse job ID
+HG-okx-6498663003,HG-okx-6588964003,0.8735,0,1,1,Shared Greenhouse job ID
+HG-okx-6610645003,HG-okx-6656607003,0.2547,0,1,1,Shared Greenhouse job ID
+HG-okx-6610645003,HG-okx-6664617003,0.2359,0,1,1,Shared Greenhouse job ID
+HG-okx-6656607003,HG-okx-6664617003,0.2786,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7535733003,0.5046,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7601723003,0.473,0,1,1,Shared Greenhouse job ID
+HG-okx-7535733003,HG-okx-7601723003,0.4387,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7601762003,0.4596,0,1,1,Shared Greenhouse job ID
+HG-okx-7535733003,HG-okx-7601762003,0.424,0,1,1,Shared Greenhouse job ID
+HG-okx-7601723003,HG-okx-7601762003,0.42,0,1,1,Shared Greenhouse job ID
+HG-okx-7594323003,HG-okx-7601870003,0.4699,0,1,1,Shared Greenhouse job ID
+HG-okx-7594323003,HG-okx-7611329003,0.3793,0,1,1,Shared Greenhouse job ID
+HG-okx-7601870003,HG-okx-7611329003,0.312,0,1,1,Shared Greenhouse job ID
+HG-okx-6690158003,HG-okx-7648781003,0.4259,0,1,1,Shared Greenhouse job ID
+HG-okx-6690158003,HG-okx-7648794003,0.3952,0,1,1,Shared Greenhouse job ID
+HG-okx-7648781003,HG-okx-7648794003,0.428,0,1,1,Shared Greenhouse job ID
+HG-okx-7687326003,HG-okx-7687329003,0.9342,0,1,1,Shared Greenhouse job ID
+HG-okx-7712938003,HG-okx-7712939003,0.7585,0,1,1,Shared Greenhouse job ID
+HG-okx-6507075003,HG-okx-7761002003,0.2827,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7765811003,0.2003,0,1,1,Shared Greenhouse job ID
+HG-okx-7535733003,HG-okx-7765811003,0.191,0,1,1,Shared Greenhouse job ID
+HG-okx-7601723003,HG-okx-7765811003,0.1862,0,1,1,Shared Greenhouse job ID
+HG-okx-7601762003,HG-okx-7765811003,0.1909,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7765814003,0.2671,0,1,1,Shared Greenhouse job ID
+HG-okx-7535733003,HG-okx-7765814003,0.2507,0,1,1,Shared Greenhouse job ID
+HG-okx-7601723003,HG-okx-7765814003,0.2424,0,1,1,Shared Greenhouse job ID
+HG-okx-7601762003,HG-okx-7765814003,0.2517,0,1,1,Shared Greenhouse job ID
+HG-okx-7765811003,HG-okx-7765814003,0.1893,0,1,1,Shared Greenhouse job ID
+HG-okx-6507075003,HG-okx-7766838003,0.5813,0,1,1,Shared Greenhouse job ID
+HG-okx-7761002003,HG-okx-7766838003,0.2679,0,1,1,Shared Greenhouse job ID
+HG-okx-6569486003,HG-okx-7766919003,0.313,0,1,1,Shared Greenhouse job ID
+HG-okx-7767872003,HG-okx-7767880003,0.2889,0,1,1,Shared Greenhouse job ID
+HG-okx-7739030003,HG-okx-7782665003,1.0,0,1,1,Shared Greenhouse job ID
+HG-okx-7739030003,HG-okx-7782667003,1.0,0,1,1,Shared Greenhouse job ID
+HG-okx-7782665003,HG-okx-7782667003,1.0,0,1,1,Shared Greenhouse job ID
+HG-okx-6651092003,HG-okx-7783020003,0.5067,0,1,1,Shared Greenhouse job ID
+HG-okx-7535733003,HG-okx-7783020003,0.4677,0,1,1,Shared Greenhouse job ID
+HG-okx-7601723003,HG-okx-7783020003,0.4908,0,1,1,Shared Greenhouse job ID
+HG-okx-7601762003,HG-okx-7783020003,0.442,0,1,1,Shared Greenhouse job ID
+HG-okx-7765811003,HG-okx-7783020003,0.1936,0,1,1,Shared Greenhouse job ID
+HG-okx-7765814003,HG-okx-7783020003,0.2565,0,1,1,Shared Greenhouse job ID
+HG-okx-7768121003,HG-okx-7789825003,0.2269,0,1,1,Shared Greenhouse job ID
+HG-okx-7792229003,HG-okx-7793352003,1.0,0,1,1,Shared Greenhouse job ID
+HG-okx-7795698003,HG-okx-7795714003,0.259,0,1,1,Shared Greenhouse job ID
+HG-okx-7795698003,HG-okx-7795777003,0.3496,0,1,1,Shared Greenhouse job ID
+HG-okx-7795714003,HG-okx-7795777003,0.2491,0,1,1,Shared Greenhouse job ID
+HG-okx-7777048003,HG-okx-7978927003,0.3162,0,1,1,Shared Greenhouse job ID
+HG-okx-7767815003,HG-okx-8002221003,0.9828,0,0,1,Close variants in the same function
+HG-okx-7767872003,HG-okx-8002221003,0.2978,0,1,1,Shared Greenhouse job ID
+HG-okx-7767880003,HG-okx-8002221003,0.221,0,1,1,Shared Greenhouse job ID
+HG-okx-6610645003,HG-okx-8004213003,0.2018,1,1,1,Shared Greenhouse job ID
+HG-okx-6656607003,HG-okx-8004213003,0.2275,0,1,1,Shared Greenhouse job ID
+HG-okx-6664617003,HG-okx-8004213003,0.2381,0,1,1,Shared Greenhouse job ID
+HG-okx-7777048003,HG-okx-8005095003,0.2689,0,1,1,Shared Greenhouse job ID
+HG-okx-7978927003,HG-okx-8005095003,0.261,0,1,1,Shared Greenhouse job ID
+HG-okx-7691998003,HG-okx-8018487003,0.9497,0,0,1,Close variants in the same function
+HG-okx-7650512003,HG-okx-8042491003,0.0564,0,1,1,Shared Greenhouse job ID
+HG-okx-6016126003,HG-okx-8044141003,0.3458,1,0,0,Distinct content under same title
+HG-okx-7777137003,HG-okx-8045820003,0.2787,0,1,1,Shared Greenhouse job ID
+HG-okx-7697795003,HG-okx-8061249003,0.9537,1,0,1,Repeated title and close description
+HG-okx-7741363003,HG-okx-8089237003,0.1393,0,1,1,Shared Greenhouse job ID
+HG-okx-7795698003,HG-okx-8204648003,0.4958,0,1,1,Shared Greenhouse job ID
+HG-okx-7795714003,HG-okx-8204648003,0.2679,0,1,1,Shared Greenhouse job ID
+HG-okx-7795777003,HG-okx-8204648003,0.3569,0,1,1,Shared Greenhouse job ID
+HG-okx-7736920003,HG-okx-8204703003,0.183,0,1,1,Shared Greenhouse job ID
+HG-okx-8044830003,HG-okx-8219481003,0.1749,0,1,1,Shared Greenhouse job ID
+HG-okx-7984224003,HG-okx-8229095003,0.1665,0,1,1,Shared Greenhouse job ID
+HG-okx-8071743003,HG-okx-8239938003,0.2279,0,1,1,Shared Greenhouse job ID
+HG-point72-8545515002,HG-point72-8958137002,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-reolink-4488080009,HG-reolink-4488098009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4472181009,HG-reolink-4502893009,0.8938,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448195009,HG-reolink-4502906009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448299009,HG-reolink-4502908009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448195009,HG-reolink-4504647009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502906009,HG-reolink-4504647009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448195009,HG-reolink-4516142009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502906009,HG-reolink-4516142009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4504647009,HG-reolink-4516142009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448299009,HG-reolink-4518252009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502908009,HG-reolink-4518252009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4472181009,HG-reolink-4519877009,0.9587,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502893009,HG-reolink-4519877009,0.8569,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502913009,HG-reolink-4525126009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4448299009,HG-reolink-4525140009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502908009,HG-reolink-4525140009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4518252009,HG-reolink-4525140009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531707009,HG-reolink-4531709009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531707009,HG-reolink-4531723009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531709009,HG-reolink-4531723009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531752009,HG-reolink-4531753009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531752009,HG-reolink-4531754009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531753009,HG-reolink-4531754009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531752009,HG-reolink-4531755009,0.924,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531753009,HG-reolink-4531755009,0.924,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531754009,HG-reolink-4531755009,0.924,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531752009,HG-reolink-4531756009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531753009,HG-reolink-4531756009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531754009,HG-reolink-4531756009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531755009,HG-reolink-4531756009,0.924,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531757009,HG-reolink-4531759009,0.9339,0,0,1,Close variants in the same function
+HG-reolink-4531757009,HG-reolink-4531760009,0.9339,0,0,1,Close variants in the same function
+HG-reolink-4531759009,HG-reolink-4531760009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4472181009,HG-reolink-4531819009,0.9396,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502893009,HG-reolink-4531819009,0.8919,0,1,1,Shared Greenhouse job ID
+HG-reolink-4519877009,HG-reolink-4531819009,0.9007,0,1,1,Shared Greenhouse job ID
+HG-reolink-4552560009,HG-reolink-4552561009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4552560009,HG-reolink-4552564009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4552561009,HG-reolink-4552564009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531757009,HG-reolink-4552741009,0.98,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531759009,HG-reolink-4552741009,0.9528,0,0,1,Close variants in the same function
+HG-reolink-4531760009,HG-reolink-4552741009,0.9528,0,0,1,Close variants in the same function
+HG-reolink-4502913009,HG-reolink-4561489009,0.9618,0,1,1,Shared Greenhouse job ID
+HG-reolink-4525126009,HG-reolink-4561489009,0.9618,0,1,1,Shared Greenhouse job ID
+HG-reolink-4502913009,HG-reolink-4561491009,0.8255,0,1,1,Shared Greenhouse job ID
+HG-reolink-4525126009,HG-reolink-4561491009,0.8255,0,1,1,Shared Greenhouse job ID
+HG-reolink-4561489009,HG-reolink-4561491009,0.7937,0,1,1,Shared Greenhouse job ID
+HG-reolink-4563372009,HG-reolink-4563373009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4563374009,HG-reolink-4563377009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4488080009,HG-reolink-4563381009,0.8957,0,1,1,Shared Greenhouse job ID
+HG-reolink-4488098009,HG-reolink-4563381009,0.8957,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531752009,HG-reolink-4563384009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531753009,HG-reolink-4563384009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531754009,HG-reolink-4563384009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531755009,HG-reolink-4563384009,0.924,0,1,1,Shared Greenhouse job ID
+HG-reolink-4531756009,HG-reolink-4563384009,1.0,0,1,1,Shared Greenhouse job ID
+HG-reolink-4552582009,HG-reolink-4563390009,1.0,0,1,1,Shared Greenhouse job ID
+HG-sentinellabs-7990032003,HG-sentinellabs-7990081003,1.0,1,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-1163559,HG-squarepointcapital-253411,0.8966,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-1163559,HG-squarepointcapital-253413,0.9369,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-239376,HG-squarepointcapital-253413,0.8618,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-253411,HG-squarepointcapital-253413,0.9204,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-1163559,HG-squarepointcapital-253414,0.9369,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-239376,HG-squarepointcapital-253414,0.8618,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-253411,HG-squarepointcapital-253414,0.9204,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-253413,HG-squarepointcapital-253414,1.0,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-squarepointcapital-6033550,HG-squarepointcapital-6034447,0.1699,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6033550,HG-squarepointcapital-6034466,0.1692,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034447,HG-squarepointcapital-6034466,0.1022,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6033550,HG-squarepointcapital-6040731,0.2251,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034447,HG-squarepointcapital-6040731,0.2078,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034466,HG-squarepointcapital-6040731,0.1369,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6033550,HG-squarepointcapital-6040773,0.1836,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034447,HG-squarepointcapital-6040773,0.1408,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034466,HG-squarepointcapital-6040773,0.1412,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040731,HG-squarepointcapital-6040773,0.1605,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6033550,HG-squarepointcapital-6040910,0.0932,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034447,HG-squarepointcapital-6040910,0.1276,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034466,HG-squarepointcapital-6040910,0.0718,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040731,HG-squarepointcapital-6040910,0.0991,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040773,HG-squarepointcapital-6040910,0.0735,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-239376,HG-squarepointcapital-6069464,0.3564,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6033550,HG-squarepointcapital-7918610,0.0544,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034447,HG-squarepointcapital-7918610,0.0585,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6034466,HG-squarepointcapital-7918610,0.0858,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040731,HG-squarepointcapital-7918610,0.0536,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040773,HG-squarepointcapital-7918610,0.058,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-6040910,HG-squarepointcapital-7918610,0.0621,0,1,1,Shared Greenhouse job ID
+HG-squarepointcapital-8092644,HG-squarepointcapital-8092777,0.0011,0,1,1,Shared Greenhouse job ID
+HG-stripe-8123400,HG-stripe-8179341,0.9544,0,0,1,Close variants in the same function
+HG-stripe-8186445,HG-stripe-8282171,0.002,1,0,0,Distinct content under same title
+HG-stripe-8348731,HG-stripe-8348835,0.8733,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-stripe-8355371,HG-stripe-8355374,0.8806,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-temus-5180599008,HG-temus-5233697008,1.0,1,0,1,Repeated title and close description
+HG-temus-5180775008,HG-temus-5233699008,1.0,1,0,1,Repeated title and close description
+HG-temus-5166363008,HG-temus-5233700008,0.8094,1,0,1,Repeated title and close description
+HG-temus-4812198008,HG-temus-5448659008,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-temus-5459426008,HG-temus-5473978008,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-temus-5250455008,HG-temus-5516547008,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HG-towerresearchcapital-8168634,HG-towerresearchcapital-8168750,0.9224,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HG-twilio-6372770,HG-twilio-8476045,0.8906,1,0,1,Repeated title and close description
+HL-GoToGroup-63fe8e18-4b09-4a60-a499-ebc6173f7c04,HL-GoToGroup-737f7532-82a2-4c3a-ab23-e27458e2f805,1.0,0,0,1,Equivalent descriptions and overlapping target roles
+HL-GoToGroup-86e7efee-1757-4cb6-a191-3d405b896839,HL-GoToGroup-e5c7656c-3f32-461c-9c5b-073e0b58f2f0,0.9792,0,0,1,Close variants in the same function
+HL-csit-7a511009-571b-4bbc-87cf-a483cef56800,HL-csit-d951f2e3-e5af-4f5e-9d5a-9bb0866fcc65,0.9635,0,0,0,"Distinct level, contract, specialisation or sales territory"
+HL-veeva-8b7cc529-b2f3-4a63-b463-8cd965f87eb3,HL-veeva-98979618-bbc3-4a53-a26c-b393ea07a56f,0.9667,0,0,0,"Distinct level, contract, specialisation or sales territory"

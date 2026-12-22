@@ -1,0 +1,524 @@
+occ_desc,ssoc_2024,isco_08,link_status,mthly_gross_wage_50_pctile,mthly_basic_wage_50_pctile
+managing director/chief executive officer,11201,1120,single,13000,12378
+company director,11202,1120,single,13839,13562
+chief operating officer/general manager,11203,1120,single,13750,13500
+budgeting/financial accounting manager,12111,1211,single,10136,9958
+administration manager,12112,1219,single,8050,7970
+audit manager,12113,1211,single,10650,10515
+personnel/human resource manager,12121,1212,single,8759,8588
+industrial relations manager,12122,1212,single,7804,6833
+training manager,12123,1212,single,8082,8000
+policy manager,12131,1213,single,12512,12208
+strategic planning manager,12132,1213,single,11150,10937
+risk management manager,12133,1213,single,17078,16833
+premises/facilities maintenance manager (excluding building security),12191,1219,single,8070,7922
+landscape manager,12192,1219,single,4826,4580
+cleaning operations manager,12193,1219,single,4925,3600
+security manager,12194,1219,single,7838,7738
+sales manager,12211,1221,single,8559,8146
+business development manager,12212,1221,single,10000,9717
+regional sales manager,12213,1221,single,12457,12213
+merchandising/category manager,12214,1221,single,8670,8508
+online sales channel manager,12215,1221,single,10405,10394
+advertising/public relations manager,12221,1222,single,7711,7546
+marketing manager,12222,1221,single,10069,9856
+research and development manager,12230,1223,single,12000,11859
+customer service manager,12241,1219,single,8700,8461
+call centre manager,12242,1219,single,6428,6400
+manufacturing manager,13210,1321,single,7315,6864
+construction manager,13230,1323,single,6000,5821
+supply and distribution/logistics/warehousing manager,13241,1324,single,8500,8205
+procurement/purchasing manager,13242,1324,single,8644,8495
+transport/technical operations manager (excluding port and shipping operations),13243,1324,single,6297,6121
+postal service manager,13244,1324,single,10878,9832
+port/shipping operations manager,13245,1324,single,9681,9519
+technical/engineering services manager (excluding transport),13291,1321|1323,multiple_partial,10112,9940
+quality control/assurance manager,13292,1321|1323,multiple_partial,9500,9057
+chief information officer/chief technology officer/chief information security officer,13301,1330,single,17812,17500
+software and applications manager,13302,1330,single,12500,12000
+network/communications/infrastructure manager,13303,1330,single,10911,10680
+ict service manager,13304,1330,single,9510,9398
+preschool education/early intervention centre manager,13410,1341,single,8242,8106
+health services manager,13420,1342,single,8709,8643
+aged care services manager,13430,1343,single,7149,6962
+social services manager,13441,1344,single,6580,6517
+school principal,13451,1345,single,6828,6602
+financial services manager,13461,1346,single,11600,11208
+insurance services manager,13462,1346,single,11450,11139
+financial risk manager,13463,1346,single,13058,12816
+community partnership/relations manager,13492,1349,single,7600,7382
+media/broadcast manager,13493,1349,single,8561,8554
+hotel operations/lodging services manager,14110,1411,single,5143,5000
+restaurant manager,14121,1412,single,3900,3500
+catering manager,14122,1412,single,4884,4874
+food and beverage operations manager,14123,1412,single,3980,3776
+retail manager,14201,1420,single,5270,5000
+wholesale trade manager,14202,1420,single,10650,10323
+sports centre manager,14310,1431,single,6402,5205
+casino operations manager,14321,1431,single,7918,7918
+attractions manager,14322,1431,single,5558,5556
+wellness centre manager,14324,1431,single,6000,4000
+event manager,14391,1439,single,6240,6230
+travel agency manager,14392,1439,single,7240,7240
+chemist,21130,2113,single,6770,6150
+operations research analyst,21212,2120,single,9600,9055
+actuary,21213,2120,single,7953,7814
+statistician,21221,2120,single,7723,7723
+data scientist,21222,2120,single,10111,9522
+statistical officer/data analyst,21231,2120|3314,multiple_partial,5869,5694
+biologist,21311,2131,single,7320,5896
+horticulturist/arborist,21321,2132,single,4216,4200
+environmental officer (environmental protection),21331,2133,single,5072,5072
+medical laboratory scientist,21342,2131,single,7436,7411
+biochemist,21343,2131,single,9227,9227
+medical scientist,21346,2131,single,9203,9018
+clinical research professional,21347,2131,single,8343,8273
+manufacturing engineer,21411,2141,single,6476,5988
+production engineer,21412,2141,single,5783,5610
+automation engineer,21413,2141,single,10019,9972
+quality control/assurance engineer,21414,2141,single,6803,6653
+process engineer,21415,2141,single,6130,5801
+civil engineer,21421,2142,single,5974,5767
+building construction engineer,21422,2142,single,5743,5329
+environmental engineer,21430,2143,single,5743,5723
+mechanical engineer,21441,2144,single,6015,5660
+industrial machinery/tools engineer,21442,2144,single,5969,5602
+air-conditioning/refrigeration engineer,21443,2144,single,6497,6441
+chemical engineer (excluding petroleum and petrochemical),21451,2145,single,6400,5953
+chemical engineer (petroleum),21452,2145,single,9730,9678
+food/drink technologist,21454,2145,single,4635,4581
+aeronautical engineer,21471,2144,single,6329,6311
+automotive engineer,21472,2144,single,4796,4212
+marine engineer,21473,2144,single,6200,5733
+rolling stock engineer,21475,2144,single,6146,6111
+biomedical engineer,21491,2149,single,8626,8563
+materials engineer,21492,2149,single,7058,7009
+industrial safety engineer,21493,2149,single,6936,6605
+quantity surveyor,21494,2149,single,4800,4600
+optical engineer,21497,2149,single,9503,9415
+procurement engineer,21498,2149,single,7756,7672
+electrical engineer,21511,2151,single,6042,5638
+lift engineer,21513,2151,single,5220,4989
+electronics engineer,21521,2152,single,8200,7765
+computer engineer,21522,2152,single,6385,6143
+semi-conductor engineer,21523,2152,single,6863,6859
+audio/video equipment engineer,21524,2152,single,4911,4869
+instrumentation engineer,21525,2152,single,6976,6702
+embedded systems engineer,21526,2152,single,7656,7620
+media/broadcast engineer,21531,2153,single,5540,5532
+telecommunications engineer,21532,2153,single,6228,6143
+building architect,21610,2161,single,6051,5961
+fashion designer,21631,2163,single,4175,4150
+product/industrial designer,21632,2163,single,6296,6235
+land surveyor,21651,2165,single,5183,5000
+graphic designer,21661,2166,single,4225,4188
+multimedia designer/artist/animator,21662,2166,single,5400,5400
+service designer,21670,2166,single,10400,9306
+technical superintendent,21712,3151,single,8087,8000
+marine superintendent,21714,3152,single,12000,11878
+commercial airline pilot,21721,3153,single,17054,17054
+flying instructor (excluding air force),21723,3153,single,20000,20000
+general practitioner/physician,22110,2211,single,7165,7128
+internal medicine physician,22124,2212,single,8883,7877
+diagnostic radiologist,22142,2212,single,20000,20000
+registered nurse and related nursing professional (excluding enrolled nurse),22200,2221|2222,multiple_partial,5210,4943
+traditional chinese medicine practitioner,22301,2230,single,4170,3789
+veterinarian,22500,2250,single,9313,8938
+general dental practitioner,22611,2261,single,5007,4984
+specialised dentist,22612,2261,single,5104,5059
+pharmacist (patient care),22621,2262,single,5612,5578
+occupational health and safety professional,22631,2263,single,5777,5737
+physiotherapist,22640,2264,single,5349,5323
+dietitian,22651,2265,single,5125,5095
+audiologist,22661,2266,single,5457,5457
+speech therapist,22662,2266,single,4900,4900
+optometrist,22670,2267,single,5561,5561
+occupational therapist,22680,2269,single,4962,4919
+diagnostic radiographer,22693,3211,single,6031,5775
+radiation therapist,22694,3211,single,5622,5411
+university lecturer,23101,2310,single,13403,13374
+technical/vocational/commercial education institute teacher/trainer,23300,2320,single,4629,4603
+early intervention teacher for infants and children,23622,2352,single,3772,3772
+accountant (excluding tax accountant),24111,2411,single,5968,5834
+auditor (accounting),24112,2411,single,5750,5750
+tax accountant,24113,2411,single,10085,9925
+financial/investment adviser,24121,2412,single,8050,7883
+business valuer,24122,2412,single,10080,9319
+financial analyst,24131,2413,single,8366,8150
+compliance officer/risk analyst (financial),24132,2413,single,9500,8996
+fund/portfolio manager,24133,2413,single,15751,15431
+treasury manager,24134,2413,single,12000,11802
+financial product structurer,24135,2413,single,9987,9178
+securities/finance dealer,24141,3311,single,8075,7865
+foreign exchange dealer,24142,3311,single,13500,10775
+financial derivatives dealer,24143,3311,single,20000,19895
+commodities/freight derivatives broker,24154,3311,single,10174,10002
+insurance underwriter,24160,3321,single,9567,9544
+management consultant,24211,2421,single,9701,9340
+business consultant,24212,2421,single,7000,6897
+business/financial project management professional,24213,2421,single,7670,7350
+policy administration professional,24221,2422,single,6180,6138
+human resource consultant (excluding executive search consultant),24231,2423|2635,multiple_partial,6894,6760
+executive search consultant,24232,2423,single,3900,3663
+personnel/human resource officer,24233,2423,single,4565,4500
+industrial relations officer,24234,2423,single,5843,4944
+training/staff development professional,24240,2424,single,5955,5717
+research officer (non-statistical),24291,2421|2422,multiple_partial,6100,6088
+creative advertising professional,24311,2431,single,7135,7050
+market research professional,24312,2431,single,7223,7066
+marketing strategy/planning professional,24313,2431,single,9000,8800
+digital marketing professional,24314,2431,single,5623,5513
+revenue specialist,24315,2431,single,6876,6601
+public relations/corporate communications professional,24320,2432,single,5000,4865
+technical sales professional,24331,2433,single,5936,5239
+medical/pharmaceutical products sales professional,24332,2433,single,6571,6174
+ict sales and services professional,24333,2434,single,15841,14247
+sales professional (institutional sales of financial products),24334,2433,single,11837,11159
+"commodities trader (excluding oil, bunker and environmental commodities)",24351,3324,single,9509,9509
+oil/bunker trader,24352,3324,single,10883,10179
+ship charterer,24353,3324,single,10000,10000
+trade broker,24361,3324,single,9750,8988
+ship broker,24362,3324,single,13792,12351
+systems designer/analyst,25111,2511,single,6840,6790
+ict business process consultant/business analyst,25112,2511,single,8445,8242
+enterprise/solution/software architect,25113,2511|2523,multiple_partial,13614,12971
+software developer,25121,2512,single,7808,7605
+web/mobile applications developer,25122,2513,single,6290,6290
+multimedia-games developer/designer,25123,2166|2513,multiple_partial,7176,7025
+interaction designer,25124,2166|2513,multiple_partial,10477,9804
+devops engineer,25125,2512|2513,multiple_partial,6561,6450
+applications/systems programmer,25141,2514,single,8209,8021
+artificial intelligence/machine learning engineer,25143,2514,single,10700,10300
+ict quality assurance specialist,25151,2519,single,7022,6966
+ict auditor,25152,2519,single,12125,10742
+data/database administrator,25211,2521,single,8471,8115
+data/database architect,25212,2521,single,10500,10486
+data engineer,25213,2521,single,8721,8551
+network/server/applications/computer systems administrator,25220,2522,single,6167,6071
+cloud specialist,25231,2523,single,10169,9332
+it infrastructure specialist,25232,2523,single,7836,7777
+cyber risk specialist,25241,2529,single,10495,10247
+security operations specialist,25243,2529,single,10148,9625
+cybersecurity architect,25245,2529,single,9821,9623
+threat analysis specialist,25247,2529,single,7940,7590
+data centre engineer,25291,2529,single,7175,7020
+advocate/solicitor (practising),26111,2611,single,10000,8300
+"in-house legal counsel (excluding judiciary, ministries and statutory boards)",26112,2611,single,13000,12423
+curator,26212,2621,single,5938,5936
+librarian,26221,2622,single,5472,5463
+economist,26310,2631,single,12995,12959
+minister of religion,26361,2636,single,5424,5384
+script writer/editor,26412,2641,single,10439,10439
+content writer,26413,2641,single,6669,6480
+technical writer,26414,2641,single,6039,5801
+journalist,26421,2642,single,6222,6220
+editor (news/periodicals),26422,2642,single,10369,10250
+translator,26431,2643,single,6839,6839
+instrumentalist,26521,2652,single,7599,7463
+producer (stage/film/television/commercial/video/radio),26541,2654,single,5830,5812
+director (stage/film/television/commercial/video/radio),26542,2654,single,6900,6900
+artistic director (stage/film/television/commercial/video/radio),26543,2654,single,5500,5500
+editor (radio/television/video),26544,2654,single,5618,5618
+clinical psychologist,26611,2634,single,4715,4715
+social worker (general),26621,2635,single,4570,4550
+medical social worker,26622,2635,single,4883,4882
+counsellor (family),26633,2635,single,4800,4786
+assistant civil/structural engineer,31001,3112,single,4428,4394
+assistant electrical engineer,31002,3113,single,4770,4430
+assistant electronics engineer,31003,3114,single,4332,4020
+assistant mechanical engineer,31004,3115,single,4488,4022
+assistant manufacturing engineer,31006,3119,single,3656,3331
+chemistry technician,31111,3111,single,4303,3600
+civil engineering technician,31121,3112,single,3623,2990
+building technician,31122,3112,single,3431,3208
+land surveying technician,31123,3112,single,3043,2960
+resident technical officer,31124,3112,single,3284,3011
+electrical engineering technician,31131,3113,single,4326,3868
+lift technician,31132,3113,single,4264,3678
+electronics engineering technician,31141,3114|3155,multiple_partial,3843,3666
+semi-conductor technician,31142,3114,single,5232,3637
+audio/video equipment technician,31143,3114,single,4235,4030
+instrumentation technician,31144,3114,single,4656,4248
+mechanical engineering technician,31151,3115,single,3780,3334
+air-conditioning/refrigeration engineering technician,31152,3115,single,3766,3508
+machining/tooling technician,31153,3115,single,3344,2930
+"chemical engineering technician (excluding petroleum, natural gas and petrochemical)",31161,3116,single,5498,4107
+chemical engineering technician (petroleum/natural gas),31162,3116,single,5628,4942
+chemical engineering technician (petrochemical),31163,3116,single,8301,5038
+manufacturing engineering technician,31171,3119,single,5092,4472
+production engineering technician,31172,3119,single,3691,3200
+process engineering technician,31173,3116|3119,multiple_partial,3145,3078
+automation technician,31174,3115|3119,multiple_partial,3984,3254
+quality assurance technician,31175,3119,single,4363,3982
+mechanical draughtsperson,31181,3118,single,3670,3620
+electrical/electronics draughtsperson,31182,3118,single,4119,3850
+civil/structural engineering draughtsperson,31183,3118,single,4305,4200
+architectural draughtsperson,31184,3118,single,4785,4716
+marine draughtsperson,31185,3118,single,4550,4500
+aeronautical engineering technician,31211,3115,single,5400,4959
+automotive engineering technician,31212,3115,single,3598,2950
+marine surveyor (ship/nautical),31213,3115,single,8121,7671
+rolling stock engineering technician,31214,3115,single,3621,3197
+airport maintenance technician,31295,3119,single,3699,3699
+biological technician,31411,3141,single,5791,5107
+clinical research coordinator,31412,3141,single,4769,4729
+marine engineering officer,31510,3151,single,4025,3850
+air transport service supervisor,31571,1324,single,3919,3895
+train service supervisor,31572,1324,single,3031,2622
+road transport supervisor,31573,1324,single,3812,3140
+port/shipping operations supervisor,31574,1324,single,5477,5121
+flight operations officer,31593,3153,single,4813,4664
+air cargo officer,31594,4323,single,4000,3926
+train operations officer,31596,4323,single,3711,3150
+road transport operations officer,31597,4323,single,3800,2985
+premises/facilities maintenance officer,31601,5153,single,3933,3817
+landscape operations officer,31602,3143,single,3287,3262
+fire and safety inspector,31711,3112|3119,multiple_partial,4925,4697
+safety inspector (vehicles/processes/products),31720,3119|3257,multiple_partial,3844,3489
+sonographer,32111,3211,single,5709,5692
+medical/pathology laboratory technician,32120,3212,single,4655,4454
+pharmacy technician,32130,3213,single,3260,3218
+dental technician,32143,3214,single,2990,2978
+enrolled/assistant nurse (excluding registered nurse),32200,3221|3222|3256,multiple_partial,3439,3280
+veterinary technician/assistant,32400,3240,single,4210,4098
+optician,32540,3254,single,4250,3657
+environmental inspector (environmental public health),32571,3257,single,7470,7418
+occupational health and safety inspector,32572,3257,single,5000,4848
+paramedic,32591,2240|3258,multiple_partial,3724,2440
+credit/loans officer,33120,3312,single,4827,4827
+assistant accountant,33131,3313,single,4364,4265
+audit associate professional,33132,3313,single,5600,5600
+tax associate professional,33133,3313,single,4132,4043
+appraiser/valuer (excluding intangible asset valuer),33151,3315,single,3296,3140
+assessor,33152,3315,single,5000,4976
+financial services back office administrator,33160,3312,single,5868,5529
+insurance sales agent/broker,33211,3321,single,6050,6013
+business development executive,33221,3322,single,5084,4920
+after sales adviser/client account service executive,33222,3322,single,4500,4493
+marketing and sales executive (food and beverage services),33223,3322,single,2792,2680
+online sales channel executive,33224,3322,single,4065,3894
+merchandising/category executive,33225,3322,single,3425,3300
+buyer,33231,3323,single,4842,4741
+purchasing agent,33232,3323,single,4077,4000
+clearing/forwarding agent,33311,3331,single,4300,4173
+shipping agent/boarding officer,33312,3331,single,3975,3729
+exhibition/conference/event planner,33320,3332,single,4097,4000
+employment agent/labour contractor,33330,3333,single,4313,4100
+advertising salesperson,33392,3339,single,5722,5722
+safety/security consultant,33394,3339,single,6200,6200
+logistics/production planner,33461,3119,single,4443,4258
+maintenance planner,33462,3119,single,5341,5100
+management executive,33491,,none,4584,4550
+operations officer (administrative),33492,,none,4160,4000
+crewing executive (ship),33493,,none,5000,4895
+executive secretary,33494,3343,single,5500,5261
+air transport equipment project executive,33601,3119,single,3989,3989
+legal associate professional,34110,3411,single,5725,5590
+youth work associate,34121,3412,single,4010,3985
+social work associate,34122,3412,single,4037,4010
+volunteer executive,34123,3412,single,3985,3975
+sports coach,34221,3422,single,3600,3495
+physical fitness instructor,34223,3423,single,2730,2339
+photographer,34310,3431,single,7831,7781
+interior designer,34321,3432,single,4130,4000
+visual merchandiser,34323,3432,single,3810,3787
+library officer,34331,3433,single,2974,2944
+chef (excluding pastry chef),34341,3434,single,3650,3460
+kitchen operations head/supervisor,34342,3434,single,4517,4387
+pastry chef,34343,3434,single,3436,3240
+computer systems operator,35110,3511,single,5025,4979
+it infrastructure technician,35121,3512|3513,multiple_partial,5189,5043
+it support technician,35123,3512|3513,multiple_partial,4586,4437
+website administrator/webmaster,35140,3514,single,3169,3150
+media/broadcasting operations technician,35211,3521,single,4285,4250
+video camera operator,35212,3521,single,5588,5588
+telecommunications engineering technician,35220,3522,single,3526,3397
+preschool education teacher,36100,2342,single,4062,3957
+language instructor (extracurriculum),36201,2353,single,4124,4000
+art and craft instructor (extracurriculum),36202,2355,single,3826,3826
+music instructor (extracurriculum),36204,2354,single,3117,2850
+private tutor (academic),36910,2359,single,4164,4117
+relief teacher,36991,2359,single,3550,3425
+non-ordained religious associate professional,39910,3413,single,4000,3976
+office supervisor,40000,3341,single,3706,3545
+office clerk,41101,4110|4415,multiple_partial,2286,2215
+personnel/human resource clerk,41102,4416,single,2810,2787
+secretary,41201,4120,single,4480,4410
+typist/word processing operator,41310,4131,single,2770,2700
+data entry clerk,41320,4132,single,2100,2051
+bank teller,42111,4211,single,4572,4530
+money changer,42113,4211,single,3511,3511
+bill collector,42141,4214,single,3209,3182
+travel consultant/reservation executive,42210,4221,single,3500,3469
+telephone operator,42230,4223,single,2614,2502
+receptionist (general),42241,4226,single,2849,2755
+hotel receptionist,42242,4224,single,3100,2800
+medical/dental receptionist,42243,3252|3344,multiple_partial,2931,2896
+passenger services agent,42244,4221,single,3234,3226
+customer service officer/clerk,42245,4225,single,3300,3193
+contact centre information clerk,42246,4222,single,3304,3272
+hotel executive,42247,4224,single,2969,2780
+bookkeeper,43111,4311,single,2910,2850
+ledger/accounts clerk,43112,4311,single,3470,3400
+audit clerk,43113,4311,single,4525,3850
+payroll/wages clerk,43114,4313,single,4100,4027
+billing clerk,43115,4311,single,3296,3247
+procurement/purchasing clerk,43116,4311,single,2800,2704
+bank operations clerk,43121,4312,single,5294,5219
+insurance/underwriting clerk,43122,4312,single,4534,4419
+statistical clerk,43141,4312|4413,multiple_partial,4321,4321
+enumerator/market research interviewer,43142,4227,single,3000,2972
+data processing control clerk,43151,4419,single,2857,2711
+stock records clerk,43211,4321,single,2580,2485
+storekeeper,43212,4321,single,2556,2430
+material planning clerk,43221,4322,single,4532,4460
+production planning clerk,43222,4322,single,2800,2680
+shipping clerk,43231,4323,single,3442,3350
+land transport clerk,43232,4323,single,3000,2701
+air transport clerk,43233,4323,single,3318,3284
+library clerk,44110,4411,single,2580,2580
+legal clerk,44170,3342,single,4500,4245
+chief steward,51111,5111,single,7375,7375
+cabin attendant/steward,51112,5111,single,4290,4287
+rail station service assistant,51121,5112,single,3564,3044
+tour guide,51131,5113,single,2237,2124
+attractions guide,51132,5113,single,3080,3080
+cook,51201,5120,single,1897,1792
+senior cook,51202,5120,single,2515,2400
+captain waiter/waiter supervisor,51311,5131,single,2783,2574
+waiter,51312,5131,single,1600,1546
+sommelier,51313,5131,single,4792,4787
+bartender/mixologist,51321,5132,single,2751,2695
+barista,51322,5132,single,2242,2155
+hair stylist/hairdresser,51411,5141,single,1600,1524
+beautician,51421,5142,single,1618,1600
+manicurist,51422,5142,single,2050,1898
+housekeeper (hotel and related establishment),51501,5151,single,3264,3159
+house steward,51502,5151,single,2672,2494
+housekeeping matron,51503,5151,single,2455,2455
+gaming supervisor,51701,4212,single,4000,3922
+bookmaker/croupier/casino dealer and related gaming worker,51702,4212,single,3958,3853
+funeral director,51931,5163,single,3572,2898
+keeper/trainer in zoological/bird/aquatic park,51942,5164,single,3165,3164
+driving instructor/tester,51950,5165,single,4015,3733
+sales supervisor,52201,5221|5222,multiple_partial,3173,2943
+shop sales assistant,52202,5223,single,2305,2116
+cashier (general),52302,5230,single,2407,2300
+office cashier,52303,5230,single,2650,2524
+sales demonstrator,52421,5242,single,1977,1627
+salesperson (door-to-door),52422,5243,single,2884,2293
+telemarketer,52440,5244,single,2710,2563
+petrol station attendant,52491,5245,single,1724,1500
+food service counter attendant,52492,5246,single,2279,1882
+child/after school care centre worker,53113,5311,single,2350,2330
+teacher aide,53120,5312,single,3092,3011
+healthcare assistant,53201,5321,single,2410,2352
+nursing aide/assistant,53202,5322,single,2762,2762
+dental aide/assistant,53203,5329,single,2887,2851
+senior security supervisor,54141,5414,single,3835,3555
+security supervisor,54142,5414,single,3470,3211
+senior private security officer,54143,5414,single,3304,3170
+private security officer,54144,5414,single,2990,2870
+lifeguard,54150,5419,single,2829,2790
+landscape/plant nursery supervisor,61131,3143|6113,multiple_partial,1740,1700
+plant nursery worker,61132,6113,single,1860,1846
+gardener/horticultural worker,61133,6113|6210,multiple_partial,1850,1835
+supervisor/general foreman (building and related trades),71000,3123,single,2000,1949
+carpenter,71151,7115,single,1630,1600
+floor/wall tiler,71220,7122,single,1600,1600
+plumber,71261,7126,single,2500,2500
+pipe fitter,71262,7126,single,1700,1675
+air-conditioning/refrigeration equipment mechanic,71271,7127,single,2771,2738
+building painter,71311,7131,single,1600,1600
+building maintenance worker,71331,7133,single,2621,2400
+supervisor/general foreman (metal/machinery and related trades),72000,3122,single,4412,4099
+welder/flame cutter,72120,7212,single,3000,2778
+tool/die maker,72221,7222,single,3323,2837
+metal polisher/wheel grinder/tool sharpener,72240,7224,single,2387,2289
+automotive mechanic,72310,7231,single,2500,2375
+supervisor/general foreman (precision/handicraft/printing and related trades),73000,3122,single,3700,3531
+medical device assembler/repairer,73113,7311,single,2946,2597
+lift supervisor,74001,3122,single,4701,4132
+"supervisor/general foreman (electrical/electronic trades, excluding lift)",74002,3122,single,3733,3418
+electrician,74110,7411,single,2400,2335
+electrical fitter,74121,7412,single,2491,2302
+electrical lift/escalator and related equipment fitter,74122,7412,single,3751,2983
+supervisor/general foreman (food processing/woodworking/garment/leather and related trades),75000,3122,single,3016,2800
+butcher/fishmonger and related food preparer,75110,7511,single,2780,2763
+baker,75121,7512,single,2000,1849
+pastry/confectionery maker,75122,7512,single,2341,1838
+tailor/dressmaker,75310,7531,single,2319,2260
+fumigator and related pest/weed controller,75440,7544,single,2400,2232
+stationary plant/machine supervisor/general foreman,81000,3122,single,4312,3770
+metalworking machine setter-operator,81251,7223,single,2718,2242
+precision grinding machine setter-operator,81252,7223,single,2785,2472
+chemical processing/products plant/machine operator,81311,8131,single,4168,3232
+plastic products machine operator,81420,8142,single,1624,1490
+sewing machine operator,81501,8153,single,1800,1800
+"laundry/dry cleaning worker (machine, non-household)",81502,8157,single,1825,1700
+dairy/confectionery products machine operator,81602,7513|8160,multiple_partial,2617,2255
+packing/bottling/labelling machine operator,81830,8183,single,1988,1795
+supervisor/general foreman of assemblers/quality checkers,82000,3122,single,3486,3061
+mechanical equipment/component assembler,82110,8211,single,1845,1700
+electrical equipment/component assembler,82121,8212,single,2572,2402
+electronic equipment/component assembler,82122,8212,single,2122,1770
+electrical/electronic products quality checker/tester,82131,7543,single,2325,2209
+mechanical products quality checker/tester,82132,7543,single,3396,2712
+mobile machinery supervisor/general foreman,83000,3123|8341|8342|8343|8344,multiple_partial,2767,2714
+train operator,83110,8311,single,2876,2378
+motorcycle delivery worker,83211,8321,single,2181,1971
+chauffeur,83222,8322,single,2536,2323
+van driver,83223,8322,single,2150,2000
+ambulance driver,83224,8322,single,2934,2776
+bus driver,83311,8331,single,3619,2418
+lorry driver,83321,8332,single,2200,2001
+trailer-truck driver,83322,8332,single,3070,2074
+concrete mix truck driver,83323,8332,single,3131,2659
+waste truck driver,83324,8332,single,4235,2810
+excavating/trench digging machine operator,83421,8342,single,3652,3175
+crane/hoist operator (excluding port),83431,8343,single,5194,3808
+crane operator (on-site),83432,8343,single,2998,2995
+fork lift truck operator,83441,8344,single,2669,2385
+motorised sweeper operator,83491,8341,single,3567,2700
+airport mobile equipment operator,83492,8343|8344,multiple_partial,3202,3175
+port limit helmsman/steersman/engine driver/tugmaster,83501,8350,single,3000,2599
+cleaning supervisor,91000,5151,single,2128,2047
+housekeeping/linen room attendant,91121,9112,single,2110,2010
+hotel cleaner,91122,9112,single,2093,2030
+office/commercial/industrial establishment indoor cleaner,91131,9112|9613,multiple_partial,1820,1740
+office/commercial/industrial establishment outdoor cleaner,91132,9112|9613,multiple_partial,2219,2060
+office/commercial/industrial establishment multi-skilled cleaner cum machine operator,91133,9112|9613,multiple_partial,2307,2157
+food and beverage establishment general cleaner,91151,9112|9412,multiple_partial,1600,1600
+table-top cleaner,91152,9112|9412,multiple_partial,1800,1683
+dishwasher,91153,9112|9412,multiple_partial,1600,1600
+residential/open areas general cleaner,91161,9112|9613,multiple_partial,1850,1740
+residential/open areas multi-skilled cleaner cum machine operator,91162,9112|9613,multiple_partial,2323,2270
+hand launderer/presser (non-household),91210,9121,single,1600,1600
+motor vehicle cleaner/polisher,91220,9122,single,3660,2700
+aircraft cleaner,91292,9129,single,2848,1652
+tree worker/technician,92141,9214,single,2200,2170
+landscape worker,92142,9214,single,1865,1850
+civil engineering/building construction labourer,93100,9312|9313,multiple_partial,1600,1600
+hand packer,93201,9321,single,1630,1610
+aircraft loader,93333,9333,single,2003,2000
+warehouse worker,93334,9333,single,2526,2369
+vehicle attendant,93335,9333,single,2000,1759
+mover,93336,9333,single,2183,2108
+kitchen assistant,94101,9412,single,1620,1600
+food/drink stall assistant,94102,9412,single,1600,1600
+fast food preparer,94103,9411,single,2420,1901
+"tea server/steward (excluding bartender, barista and food/drink stall assistant)",94104,9412,single,1800,1764
+waste collection/recycling/material recovery supervisor,96000,9611|9612,multiple_partial,4300,4140
+general waste collection/recycling/material recovery worker,96101,9611,single,2692,2320
+waste recycling sorter,96102,9612,single,2455,2341
+bellboy/hotel porter,96212,9621,single,2377,2175
+office/library attendant,96251,9629,single,3100,3087
+laboratory attendant,96252,9629,single,2346,2303
+hospital/clinic attendant,96253,9629,single,1700,1300
+car park attendant,96254,9629,single,1783,1667
+sports/recreational attendant,96255,9629,single,1905,1854
+bus attendant,96256,9629,single,1600,1576
+restroom attendant,96257,9629,single,2325,2300
+building caretaker,96261,5153,single,2483,2468
+concierge (hotel),96272,4224,single,3222,3123
+odd job person,96293,9622,single,1600,1600

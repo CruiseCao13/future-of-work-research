@@ -1,0 +1,13 @@
+path,origin,destination,education,experience,training,top_shared,top_gaps,largest_gap,sum_positive_gap,sum_negative_magnitude,mean_absolute_difference,title,task_id
+Engineering to analytics,17-2141.00,15-2051.01,Bachelor's degree,None,None,Reading Comprehension / Active Listening,Speaking / Active Learning,0.5,1.98,18.77,0.59285714,Business Intelligence Analysts,16150
+Engineering to data science,17-2141.00,15-2051.00,Bachelor's degree,None,None,Reading Comprehension / Critical Thinking,Programming / Mathematics,1.37,2.85,20.26,0.66028571,Data Scientists,21823
+Transport operations to operations research,53-4031.00,15-2031.00,Bachelor's degree,None,None,Speaking / Critical Thinking,Mathematics / Operations Analysis,2.25,14.76,8.76,0.672,Operations Research Analysts,20952
+Rail operations to reliability,53-4031.00,17-2112.00,Bachelor's degree,None,None,Speaking / Critical Thinking,Mathematics / Reading Comprehension,1,8.86,5.75,0.41742857,Industrial Engineers,18607
+Engineering to automation,17-2141.00,17-2199.05,,,,Reading Comprehension / Critical Thinking,Writing / Operation and Control,0.37,1.87,5.8,0.21914286,Mechatronics Engineers,16467
+Statistics to risk,15-2041.00,13-2054.00,Bachelor's degree,None,None,,,,,,,Financial Risk Specialists,
+Analytics to data engineering,15-2051.01,15-1243.01,Bachelor's degree,Less than 5 years,None,Reading Comprehension / Critical Thinking,Programming / Technology Design,1.25,7.61,4.88,0.35685714,Data Warehousing Specialists,16121
+Data science to ML engineering,15-2051.00,15-1252.00,Bachelor's degree,None,None,Critical Thinking / Programming,Technology Design / Operations Analysis,1.76,13.23,4.63,0.51028571,Software Developers,21671
+Statistics to quantitative finance,15-2041.00,13-2099.01,,,,Mathematics / Reading Comprehension,Management of Financial Resources / Negotiation,1,5.85,4.26,0.28885714,Financial Quantitative Analysts,15997
+Automotive to robotics,17-2141.02,17-2199.08,,,,Critical Thinking / Reading Comprehension,Equipment Maintenance / Repairing,2.38,14.49,3.23,0.50628571,Robotics Engineers,16512
+Industrial engineering to logistics analysis,17-2112.00,13-1081.02,Bachelor's degree,None,None,Reading Comprehension / Critical Thinking,Negotiation / Judgment and Decision Making,0.5,3.87,4.49,0.23885714,Logistics Analysts,15898
+Technical role to IT consulting,15-1252.00,15-1211.00,Bachelor's degree,None,None,Critical Thinking / Judgment and Decision Making,Speaking / Repairing,0.88,8.64,2.01,0.30428571,Computer Systems Analysts,20950

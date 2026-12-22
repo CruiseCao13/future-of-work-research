@@ -1,0 +1,17 @@
+token,phase,n,tp,fp,fn,tn,precision_pct,recall_pct
+Pooled,initial,98,72,1,1,24,98.63,98.63
+Pooled,revised,98,73,0,0,25,100.0,100.0
+AI,initial,14,14,0,0,0,100.0,100.0
+AI,revised,14,14,0,0,0,100.0,100.0
+C,initial,14,5,0,1,8,100.0,83.33
+C,revised,14,6,0,0,8,100.0,100.0
+Go,initial,14,10,0,0,4,100.0,100.0
+Go,revised,14,10,0,0,4,100.0,100.0
+ML,initial,14,13,1,0,0,92.86,100.0
+ML,revised,14,13,0,0,1,100.0,100.0
+Python,initial,14,14,0,0,0,100.0,100.0
+Python,revised,14,14,0,0,0,100.0,100.0
+R,initial,14,2,0,0,12,100.0,100.0
+R,revised,14,2,0,0,12,100.0,100.0
+SQL,initial,14,14,0,0,0,100.0,100.0
+SQL,revised,14,14,0,0,0,100.0,100.0

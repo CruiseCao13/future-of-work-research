@@ -1,0 +1,4 @@
+source_id,cohort,activity,fai_sgd_m,expected_jobs,expected_va_sgd_m
+IEDB2025,2025,Manufacturing,12136,5769,2773
+IEDB2025,2025,Services,1060,6327,12268
+IEDB2025,2025,R&D,963,3608,2939

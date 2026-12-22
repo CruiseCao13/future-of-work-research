@@ -1,0 +1,149 @@
+# Sources and data credits
+
+Contains information from the data.gov.sg datasets listed below, accessed 22 December 2026, made available under the [Singapore Open Data Licence 1.0](https://data.gov.sg/open-data-licence). See [classification credits](../methodology/classification.md) for O*NET, SSOC, ILOSTAT, BLS and WDI. Job board entries identify feeds. They are not independent probability samples.
+
+[Source details](sources.csv) · [Claim locators](claims.csv) · [CSL-JSON](bibliography.json)
+
+- **C-BLS** · US Bureau of Labor Statistics. [Table 1.2 Occupational projections and worker characteristics](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.Htm). 2025 baseline and 2025-35 projections.
+- **C-OPEN** · US Bureau of Labor Statistics. [Employment Projections concepts](https://www.bls.gov/emp/factsheets/concepts.htm). 2025 baseline and 2025-35 projections.
+- **C-NEM** · US Bureau of Labor Statistics. [Occupational Employment Projections Data](https://www.bls.gov/emp/data/occupational-data.htm). 2025 baseline and 2025-35 projections.
+- **C-ONET** · US Department of Labor, Employment and Training Administration. [O*NET 31.1 Database](https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip). Mixed dates through August 2026 for included ratings.
+- **C-W1** · World Bank WDI / ILO. [Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS)](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS). 2016-2025.
+- **C-W2** · World Bank WDI / National statistical agencies, central banks, OECD and World Bank. [GDP growth (annual %) (NY.GDP.MKTP.KD.ZG)](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG). 2016-2025.
+- **C-W3** · World Bank WDI / ILO, UN Population Division and World Bank. [Labor force, total (SL.TLF.TOTL.IN)](https://data.worldbank.org/indicator/SL.TLF.TOTL.IN). 2016-2025.
+- **C-W4** · World Bank WDI / UN Population Division. [Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS)](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS). 2016-2025.
+- **C-W5** · World Bank WDI / ICP, Eurostat and OECD. [PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) (PA.NUS.PRVT.PP)](https://data.worldbank.org/indicator/PA.NUS.PRVT.PP). 2016-2025.
+- **C-W6** · World Bank WDI / IMF. [Official exchange rate (LCU per US$, period average) (PA.NUS.FCRF)](https://data.worldbank.org/indicator/PA.NUS.FCRF). 2016-2025.
+- **C-W7** · World Bank WDI / ILO. [Employment to population ratio, 15+, total (%) (modeled ILO estimate) (SL.EMP.TOTL.SP.ZS)](https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS). 2016-2025.
+- **C-W8** · World Bank WDI / National statistical agencies, central banks and World Bank. [Manufacturing, value added (% of GDP) (NV.IND.MANF.ZS)](https://data.worldbank.org/indicator/NV.IND.MANF.ZS). 2016-2025.
+- **C-ILO** · International Labour Organization / ILOSTAT. [Wages and Working Time Statistics (COND). Average monthly earnings of employees by sex and currency (EAR_EMTA_SEX_CUR_NB_A)](https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&lang=en&type=label&format=.csv). 2021.
+- **C-SSOC** · Singapore Department of Statistics. [SSOC 2024 Classification Structure](https://www.singstat.gov.sg/files/b4cb5e81-91bd-4b21-9745-e09383ee6d8e.xlsx). 2024 classification.
+- **C-ISCO** · Singapore Department of Statistics. [SSOC 2024 and ISCO-08 Correspondence Tables](https://www.singstat.gov.sg/files/64fec1e2-8a1f-426b-87f7-07b29aae61b3.xlsx). 2024 classification.
+- **HG-okx** · OKX. [OKX public job postings](https://boards-api.greenhouse.io/v1/boards/okx/jobs?content=true). 2026-12-22.
+- **HG-stripe** · Stripe. [Stripe public job postings](https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true). 2026-12-22.
+- **HG-adyen** · Adyen. [Adyen public job postings](https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true). 2026-12-22.
+- **HG-coinbase** · Coinbase. [Coinbase public job postings](https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true). 2026-12-22.
+- **HG-xendit** · Xendit. [Xendit public job postings](https://boards-api.greenhouse.io/v1/boards/xendit/jobs?content=true). 2026-12-22.
+- **HG-jumptrading** · Jump Trading. [Jump Trading public job postings](https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs?content=true). 2026-12-22.
+- **HG-janestreet** · Jane Street. [Jane Street public job postings](https://boards-api.greenhouse.io/v1/boards/janestreet/jobs?content=true). 2026-12-22.
+- **HG-towerresearchcapital** · Tower Research Capital. [Tower Research Capital public job postings](https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs?content=true). 2026-12-22.
+- **HG-point72** · Point72. [Point72 public job postings](https://boards-api.greenhouse.io/v1/boards/point72/jobs?content=true). 2026-12-22.
+- **HG-worldquant** · WorldQuant. [WorldQuant public job postings](https://boards-api.greenhouse.io/v1/boards/worldquant/jobs?content=true). 2026-12-22.
+- **HG-squarepointcapital** · Squarepoint Capital. [Squarepoint Capital public job postings](https://boards-api.greenhouse.io/v1/boards/squarepointcapital/jobs?content=true). 2026-12-22.
+- **HG-agoda** · Agoda. [Agoda public job postings](https://boards-api.greenhouse.io/v1/boards/agoda/jobs?content=true). 2026-12-22.
+- **HG-airbnb** · Airbnb. [Airbnb public job postings](https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true). 2026-12-22.
+- **HG-reddit** · Reddit. [Reddit public job postings](https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true). 2026-12-22.
+- **HG-riotgames** · Riot Games. [Riot Games public job postings](https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true). 2026-12-22.
+- **HG-flexport** · Flexport. [Flexport public job postings](https://boards-api.greenhouse.io/v1/boards/flexport/jobs?content=true). 2026-12-22.
+- **HG-anthropic** · Anthropic. [Anthropic public job postings](https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true). 2026-12-22.
+- **HG-databricks** · Databricks. [Databricks public job postings](https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true). 2026-12-22.
+- **HG-datadog** · Datadog. [Datadog public job postings](https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true). 2026-12-22.
+- **HG-mongodb** · MongoDB. [MongoDB public job postings](https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true). 2026-12-22.
+- **HG-elastic** · Elastic. [Elastic public job postings](https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true). 2026-12-22.
+- **HG-cloudflare** · Cloudflare. [Cloudflare public job postings](https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true). 2026-12-22.
+- **HG-gitlab** · GitLab. [GitLab public job postings](https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true). 2026-12-22.
+- **HG-twilio** · Twilio. [Twilio public job postings](https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true). 2026-12-22.
+- **HG-okta** · Okta. [Okta public job postings](https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true). 2026-12-22.
+- **HG-zscaler** · Zscaler. [Zscaler public job postings](https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true). 2026-12-22.
+- **HG-sentinellabs** · SentinelOne. [SentinelOne public job postings](https://boards-api.greenhouse.io/v1/boards/sentinellabs/jobs?content=true). 2026-12-22.
+- **HG-figma** · Figma. [Figma public job postings](https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true). 2026-12-22.
+- **HG-grafanalabs** · Grafana Labs. [Grafana Labs public job postings](https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs?content=true). 2026-12-22.
+- **HG-planetlabs** · Planet. [Planet public job postings](https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs?content=true). 2026-12-22.
+- **HG-waymo** · Waymo. [Waymo public job postings](https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true). 2026-12-22.
+- **HG-axon** · Axon. [Axon public job postings](https://boards-api.greenhouse.io/v1/boards/axon/jobs?content=true). 2026-12-22.
+- **HG-boku** · Boku. [Boku public job postings](https://boards-api.greenhouse.io/v1/boards/boku/jobs?content=true). 2026-12-22.
+- **HG-ambiqmicroinc** · Ambiq Micro, Inc.. [Ambiq Micro, Inc. public job postings](https://boards-api.greenhouse.io/v1/boards/ambiqmicroinc/jobs?content=true). 2026-12-22.
+- **HG-capco** · Capco. [Capco public job postings](https://boards-api.greenhouse.io/v1/boards/capco/jobs?content=true). 2026-12-22.
+- **HG-nscaleoperationsukltd** · Nscale. [Nscale public job postings](https://boards-api.greenhouse.io/v1/boards/nscaleoperationsukltd/jobs?content=true). 2026-12-22.
+- **HG-firmus** · Firmus Technologies. [Firmus Technologies public job postings](https://boards-api.greenhouse.io/v1/boards/firmus/jobs?content=true). 2026-12-22.
+- **HG-lightningai** · Lightning AI. [Lightning AI public job postings](https://boards-api.greenhouse.io/v1/boards/lightningai/jobs?content=true). 2026-12-22.
+- **HG-telnyx54** · Telnyx. [Telnyx public job postings](https://boards-api.greenhouse.io/v1/boards/telnyx54/jobs?content=true). 2026-12-22.
+- **HG-dragos** · Dragos. [Dragos public job postings](https://boards-api.greenhouse.io/v1/boards/dragos/jobs?content=true). 2026-12-22.
+- **HG-robinhood** · Robinhood. [Robinhood public job postings](https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true). 2026-12-22.
+- **HG-trustbank** · Trust Bank. [Trust Bank public job postings](https://boards-api.greenhouse.io/v1/boards/trustbank/jobs?content=true). 2026-12-22.
+- **HG-gravitonresearchcapital** · Graviton Research Capital LLP. [Graviton Research Capital LLP public job postings](https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs?content=true). 2026-12-22.
+- **HG-guardsquare** · Guardsquare. [Guardsquare public job postings](https://boards-api.greenhouse.io/v1/boards/guardsquare/jobs?content=true). 2026-12-22.
+- **HG-moneysmart** · MoneySmart Group. [MoneySmart Group public job postings](https://boards-api.greenhouse.io/v1/boards/moneysmart/jobs?content=true). 2026-12-22.
+- **HG-amperesand** · Amperesand. [Amperesand public job postings](https://boards-api.greenhouse.io/v1/boards/amperesand/jobs?content=true). 2026-12-22.
+- **HG-pantheonpublic** · Pantheon Ventures Careers. [Pantheon Ventures Careers public job postings](https://boards-api.greenhouse.io/v1/boards/pantheonpublic/jobs?content=true). 2026-12-22.
+- **HG-virtu** · Virtu Financial. [Virtu Financial public job postings](https://boards-api.greenhouse.io/v1/boards/virtu/jobs?content=true). 2026-12-22.
+- **HG-schonfeld** · Schonfeld. [Schonfeld public job postings](https://boards-api.greenhouse.io/v1/boards/schonfeld/jobs?content=true). 2026-12-22.
+- **HG-engineersgate** · Engineers Gate. [Engineers Gate public job postings](https://boards-api.greenhouse.io/v1/boards/engineersgate/jobs?content=true). 2026-12-22.
+- **HG-airtrunk** · AirTrunk. [AirTrunk public job postings](https://boards-api.greenhouse.io/v1/boards/airtrunk/jobs?content=true). 2026-12-22.
+- **HG-genscript** · GenScript. [GenScript public job postings](https://boards-api.greenhouse.io/v1/boards/genscript/jobs?content=true). 2026-12-22.
+- **HG-ultimagenomics** · Ultima Genomics. [Ultima Genomics public job postings](https://boards-api.greenhouse.io/v1/boards/ultimagenomics/jobs?content=true). 2026-12-22.
+- **HG-pfm** · Precision for Medicine. [Precision for Medicine public job postings](https://boards-api.greenhouse.io/v1/boards/pfm/jobs?content=true). 2026-12-22.
+- **HG-neteasegames** · NetEase Games. [NetEase Games public job postings](https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs?content=true). 2026-12-22.
+- **HG-yipitdata** · YipitData. [YipitData public job postings](https://boards-api.greenhouse.io/v1/boards/yipitdata/jobs?content=true). 2026-12-22.
+- **HG-guidepoint** · Guidepoint. [Guidepoint public job postings](https://boards-api.greenhouse.io/v1/boards/guidepoint/jobs?content=true). 2026-12-22.
+- **HG-carta** · Carta. [Carta public job postings](https://boards-api.greenhouse.io/v1/boards/carta/jobs?content=true). 2026-12-22.
+- **HG-temus** · Temus. [Temus public job postings](https://boards-api.greenhouse.io/v1/boards/temus/jobs?content=true). 2026-12-22.
+- **HG-reolink** · Reolink. [Reolink public job postings](https://boards-api.greenhouse.io/v1/boards/reolink/jobs?content=true). 2026-12-22.
+- **HG-binance** · Binance. [Binance public job postings](https://boards-api.greenhouse.io/v1/boards/binance/jobs?content=true). 2026-12-22.
+- **HG-ninjaone** · NinjaOne. [NinjaOne public job postings](https://boards-api.greenhouse.io/v1/boards/ninjaone/jobs?content=true). 2026-12-22.
+- **HG-smartlyio** · Smartly. [Smartly public job postings](https://boards-api.greenhouse.io/v1/boards/smartlyio/jobs?content=true). 2026-12-22.
+- **HG-rzr** · RZR Global Inc.. [RZR Global Inc. public job postings](https://boards-api.greenhouse.io/v1/boards/rzr/jobs?content=true). 2026-12-22.
+- **HG-foundry** · Foundry. [Foundry public job postings](https://boards-api.greenhouse.io/v1/boards/foundry/jobs?content=true). 2026-12-22.
+- **HG-stackadapt** · StackAdapt. [StackAdapt public job postings](https://boards-api.greenhouse.io/v1/boards/stackadapt/jobs?content=true). 2026-12-22.
+- **HG-mixpanel** · Mixpanel. [Mixpanel public job postings](https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs?content=true). 2026-12-22.
+- **HG-generalassembly** · General Assembly. [General Assembly public job postings](https://boards-api.greenhouse.io/v1/boards/generalassembly/jobs?content=true). 2026-12-22.
+- **HG-klaviyo** · Klaviyo. [Klaviyo public job postings](https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs?content=true). 2026-12-22.
+- **HG-braze** · Braze. [Braze public job postings](https://boards-api.greenhouse.io/v1/boards/braze/jobs?content=true). 2026-12-22.
+- **HG-thetradedesk** · The Trade Desk. [The Trade Desk public job postings](https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs?content=true). 2026-12-22.
+- **HG-ogilvy** · Ogilvy. [Ogilvy public job postings](https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs?content=true). 2026-12-22.
+- **HG-golin** · Golin. [Golin public job postings](https://boards-api.greenhouse.io/v1/boards/golin/jobs?content=true). 2026-12-22.
+- **HG-applovin** · AppLovin. [AppLovin public job postings](https://boards-api.greenhouse.io/v1/boards/applovin/jobs?content=true). 2026-12-22.
+- **HL-csit** · Centre for Strategic Infocomm Technologies. [Centre for Strategic Infocomm Technologies public job postings](https://api.lever.co/v0/postings/csit?mode=json). 2026-12-22.
+- **HL-GoToGroup** · GoTo Group. [GoTo Group public job postings](https://api.lever.co/v0/postings/GoToGroup?mode=json). 2026-12-22.
+- **HL-coingecko** · CoinGecko. [CoinGecko public job postings](https://api.lever.co/v0/postings/coingecko?mode=json). 2026-12-22.
+- **HL-crypto** · Crypto.com. [Crypto.com public job postings](https://api.lever.co/v0/postings/crypto?mode=json). 2026-12-22.
+- **HL-ninjavan** · Ninja Van. [Ninja Van public job postings](https://api.lever.co/v0/postings/ninjavan?mode=json). 2026-12-22.
+- **HL-lalamove** · Lalamove. [Lalamove public job postings](https://api.lever.co/v0/postings/lalamove?mode=json). 2026-12-22.
+- **HL-nium** · Nium. [Nium public job postings](https://api.lever.co/v0/postings/nium?mode=json). 2026-12-22.
+- **HL-palantir** · Palantir. [Palantir public job postings](https://api.lever.co/v0/postings/palantir?mode=json). 2026-12-22.
+- **HL-veeva** · Veeva Systems. [Veeva Systems public job postings](https://api.lever.co/v0/postings/veeva?mode=json). 2026-12-22.
+- **HL-walkme** · WalkMe. [WalkMe public job postings](https://api.lever.co/v0/postings/walkme?mode=json). 2026-12-22.
+- **HL-wintermute-trading** · Wintermute. [Wintermute public job postings](https://api.lever.co/v0/postings/wintermute-trading?mode=json). 2026-12-22.
+- **H-GUIDE-G** · Greenhouse. [Job Board API v1](https://docs.greenhouse.io/job-board.html). Job Board API v1.
+- **H-GUIDE-L** · Lever. [Postings API v0](https://github.com/lever/postings-api). Postings API v0.
+- **IEDB2022** · Singapore Economic Development Board. [EDB Year 2022 in Review](https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2022-in-review/EDB%20Year%202022%20in%20Review.pdf). 2022.
+- **IEDB2023** · Singapore Economic Development Board. [EDB Year 2023 in Review](https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2023-in-review/Media%20release%20YIR%202023.pdf). 2023.
+- **IEDB2024** · Singapore Economic Development Board. [EDB Year 2024 in Review](https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2024-in-review/EDB%20YIR%202024%20Media%20Release.pdf). 2024.
+- **IEDB2025** · Singapore Economic Development Board. [EDB Year 2025 in Review](https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2025-in-review/EDB%20YIR%202025%20Media%20Release.pdf). 2016–2025.
+- **IIMDA** · Infocomm Media Development Authority. [Singapore Digital Economy Report 2025](https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf). 2019–2024.
+- **IQJE** · Quarterly Journal of Economics. [Generative AI at Work](https://academic.oup.com/qje/article/140/2/889/7990658). 2020–2021 rollout.
+- **IDK** · National Bureau of Economic Research. [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI](https://www.nber.org/system/files/working_papers/w33777/w33777.pdf). First two years after ChatGPT launch.
+- **ISTAN** · Stanford Digital Economy Lab. [Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf). November 2022–June 2026 comparison.
+- **IMETR** · METR. [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/). Early 2025.
+- **IUPDATE** · METR. [We are Changing our Developer Productivity Experiment Design](https://metr.org/blog/2026-02-24-uplift-update/). Late 2025.
+- **IEMAS** · Energy Market Authority. [Singapore’s Energy Workforce Poised to Grow Over the Next Decade](https://www.ema.gov.sg/news-events/news/media-releases/2025/sg-energy-workforce-poised-to-grow-over-the-next-decade). 2022–2024 and projections to 2034.
+- **IEMA** · Energy Market Authority. [Five-Year Energy Infrastructure Plan to Meet Unprecedented Future Demand](https://www.ema.gov.sg/news-events/news/media-releases/2026/five-year-infrastructure-plan-to-meet-unpredecented-future-demand). 2025–2035.
+- **IRAIL** · Land Transport Authority, SMRT and SBS Transit. [LTA and Rail Operators Will Progressively Implement Rail Reliability Taskforce Recommendations to Strengthen Overall Network Reliability](https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/lta-rail-operators-progressively-implement-rail-reliability-taskforce-to-strengthen-network-reliability.html). 2025 review and 2026 plans.
+- **ISMRTR** · SMRT Corporation. [Executive / Senior Engineer, Condition Monitoring](https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Engineer,-Condition-Monitoring/1214970166/). Observed 2026-12-22.
+- **ISMRT** · SMRT Corporation. [SMRT Group Review 2024/25](https://www.smrt.com.sg/getmedia/f5eeb838-eb2e-4289-9f76-94513d49fe56/SMRT-Group-Review-2024_25.pdf). 2024–2025.
+- **IDBS** · DBS Bank. [Annual Report 2025, CRO statement](https://www.dbs.com/annualreports/2025/cro-statement.html). 2025.
+- **IUOB** · UOB. [UOB and Accenture collaborate to transform customer experience using advanced technologies including GenAI](https://www.uobgroup.com/uobgroup/newsroom/news-releases/2025/uob-accenture-collab.page). 2025–2028 plans.
+- **IOCBC** · OCBC. [OCBC is first Singapore bank to roll out generative AI chatbot to all employees globally](https://www.ocbc.com/group/media/release/2023/ocbc-is-first-singapore-bank-to-roll-out-generative-ai-chatbot-to-all-employees-globally.page). April–September 2023 trial.
+- **IPSA** · Maritime and Port Authority of Singapore. [Port of the Future](https://www.mpa.gov.sg/maritime-singapore/port-of-the-future). Multi-phase plan through the 2040s.
+- **IIFR25** · International Federation of Robotics. [Robot Density Highest in South Korea, Singapore and Germany](https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany). 2025.
+- **ISTE** · ST Engineering. [ST Engineering Strengthens Global Aerospace Support with Increased Engine MRO Capacity](https://www.stengg.com/en/newsroom/news-releases/st-engineering-increased-engine-mro-capacity-to-strengthen-global-aerospace-support/). 2025 opening and 2027 target.
+- **IMIC** · Micron Technology. [Micron Breaks Ground on Advanced Wafer Fabrication Facility in Singapore](https://investors.micron.com/news/press-release/2026/Micron-Breaks-Ground-on-Advanced-Wafer-Fabrication-Facility-in-Singapore-01-26-2026/default.aspx). 2026 announcement and ten-year plan.
+- **IQFAB** · Ministry of Digital Development and Information. [Opening Address at the National Quantum Federated Foundry Industry Day](https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-the-national-quantum-federated-foundry--nqff--industry-day/). 2026.
+- **IAMAT** · Applied Materials. [Annual report on Form 10-K for the fiscal year ended October 25, 2026](https://ir.appliedmaterials.com/static-files/0fc05645-c9dc-4413-91ff-c7c654827cbd). Fiscal 2024–2026.
+- **IAMAT25** · Applied Materials. [Annual report for the fiscal year ended October 26, 2025](https://ir.appliedmaterials.com/static-files/115198bd-424c-4a9e-9e40-6f4ce2497e81). Fiscal 2025.
+- **S-vacancies** · Ministry of Manpower. [Number of Job Vacancy by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view). 1998-01-01 to 2026-06-30.
+- **S-rates** · Ministry of Manpower. [Job Vacancy Rate by Industry - Quarterly](https://data.gov.sg/datasets/d_fe705c7af162331d36cc31193f8f50c9/view). 1998-01-01 to 2026-06-30.
+- **S-wages** · Ministry of Manpower. [Resident Occupational Wages, June 2025](https://data.gov.sg/datasets/d_9917e751f7498502f70052a940a3f312/view). 2025-06-01 to 2025-06-30.
+- **S-graduates** · Ministry of Education. [Graduate Employment Survey - NTU, NUS, SIT, SMU, SUSS & SUTD](https://data.gov.sg/datasets/d_3c55210de27fcccda2ed0c63fdd2b352/view). 2013-11-01 to 2025-03-31.
+- **S-change** · Singapore Department of Statistics. [Changes In Employment By Sector, (Compared To The Previous Period), Annual](https://data.gov.sg/datasets/d_a326c13e94827819f8f1057c15f00221/view). 1991-01-01 to 2025-12-31.
+- **S-recruitment** · Ministry of Manpower. [Average Monthly Recruitment Rate by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_785903005a276ca9efdeab97707cdbbf/view). 1998-01-01 to 2026-06-30.
+- **S-cpi** · Singapore Department of Statistics. [Consumer Price Index (CPI), 2024 As Base Year, Annual](https://data.gov.sg/datasets/d_8f735359b9eb7ac1028dca1b1cb4b094/view). 1961-01-01 to 2025-12-31.
+- **S-quarterly** · Singapore Department of Statistics. [Job Vacancies By Industry And Occupational Group (SSIC 2020) (End Of Period), Quarterly](https://data.gov.sg/datasets/d_f3bbdfbf92b811fff364aeed23b5e0bb/view). 1990-01-01 to 2026-09-30.
+- **S-Q3** · Ministry of Manpower. [Labour Market Report Third Quarter 2026](https://isomer-user-content.by.gov.sg/411/7bb5d3d6-ebfc-4e32-98e4-c760c1030cd7/mrsd-Labour-Market-Report-3Q-2026.pdf). 2026 Q3.
+- **S-release** · Ministry of Manpower. [Labour Market Report – Third Quarter 2026 release](https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026). 2026 Q1–Q3.
+- **S-JV** · Ministry of Manpower. [Job Vacancies 2025](https://www.mom.gov.sg/newsroom/press-releases/2026/0320-job-vacancies-report-2025). 2024–25.
+- **S-entry** · Ministry of Manpower. [Written Answer to PQ on Entry Level Job Vacancies](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0908-written-answer-to-pq-on-entry-level-job-vacancies). 2026.
+- **S-EP** · Ministry of Manpower. [Eligibility for Employment Pass](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility). 2026–28.
+- **S-SP** · Ministry of Manpower. [Eligibility for S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility). 2026–28.
+- **S-SOL** · Ministry of Manpower. [COMPASS C5 Skills bonus – Shortage Occupation List](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol). 2026–27.
+- **S-quota** · Ministry of Manpower. [S Pass quota and levy requirements](https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements). 2025–26.

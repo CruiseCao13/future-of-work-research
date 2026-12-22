@@ -1,0 +1,21 @@
+source_id,cohort,activity,fai_sgd_m,expected_jobs
+IEDB2022,2022,Electronics,14994,2785
+IEDB2022,2022,Precision engineering,68,32
+IEDB2022,2022,Biomedical manufacturing,844,1047
+IEDB2022,2022,HQ and professional services,1372,8114
+IEDB2022,2022,R&D,1410,2059
+IEDB2023,2023,Electronics,3060,1201
+IEDB2023,2023,Precision engineering,147,700
+IEDB2023,2023,Biomedical manufacturing,898,477
+IEDB2023,2023,HQ and professional services,1256,10446
+IEDB2023,2023,R&D,2102,5367
+IEDB2024,2024,Electronics,7665,2158
+IEDB2024,2024,Precision engineering,555,2381
+IEDB2024,2024,Biomedical manufacturing,2216,798
+IEDB2024,2024,HQ and professional services,1128,7840
+IEDB2024,2024,R&D,1051,3158
+IEDB2025,2025,Electronics,4677,1311
+IEDB2025,2025,Precision engineering,888,1784
+IEDB2025,2025,Biomedical manufacturing,4363,1775
+IEDB2025,2025,HQ and professional services,472,5717
+IEDB2025,2025,R&D,963,3608

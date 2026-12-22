@@ -1,0 +1,3107 @@
+[
+  {
+    "id": "C-BLS",
+    "title": "Table 1.2 Occupational projections and worker characteristics",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Bureau of Labor Statistics"
+      }
+    ],
+    "URL": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.Htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-OPEN",
+    "title": "Employment Projections concepts",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Bureau of Labor Statistics"
+      }
+    ],
+    "URL": "https://www.bls.gov/emp/factsheets/concepts.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-NEM",
+    "title": "Occupational Employment Projections Data",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Bureau of Labor Statistics"
+      }
+    ],
+    "URL": "https://www.bls.gov/emp/data/occupational-data.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-ONET",
+    "title": "O*NET 31.1 Database",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Department of Labor, Employment and Training Administration"
+      }
+    ],
+    "URL": "https://www.onetcenter.org/dl_files/database/db_31_1_csv.zip",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W1",
+    "title": "Unemployment, total (% of total labor force) (modeled ILO estimate) (SL.UEM.TOTL.ZS)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / ILO"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W2",
+    "title": "GDP growth (annual %) (NY.GDP.MKTP.KD.ZG)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / National statistical agencies, central banks, OECD and World Bank"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W3",
+    "title": "Labor force, total (SL.TLF.TOTL.IN)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / ILO, UN Population Division and World Bank"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/SL.TLF.TOTL.IN",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W4",
+    "title": "Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / UN Population Division"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W5",
+    "title": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) (PA.NUS.PRVT.PP)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / ICP, Eurostat and OECD"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W6",
+    "title": "Official exchange rate (LCU per US$, period average) (PA.NUS.FCRF)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / IMF"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W7",
+    "title": "Employment to population ratio, 15+, total (%) (modeled ILO estimate) (SL.EMP.TOTL.SP.ZS)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / ILO"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-W8",
+    "title": "Manufacturing, value added (% of GDP) (NV.IND.MANF.ZS)",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "World Bank WDI / National statistical agencies, central banks and World Bank"
+      }
+    ],
+    "URL": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-ILO",
+    "title": "Wages and Working Time Statistics (COND). Average monthly earnings of employees by sex and currency (EAR_EMTA_SEX_CUR_NB_A)",
+    "type": "report",
+    "author": [
+      {
+        "literal": "International Labour Organization / ILOSTAT"
+      }
+    ],
+    "URL": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&lang=en&type=label&format=.csv",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-SSOC",
+    "title": "SSOC 2024 Classification Structure",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://www.singstat.gov.sg/files/b4cb5e81-91bd-4b21-9745-e09383ee6d8e.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "C-ISCO",
+    "title": "SSOC 2024 and ISCO-08 Correspondence Tables",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://www.singstat.gov.sg/files/64fec1e2-8a1f-426b-87f7-07b29aae61b3.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-okx",
+    "title": "OKX public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "OKX"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/okx/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-stripe",
+    "title": "Stripe public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Stripe"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-adyen",
+    "title": "Adyen public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Adyen"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-coinbase",
+    "title": "Coinbase public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Coinbase"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-xendit",
+    "title": "Xendit public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Xendit"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/xendit/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-jumptrading",
+    "title": "Jump Trading public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Jump Trading"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-janestreet",
+    "title": "Jane Street public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Jane Street"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-towerresearchcapital",
+    "title": "Tower Research Capital public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Tower Research Capital"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-point72",
+    "title": "Point72 public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Point72"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/point72/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-worldquant",
+    "title": "WorldQuant public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "WorldQuant"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/worldquant/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-squarepointcapital",
+    "title": "Squarepoint Capital public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Squarepoint Capital"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/squarepointcapital/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-agoda",
+    "title": "Agoda public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Agoda"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/agoda/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-airbnb",
+    "title": "Airbnb public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Airbnb"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-reddit",
+    "title": "Reddit public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Reddit"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-riotgames",
+    "title": "Riot Games public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Riot Games"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-flexport",
+    "title": "Flexport public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Flexport"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/flexport/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-anthropic",
+    "title": "Anthropic public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-databricks",
+    "title": "Databricks public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Databricks"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-datadog",
+    "title": "Datadog public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Datadog"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-mongodb",
+    "title": "MongoDB public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "MongoDB"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-elastic",
+    "title": "Elastic public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Elastic"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-cloudflare",
+    "title": "Cloudflare public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Cloudflare"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-gitlab",
+    "title": "GitLab public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "GitLab"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-twilio",
+    "title": "Twilio public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Twilio"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-okta",
+    "title": "Okta public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Okta"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-zscaler",
+    "title": "Zscaler public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Zscaler"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-sentinellabs",
+    "title": "SentinelOne public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "SentinelOne"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/sentinellabs/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-figma",
+    "title": "Figma public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Figma"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-grafanalabs",
+    "title": "Grafana Labs public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Grafana Labs"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-planetlabs",
+    "title": "Planet public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Planet"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-waymo",
+    "title": "Waymo public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Waymo"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-axon",
+    "title": "Axon public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Axon"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/axon/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-boku",
+    "title": "Boku public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Boku"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/boku/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-ambiqmicroinc",
+    "title": "Ambiq Micro, Inc. public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Ambiq Micro, Inc."
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/ambiqmicroinc/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-capco",
+    "title": "Capco public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Capco"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/capco/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-nscaleoperationsukltd",
+    "title": "Nscale public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Nscale"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/nscaleoperationsukltd/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-firmus",
+    "title": "Firmus Technologies public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Firmus Technologies"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/firmus/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-lightningai",
+    "title": "Lightning AI public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Lightning AI"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/lightningai/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-telnyx54",
+    "title": "Telnyx public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Telnyx"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/telnyx54/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-dragos",
+    "title": "Dragos public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Dragos"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/dragos/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-robinhood",
+    "title": "Robinhood public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Robinhood"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-trustbank",
+    "title": "Trust Bank public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Trust Bank"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/trustbank/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-gravitonresearchcapital",
+    "title": "Graviton Research Capital LLP public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Graviton Research Capital LLP"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-guardsquare",
+    "title": "Guardsquare public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Guardsquare"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/guardsquare/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-moneysmart",
+    "title": "MoneySmart Group public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "MoneySmart Group"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/moneysmart/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-amperesand",
+    "title": "Amperesand public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Amperesand"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/amperesand/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-pantheonpublic",
+    "title": "Pantheon Ventures Careers public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Pantheon Ventures Careers"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/pantheonpublic/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-virtu",
+    "title": "Virtu Financial public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Virtu Financial"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-schonfeld",
+    "title": "Schonfeld public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Schonfeld"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/schonfeld/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-engineersgate",
+    "title": "Engineers Gate public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Engineers Gate"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/engineersgate/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-airtrunk",
+    "title": "AirTrunk public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "AirTrunk"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/airtrunk/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-genscript",
+    "title": "GenScript public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "GenScript"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/genscript/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-ultimagenomics",
+    "title": "Ultima Genomics public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Ultima Genomics"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/ultimagenomics/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-pfm",
+    "title": "Precision for Medicine public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Precision for Medicine"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/pfm/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-neteasegames",
+    "title": "NetEase Games public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "NetEase Games"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-yipitdata",
+    "title": "YipitData public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "YipitData"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/yipitdata/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-guidepoint",
+    "title": "Guidepoint public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Guidepoint"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/guidepoint/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-carta",
+    "title": "Carta public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Carta"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/carta/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-temus",
+    "title": "Temus public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Temus"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/temus/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-reolink",
+    "title": "Reolink public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Reolink"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/reolink/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-binance",
+    "title": "Binance public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Binance"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/binance/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-ninjaone",
+    "title": "NinjaOne public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "NinjaOne"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/ninjaone/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-smartlyio",
+    "title": "Smartly public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Smartly"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/smartlyio/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-rzr",
+    "title": "RZR Global Inc. public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "RZR Global Inc."
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/rzr/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-foundry",
+    "title": "Foundry public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Foundry"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/foundry/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-stackadapt",
+    "title": "StackAdapt public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "StackAdapt"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/stackadapt/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-mixpanel",
+    "title": "Mixpanel public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Mixpanel"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-generalassembly",
+    "title": "General Assembly public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "General Assembly"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/generalassembly/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-klaviyo",
+    "title": "Klaviyo public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Klaviyo"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-braze",
+    "title": "Braze public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Braze"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/braze/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-thetradedesk",
+    "title": "The Trade Desk public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "The Trade Desk"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-ogilvy",
+    "title": "Ogilvy public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Ogilvy"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-golin",
+    "title": "Golin public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Golin"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/golin/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HG-applovin",
+    "title": "AppLovin public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "AppLovin"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/applovin/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-csit",
+    "title": "Centre for Strategic Infocomm Technologies public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Centre for Strategic Infocomm Technologies"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/csit?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-GoToGroup",
+    "title": "GoTo Group public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "GoTo Group"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/GoToGroup?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-coingecko",
+    "title": "CoinGecko public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "CoinGecko"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/coingecko?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-crypto",
+    "title": "Crypto.com public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Crypto.com"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/crypto?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-ninjavan",
+    "title": "Ninja Van public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Ninja Van"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/ninjavan?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-lalamove",
+    "title": "Lalamove public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Lalamove"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/lalamove?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-nium",
+    "title": "Nium public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Nium"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/nium?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-palantir",
+    "title": "Palantir public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Palantir"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/palantir?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-veeva",
+    "title": "Veeva Systems public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Veeva Systems"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/veeva?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-walkme",
+    "title": "WalkMe public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "WalkMe"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/walkme?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "HL-wintermute-trading",
+    "title": "Wintermute public job postings",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Wintermute"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/wintermute-trading?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "H-GUIDE-G",
+    "title": "Job Board API v1",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Greenhouse"
+      }
+    ],
+    "URL": "https://docs.greenhouse.io/job-board.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "H-GUIDE-L",
+    "title": "Postings API v0",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Lever"
+      }
+    ],
+    "URL": "https://github.com/lever/postings-api",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEDB2022",
+    "title": "EDB Year 2022 in Review",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2022-in-review/EDB%20Year%202022%20in%20Review.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          2,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEDB2023",
+    "title": "EDB Year 2023 in Review",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2023-in-review/Media%20release%20YIR%202023.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEDB2024",
+    "title": "EDB Year 2024 in Review",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2024-in-review/EDB%20YIR%202024%20Media%20Release.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEDB2025",
+    "title": "EDB Year 2025 in Review",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-year-2025-in-review/EDB%20YIR%202025%20Media%20Release.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IIMDA",
+    "title": "Singapore Digital Economy Report 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Infocomm Media Development Authority"
+      }
+    ],
+    "URL": "https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IQJE",
+    "title": "Generative AI at Work",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Quarterly Journal of Economics"
+      }
+    ],
+    "URL": "https://academic.oup.com/qje/article/140/2/889/7990658",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1093/qje/qjae044",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IDK",
+    "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://www.nber.org/system/files/working_papers/w33777/w33777.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w33777"
+  },
+  {
+    "id": "ISTAN",
+    "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Stanford Digital Economy Lab"
+      }
+    ],
+    "URL": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IMETR",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "type": "report",
+    "author": [
+      {
+        "literal": "METR"
+      }
+    ],
+    "URL": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IUPDATE",
+    "title": "We are Changing our Developer Productivity Experiment Design",
+    "type": "report",
+    "author": [
+      {
+        "literal": "METR"
+      }
+    ],
+    "URL": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEMAS",
+    "title": "Singapore’s Energy Workforce Poised to Grow Over the Next Decade",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Energy Market Authority"
+      }
+    ],
+    "URL": "https://www.ema.gov.sg/news-events/news/media-releases/2025/sg-energy-workforce-poised-to-grow-over-the-next-decade",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IEMA",
+    "title": "Five-Year Energy Infrastructure Plan to Meet Unprecedented Future Demand",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Energy Market Authority"
+      }
+    ],
+    "URL": "https://www.ema.gov.sg/news-events/news/media-releases/2026/five-year-infrastructure-plan-to-meet-unpredecented-future-demand",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IRAIL",
+    "title": "LTA and Rail Operators Will Progressively Implement Rail Reliability Taskforce Recommendations to Strengthen Overall Network Reliability",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Land Transport Authority, SMRT and SBS Transit"
+      }
+    ],
+    "URL": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/lta-rail-operators-progressively-implement-rail-reliability-taskforce-to-strengthen-network-reliability.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ISMRTR",
+    "title": "Executive / Senior Engineer, Condition Monitoring",
+    "type": "report",
+    "author": [
+      {
+        "literal": "SMRT Corporation"
+      }
+    ],
+    "URL": "https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Engineer,-Condition-Monitoring/1214970166/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ISMRT",
+    "title": "SMRT Group Review 2024/25",
+    "type": "report",
+    "author": [
+      {
+        "literal": "SMRT Corporation"
+      }
+    ],
+    "URL": "https://www.smrt.com.sg/getmedia/f5eeb838-eb2e-4289-9f76-94513d49fe56/SMRT-Group-Review-2024_25.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IDBS",
+    "title": "Annual Report 2025, CRO statement",
+    "type": "report",
+    "author": [
+      {
+        "literal": "DBS Bank"
+      }
+    ],
+    "URL": "https://www.dbs.com/annualreports/2025/cro-statement.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IUOB",
+    "title": "UOB and Accenture collaborate to transform customer experience using advanced technologies including GenAI",
+    "type": "report",
+    "author": [
+      {
+        "literal": "UOB"
+      }
+    ],
+    "URL": "https://www.uobgroup.com/uobgroup/newsroom/news-releases/2025/uob-accenture-collab.page",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IOCBC",
+    "title": "OCBC is first Singapore bank to roll out generative AI chatbot to all employees globally",
+    "type": "report",
+    "author": [
+      {
+        "literal": "OCBC"
+      }
+    ],
+    "URL": "https://www.ocbc.com/group/media/release/2023/ocbc-is-first-singapore-bank-to-roll-out-generative-ai-chatbot-to-all-employees-globally.page",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IPSA",
+    "title": "Port of the Future",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Maritime and Port Authority of Singapore"
+      }
+    ],
+    "URL": "https://www.mpa.gov.sg/maritime-singapore/port-of-the-future",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IIFR25",
+    "title": "Robot Density Highest in South Korea, Singapore and Germany",
+    "type": "report",
+    "author": [
+      {
+        "literal": "International Federation of Robotics"
+      }
+    ],
+    "URL": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ISTE",
+    "title": "ST Engineering Strengthens Global Aerospace Support with Increased Engine MRO Capacity",
+    "type": "report",
+    "author": [
+      {
+        "literal": "ST Engineering"
+      }
+    ],
+    "URL": "https://www.stengg.com/en/newsroom/news-releases/st-engineering-increased-engine-mro-capacity-to-strengthen-global-aerospace-support/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IMIC",
+    "title": "Micron Breaks Ground on Advanced Wafer Fabrication Facility in Singapore",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Micron Technology"
+      }
+    ],
+    "URL": "https://investors.micron.com/news/press-release/2026/Micron-Breaks-Ground-on-Advanced-Wafer-Fabrication-Facility-in-Singapore-01-26-2026/default.aspx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IQFAB",
+    "title": "Opening Address at the National Quantum Federated Foundry Industry Day",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Digital Development and Information"
+      }
+    ],
+    "URL": "https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-the-national-quantum-federated-foundry--nqff--industry-day/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IAMAT",
+    "title": "Annual report on Form 10-K for the fiscal year ended October 25, 2026",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Applied Materials"
+      }
+    ],
+    "URL": "https://ir.appliedmaterials.com/static-files/0fc05645-c9dc-4413-91ff-c7c654827cbd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "IAMAT25",
+    "title": "Annual report for the fiscal year ended October 26, 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Applied Materials"
+      }
+    ],
+    "URL": "https://ir.appliedmaterials.com/static-files/115198bd-424c-4a9e-9e40-6f4ce2497e81",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-vacancies",
+    "title": "Number of Job Vacancy by Industry and Occupation - Quarterly",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-rates",
+    "title": "Job Vacancy Rate by Industry - Quarterly",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_fe705c7af162331d36cc31193f8f50c9/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-wages",
+    "title": "Resident Occupational Wages, June 2025",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_9917e751f7498502f70052a940a3f312/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-graduates",
+    "title": "Graduate Employment Survey - NTU, NUS, SIT, SMU, SUSS & SUTD",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Ministry of Education"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_3c55210de27fcccda2ed0c63fdd2b352/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-change",
+    "title": "Changes In Employment By Sector, (Compared To The Previous Period), Annual",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_a326c13e94827819f8f1057c15f00221/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-recruitment",
+    "title": "Average Monthly Recruitment Rate by Industry and Occupation - Quarterly",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_785903005a276ca9efdeab97707cdbbf/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-cpi",
+    "title": "Consumer Price Index (CPI), 2024 As Base Year, Annual",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_8f735359b9eb7ac1028dca1b1cb4b094/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-quarterly",
+    "title": "Job Vacancies By Industry And Occupational Group (SSIC 2020) (End Of Period), Quarterly",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_f3bbdfbf92b811fff364aeed23b5e0bb/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-Q3",
+    "title": "Labour Market Report Third Quarter 2026",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://isomer-user-content.by.gov.sg/411/7bb5d3d6-ebfc-4e32-98e4-c760c1030cd7/mrsd-Labour-Market-Report-3Q-2026.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-release",
+    "title": "Labour Market Report – Third Quarter 2026 release",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-JV",
+    "title": "Job Vacancies 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/press-releases/2026/0320-job-vacancies-report-2025",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-entry",
+    "title": "Written Answer to PQ on Entry Level Job Vacancies",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0908-written-answer-to-pq-on-entry-level-job-vacancies",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-EP",
+    "title": "Eligibility for Employment Pass",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-SP",
+    "title": "Eligibility for S Pass",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-SOL",
+    "title": "COMPASS C5 Skills bonus – Shortage Occupation List",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "S-quota",
+    "title": "S Pass quota and levy requirements",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  }
+]

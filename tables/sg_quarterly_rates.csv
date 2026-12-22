@@ -1,0 +1,463 @@
+quarter,industry,pmet_vacancies,pmet_monthly_recruitment_pct,all_vacancy_pct
+2016-Q2,accommodation,400.000000,2.800000,7.000000
+2016-Q2,accommodation and food services,800.000000,2.900000,4.100000
+2016-Q2,administrative and support services,700.000000,3.600000,3.000000
+2016-Q2,air transport and supporting services,200.000000,1.700000,2.200000
+2016-Q2,architectural and engineering services,600.000000,2.000000,2.100000
+2016-Q2,"arts, entertainment and recreation",400.000000,1.500000,3.100000
+2016-Q2,cleaning and landscaping,,2.300000,2.200000
+2016-Q2,"community, social and personal services",8700.000000,1.300000,3.300000
+2016-Q2,construction,700.000000,2.000000,0.600000
+2016-Q2,"electronic, computer and optical products",1000.000000,1.200000,2.300000
+2016-Q2,"fabricated metal products, machinery and equipment",400.000000,1.500000,1.300000
+2016-Q2,financial and insurance services,2900.000000,2.100000,2.400000
+2016-Q2,financial services,2500.000000,2.000000,2.400000
+2016-Q2,food and beverage services,400.000000,2.900000,3.500000
+2016-Q2,"food, beverages and tobacco",100.000000,1.600000,2.400000
+2016-Q2,health and social services,1800.000000,1.800000,2.800000
+2016-Q2,information and communications,2500.000000,2.300000,3.800000
+2016-Q2,insurance services,300.000000,2.500000,2.200000
+2016-Q2,it and other information services,1700.000000,2.700000,4.100000
+2016-Q2,land transport and supporting services,100.000000,2.000000,2.600000
+2016-Q2,"legal, accounting and management services",1700.000000,1.900000,3.200000
+2016-Q2,manufacturing,2800.000000,1.300000,1.700000
+2016-Q2,other administrative and support services,600.000000,3.900000,2.500000
+2016-Q2,"other community, social and personal services",300.000000,1.900000,2.500000
+2016-Q2,other manufacturing industries,300.000000,1.600000,2.500000
+2016-Q2,other professional services,800.000000,2.400000,3.900000
+2016-Q2,other transport and storage services,400.000000,2.300000,2.900000
+2016-Q2,others,200.000000,0.600000,2.100000
+2016-Q2,"paper,rubber,plastic products and printing",100.000000,1.400000,1.300000
+2016-Q2,"petroleum, chemical and pharmaceutical products",300.000000,1.300000,1.700000
+2016-Q2,professional services,3100.000000,2.000000,2.900000
+2016-Q2,public administration and education,6100.000000,1.000000,3.700000
+2016-Q2,real estate services,600.000000,1.800000,3.400000
+2016-Q2,retail trade,600.000000,1.900000,4.400000
+2016-Q2,security and investigation,100.000000,3.600000,4.400000
+2016-Q2,services,22600.000000,1.800000,3.000000
+2016-Q2,"telecommunications, broadcasting and publishing",800.000000,1.700000,3.400000
+2016-Q2,transport equipment,500.000000,0.900000,0.900000
+2016-Q2,transportation and storage,900.000000,1.800000,2.200000
+2016-Q2,water transport and supporting services,200.000000,1.200000,0.800000
+2016-Q2,wholesale and retail trade,2500.000000,1.800000,2.700000
+2016-Q2,wholesale trade,1900.000000,1.800000,1.900000
+2017-Q2,accommodation,400.000000,3.100000,6.500000
+2017-Q2,accommodation and food services,900.000000,2.500000,4.400000
+2017-Q2,administrative and support services,1000.000000,3.800000,3.400000
+2017-Q2,air transport and supporting services,200.000000,1.000000,1.600000
+2017-Q2,architectural and engineering services,500.000000,1.700000,1.500000
+2017-Q2,"arts, entertainment and recreation",900.000000,1.600000,3.900000
+2017-Q2,cleaning and landscaping,100.000000,1.800000,2.900000
+2017-Q2,"community, social and personal services",7900.000000,1.100000,2.900000
+2017-Q2,construction,800.000000,1.900000,0.600000
+2017-Q2,"electronic, computer and optical products",1400.000000,1.500000,2.800000
+2017-Q2,"fabricated metal products, machinery and equipment",500.000000,1.400000,1.300000
+2017-Q2,financial and insurance services,3900.000000,1.900000,3.100000
+2017-Q2,financial services,3500.000000,1.800000,3.100000
+2017-Q2,food and beverage services,500.000000,2.200000,3.900000
+2017-Q2,"food, beverages and tobacco",100.000000,1.800000,2.100000
+2017-Q2,health and social services,1900.000000,1.600000,2.600000
+2017-Q2,information and communications,3100.000000,2.000000,4.500000
+2017-Q2,insurance services,500.000000,2.300000,3.000000
+2017-Q2,it and other information services,2300.000000,2.300000,5.100000
+2017-Q2,land transport and supporting services,,1.300000,1.600000
+2017-Q2,"legal, accounting and management services",1400.000000,1.600000,2.700000
+2017-Q2,manufacturing,3300.000000,1.300000,1.800000
+2017-Q2,other administrative and support services,800.000000,4.000000,3.300000
+2017-Q2,"other community, social and personal services",300.000000,1.600000,2.400000
+2017-Q2,other manufacturing industries,200.000000,1.600000,1.600000
+2017-Q2,other professional services,500.000000,1.900000,2.800000
+2017-Q2,other transport and storage services,300.000000,1.600000,3.600000
+2017-Q2,others,300.000000,0.600000,2.400000
+2017-Q2,"paper,rubber,plastic products and printing",100.000000,1.400000,1.700000
+2017-Q2,"petroleum, chemical and pharmaceutical products",300.000000,1.200000,1.500000
+2017-Q2,professional services,2400.000000,1.700000,2.300000
+2017-Q2,public administration and education,4800.000000,0.800000,2.900000
+2017-Q2,real estate services,400.000000,1.700000,2.000000
+2017-Q2,retail trade,700.000000,1.700000,4.100000
+2017-Q2,security and investigation,200.000000,4.800000,4.200000
+2017-Q2,services,23100.000000,1.600000,3.000000
+2017-Q2,"telecommunications, broadcasting and publishing",900.000000,1.400000,3.500000
+2017-Q2,transport equipment,600.000000,0.800000,1.100000
+2017-Q2,transportation and storage,800.000000,1.500000,2.500000
+2017-Q2,water transport and supporting services,200.000000,1.600000,2.600000
+2017-Q2,wholesale and retail trade,2600.000000,1.500000,2.600000
+2017-Q2,wholesale trade,1900.000000,1.500000,1.800000
+2018-Q2,accommodation,600.000000,3.000000,10.700000
+2018-Q2,accommodation and food services,1300.000000,2.500000,4.500000
+2018-Q2,administrative and support services,800.000000,3.700000,3.200000
+2018-Q2,air transport and supporting services,200.000000,2.300000,3.600000
+2018-Q2,architectural and engineering services,700.000000,2.300000,2.200000
+2018-Q2,"arts, entertainment and recreation",400.000000,1.800000,3.000000
+2018-Q2,cleaning and landscaping,,1.900000,2.700000
+2018-Q2,"community, social and personal services",8900.000000,1.200000,3.300000
+2018-Q2,construction,600.000000,2.100000,0.700000
+2018-Q2,"electronic, computer and optical products",1700.000000,1.600000,3.000000
+2018-Q2,"fabricated metal products, machinery and equipment",900.000000,1.800000,2.200000
+2018-Q2,financial and insurance services,4700.000000,2.100000,3.500000
+2018-Q2,financial services,4000.000000,2.200000,3.400000
+2018-Q2,food and beverage services,600.000000,2.300000,3.200000
+2018-Q2,"food, beverages and tobacco",100.000000,1.800000,1.900000
+2018-Q2,health and social services,2200.000000,1.600000,3.100000
+2018-Q2,information and communications,3500.000000,2.500000,4.700000
+2018-Q2,insurance services,600.000000,2.000000,4.100000
+2018-Q2,it and other information services,2900.000000,2.900000,5.700000
+2018-Q2,land transport and supporting services,200.000000,1.800000,2.500000
+2018-Q2,"legal, accounting and management services",1900.000000,2.100000,3.600000
+2018-Q2,manufacturing,4800.000000,1.500000,2.300000
+2018-Q2,other administrative and support services,800.000000,4.300000,2.700000
+2018-Q2,"other community, social and personal services",400.000000,2.100000,3.300000
+2018-Q2,other manufacturing industries,400.000000,1.900000,2.100000
+2018-Q2,other professional services,700.000000,2.200000,3.800000
+2018-Q2,other transport and storage services,300.000000,2.400000,3.200000
+2018-Q2,others,300.000000,0.800000,2.500000
+2018-Q2,"paper,rubber,plastic products and printing",100.000000,1.300000,1.800000
+2018-Q2,"petroleum, chemical and pharmaceutical products",700.000000,1.200000,2.700000
+2018-Q2,professional services,3300.000000,2.200000,3.100000
+2018-Q2,public administration and education,5900.000000,1.000000,3.500000
+2018-Q2,real estate services,600.000000,2.000000,2.200000
+2018-Q2,retail trade,500.000000,2.400000,4.000000
+2018-Q2,security and investigation,,2.400000,4.900000
+2018-Q2,services,27000.000000,1.900000,3.300000
+2018-Q2,"telecommunications, broadcasting and publishing",700.000000,1.900000,2.800000
+2018-Q2,transport equipment,900.000000,1.200000,2.000000
+2018-Q2,transportation and storage,900.000000,2.100000,2.700000
+2018-Q2,water transport and supporting services,200.000000,1.800000,1.000000
+2018-Q2,wholesale and retail trade,2900.000000,2.000000,2.900000
+2018-Q2,wholesale trade,2500.000000,1.900000,2.400000
+2019-Q2,accommodation,600.000000,3.600000,9.100000
+2019-Q2,accommodation and food services,1200.000000,3.000000,4.400000
+2019-Q2,administrative and support services,700.000000,3.900000,2.300000
+2019-Q2,air transport and supporting services,500.000000,1.300000,3.400000
+2019-Q2,architectural and engineering services,900.000000,2.000000,2.200000
+2019-Q2,"arts, entertainment and recreation",300.000000,2.200000,2.100000
+2019-Q2,cleaning and landscaping,,2.000000,1.500000
+2019-Q2,"community, social and personal services",7600.000000,1.300000,2.700000
+2019-Q2,construction,700.000000,2.000000,0.800000
+2019-Q2,"electronic, computer and optical products",1100.000000,1.400000,2.300000
+2019-Q2,"fabricated metal products, machinery and equipment",700.000000,1.700000,1.900000
+2019-Q2,financial and insurance services,5500.000000,2.000000,3.900000
+2019-Q2,financial services,4800.000000,2.000000,3.900000
+2019-Q2,food and beverage services,700.000000,2.700000,3.400000
+2019-Q2,"food, beverages and tobacco",100.000000,2.700000,1.900000
+2019-Q2,health and social services,2300.000000,1.700000,3.100000
+2019-Q2,information and communications,3800.000000,2.500000,4.500000
+2019-Q2,insurance services,700.000000,2.200000,3.900000
+2019-Q2,it and other information services,3200.000000,2.800000,5.400000
+2019-Q2,land transport and supporting services,100.000000,1.200000,1.300000
+2019-Q2,"legal, accounting and management services",2000.000000,2.400000,3.600000
+2019-Q2,manufacturing,3800.000000,1.500000,2.000000
+2019-Q2,other administrative and support services,700.000000,4.400000,2.600000
+2019-Q2,"other community, social and personal services",400.000000,1.900000,2.300000
+2019-Q2,other manufacturing industries,400.000000,1.900000,1.900000
+2019-Q2,other professional services,400.000000,2.300000,2.200000
+2019-Q2,other transport and storage services,300.000000,1.800000,2.400000
+2019-Q2,others,300.000000,1.300000,1.700000
+2019-Q2,"paper,rubber,plastic products and printing",100.000000,1.400000,1.300000
+2019-Q2,"petroleum, chemical and pharmaceutical products",600.000000,1.200000,2.100000
+2019-Q2,professional services,3200.000000,2.300000,2.900000
+2019-Q2,public administration and education,4600.000000,1.000000,2.700000
+2019-Q2,real estate services,800.000000,1.900000,2.600000
+2019-Q2,retail trade,400.000000,1.800000,2.800000
+2019-Q2,security and investigation,,2.800000,3.800000
+2019-Q2,services,26800.000000,1.900000,3.000000
+2019-Q2,"telecommunications, broadcasting and publishing",600.000000,1.700000,2.600000
+2019-Q2,transport equipment,800.000000,1.200000,1.900000
+2019-Q2,transportation and storage,1200.000000,1.600000,2.200000
+2019-Q2,water transport and supporting services,400.000000,1.600000,1.800000
+2019-Q2,wholesale and retail trade,2800.000000,1.600000,2.200000
+2019-Q2,wholesale trade,2400.000000,1.600000,1.900000
+2020-Q2,accommodation,100.000000,0.900000,3.500000
+2020-Q2,accommodation and food services,700.000000,1.300000,2.500000
+2020-Q2,administrative and support services,900.000000,2.100000,3.000000
+2020-Q2,air transport and supporting services,,0.300000,0.300000
+2020-Q2,architectural and engineering services,300.000000,0.900000,0.800000
+2020-Q2,"arts, entertainment and recreation",300.000000,0.800000,1.300000
+2020-Q2,cleaning and landscaping,,1.400000,1.900000
+2020-Q2,"community, social and personal services",8400.000000,0.900000,2.800000
+2020-Q2,construction,500.000000,0.900000,0.400000
+2020-Q2,"electronic, computer and optical products",1200.000000,0.800000,2.300000
+2020-Q2,"fabricated metal products, machinery and equipment",300.000000,0.700000,0.900000
+2020-Q2,financial and insurance services,4400.000000,1.300000,3.000000
+2020-Q2,financial services,3900.000000,1.200000,3.000000
+2020-Q2,food and beverage services,600.000000,1.400000,2.300000
+2020-Q2,"food, beverages and tobacco",200.000000,1.500000,1.600000
+2020-Q2,health and social services,2100.000000,1.400000,3.100000
+2020-Q2,information and communications,3600.000000,2.200000,4.200000
+2020-Q2,insurance services,500.000000,1.800000,2.700000
+2020-Q2,it and other information services,3200.000000,2.300000,5.000000
+2020-Q2,land transport and supporting services,100.000000,0.900000,1.100000
+2020-Q2,"legal, accounting and management services",1800.000000,1.500000,2.700000
+2020-Q2,manufacturing,2500.000000,0.700000,1.300000
+2020-Q2,other administrative and support services,800.000000,2.200000,3.500000
+2020-Q2,"other community, social and personal services",400.000000,1.000000,1.400000
+2020-Q2,other manufacturing industries,300.000000,0.800000,1.900000
+2020-Q2,other professional services,300.000000,1.100000,1.900000
+2020-Q2,other transport and storage services,100.000000,0.900000,0.800000
+2020-Q2,others,200.000000,0.800000,1.700000
+2020-Q2,"paper,rubber,plastic products and printing",100.000000,0.800000,1.000000
+2020-Q2,"petroleum, chemical and pharmaceutical products",400.000000,0.800000,1.600000
+2020-Q2,professional services,2400.000000,1.300000,2.000000
+2020-Q2,public administration and education,5600.000000,0.700000,3.300000
+2020-Q2,real estate services,500.000000,1.200000,2.100000
+2020-Q2,retail trade,300.000000,1.000000,1.800000
+2020-Q2,security and investigation,100.000000,1.800000,4.300000
+2020-Q2,services,22700.000000,1.200000,2.500000
+2020-Q2,"telecommunications, broadcasting and publishing",500.000000,1.800000,1.900000
+2020-Q2,transport equipment,100.000000,0.400000,0.300000
+2020-Q2,transportation and storage,400.000000,0.700000,0.900000
+2020-Q2,water transport and supporting services,200.000000,0.700000,1.000000
+2020-Q2,wholesale and retail trade,1400.000000,0.900000,2.200000
+2020-Q2,wholesale trade,1100.000000,0.900000,2.400000
+2021-Q2,accommodation,200.000000,1.700000,5.500000
+2021-Q2,accommodation and food services,1100.000000,2.600000,5.100000
+2021-Q2,administrative and support services,900.000000,3.300000,4.600000
+2021-Q2,air transport and supporting services,300.000000,0.500000,2.600000
+2021-Q2,architectural and engineering services,1500.000000,2.400000,5.200000
+2021-Q2,"arts, entertainment and recreation",500.000000,1.100000,3.600000
+2021-Q2,cleaning and landscaping,200.000000,2.200000,3.700000
+2021-Q2,"community, social and personal services",13000.000000,1.300000,4.600000
+2021-Q2,construction,2200.000000,2.300000,4.700000
+2021-Q2,"electronic, computer and optical products",1800.000000,1.300000,5.500000
+2021-Q2,"fabricated metal products, machinery and equipment",1300.000000,2.000000,5.700000
+2021-Q2,financial and insurance services,6800.000000,1.700000,4.900000
+2021-Q2,financial services,6300.000000,1.600000,5.200000
+2021-Q2,food and beverage services,900.000000,2.900000,5.000000
+2021-Q2,"food, beverages and tobacco",300.000000,2.000000,4.800000
+2021-Q2,health and social services,3200.000000,1.700000,4.700000
+2021-Q2,information and communications,8100.000000,2.800000,9.400000
+2021-Q2,insurance services,500.000000,2.400000,2.900000
+2021-Q2,it and other information services,7000.000000,3.300000,11.400000
+2021-Q2,land transport and supporting services,100.000000,0.800000,3.500000
+2021-Q2,"legal, accounting and management services",3700.000000,2.100000,5.500000
+2021-Q2,manufacturing,5400.000000,1.500000,5.100000
+2021-Q2,other administrative and support services,700.000000,3.600000,5.600000
+2021-Q2,"other community, social and personal services",500.000000,1.900000,3.200000
+2021-Q2,other manufacturing industries,500.000000,1.900000,4.500000
+2021-Q2,other professional services,700.000000,2.700000,3.900000
+2021-Q2,other transport and storage services,300.000000,1.700000,4.200000
+2021-Q2,others,400.000000,0.800000,3.800000
+2021-Q2,"paper,rubber,plastic products and printing",300.000000,2.500000,7.600000
+2021-Q2,"petroleum, chemical and pharmaceutical products",600.000000,1.200000,3.300000
+2021-Q2,professional services,5800.000000,2.200000,5.200000
+2021-Q2,public administration and education,8800.000000,1.000000,5.000000
+2021-Q2,real estate services,900.000000,1.800000,3.600000
+2021-Q2,retail trade,600.000000,1.900000,5.100000
+2021-Q2,security and investigation,100.000000,3.900000,5.400000
+2021-Q2,services,41500.000000,1.800000,4.900000
+2021-Q2,"telecommunications, broadcasting and publishing",1100.000000,1.500000,4.700000
+2021-Q2,transport equipment,500.000000,0.900000,4.400000
+2021-Q2,transportation and storage,1100.000000,1.200000,3.500000
+2021-Q2,water transport and supporting services,400.000000,1.300000,3.200000
+2021-Q2,wholesale and retail trade,3700.000000,1.600000,4.200000
+2021-Q2,wholesale trade,3100.000000,1.500000,3.800000
+2022-Q2,accommodation,500.000000,3.400000,11.200000
+2022-Q2,accommodation and food services,2300.000000,2.600000,7.500000
+2022-Q2,administrative and support services,2000.000000,3.600000,5.000000
+2022-Q2,air transport and supporting services,400.000000,1.600000,5.800000
+2022-Q2,architectural and engineering services,2200.000000,2.500000,5.700000
+2022-Q2,"arts, entertainment and recreation",700.000000,2.100000,7.200000
+2022-Q2,cleaning and landscaping,200.000000,2.100000,2.500000
+2022-Q2,"community, social and personal services",17700.000000,1.400000,5.900000
+2022-Q2,construction,2600.000000,3.200000,4.000000
+2022-Q2,"electronic, computer and optical products",2300.000000,2.100000,5.400000
+2022-Q2,"fabricated metal products, machinery and equipment",2000.000000,2.000000,5.400000
+2022-Q2,financial and insurance services,10300.000000,1.800000,5.200000
+2022-Q2,financial services,9400.000000,1.700000,5.300000
+2022-Q2,food and beverage services,1800.000000,2.400000,7.000000
+2022-Q2,"food, beverages and tobacco",300.000000,1.900000,4.800000
+2022-Q2,health and social services,6200.000000,1.900000,6.200000
+2022-Q2,information and communications,11200.000000,3.300000,10.200000
+2022-Q2,insurance services,800.000000,2.300000,4.400000
+2022-Q2,it and other information services,9100.000000,3.700000,11.500000
+2022-Q2,land transport and supporting services,300.000000,1.800000,4.500000
+2022-Q2,"legal, accounting and management services",5000.000000,2.400000,6.300000
+2022-Q2,manufacturing,7500.000000,2.000000,4.700000
+2022-Q2,other administrative and support services,1600.000000,4.400000,8.200000
+2022-Q2,"other community, social and personal services",800.000000,2.000000,4.800000
+2022-Q2,other manufacturing industries,700.000000,2.200000,3.800000
+2022-Q2,other professional services,1300.000000,2.100000,5.500000
+2022-Q2,other transport and storage services,800.000000,2.300000,6.000000
+2022-Q2,others,500.000000,1.100000,2.900000
+2022-Q2,"paper,rubber,plastic products and printing",200.000000,1.700000,4.900000
+2022-Q2,"petroleum, chemical and pharmaceutical products",800.000000,1.300000,3.800000
+2022-Q2,professional services,8500.000000,2.400000,6.000000
+2022-Q2,public administration and education,9900.000000,1.000000,5.700000
+2022-Q2,real estate services,1200.000000,2.200000,5.300000
+2022-Q2,retail trade,900.000000,2.600000,7.400000
+2022-Q2,security and investigation,300.000000,2.700000,5.400000
+2022-Q2,services,60100.000000,2.000000,6.000000
+2022-Q2,"telecommunications, broadcasting and publishing",2100.000000,2.300000,7.000000
+2022-Q2,transport equipment,1200.000000,2.200000,4.000000
+2022-Q2,transportation and storage,2200.000000,2.000000,5.300000
+2022-Q2,water transport and supporting services,700.000000,2.000000,4.200000
+2022-Q2,wholesale and retail trade,4800.000000,2.000000,5.300000
+2022-Q2,wholesale trade,3900.000000,1.900000,4.200000
+2023-Q2,accommodation,500.000000,3.200000,8.000000
+2023-Q2,accommodation and food services,2000.000000,2.900000,5.300000
+2023-Q2,administrative and support services,1200.000000,2.700000,4.200000
+2023-Q2,air transport and supporting services,200.000000,1.300000,4.600000
+2023-Q2,architectural and engineering services,1500.000000,2.200000,3.500000
+2023-Q2,"arts, entertainment and recreation",700.000000,1.700000,5.800000
+2023-Q2,cleaning and landscaping,100.000000,1.600000,3.600000
+2023-Q2,"community, social and personal services",17700.000000,1.400000,6.000000
+2023-Q2,construction,2400.000000,1.800000,2.300000
+2023-Q2,"electronic, computer and optical products",800.000000,1.100000,1.300000
+2023-Q2,"fabricated metal products, machinery and equipment",900.000000,1.200000,2.000000
+2023-Q2,financial and insurance services,5600.000000,2.100000,4.100000
+2023-Q2,financial services,5100.000000,1.900000,4.200000
+2023-Q2,food and beverage services,1500.000000,2.800000,4.700000
+2023-Q2,"food, beverages and tobacco",200.000000,1.600000,3.800000
+2023-Q2,health and social services,5900.000000,2.000000,6.200000
+2023-Q2,information and communications,6000.000000,2.200000,5.900000
+2023-Q2,insurance services,500.000000,3.200000,3.200000
+2023-Q2,it and other information services,5000.000000,2.500000,6.800000
+2023-Q2,land transport and supporting services,200.000000,1.700000,4.100000
+2023-Q2,"legal, accounting and management services",3400.000000,1.800000,4.400000
+2023-Q2,manufacturing,4200.000000,1.300000,2.400000
+2023-Q2,other administrative and support services,1100.000000,3.100000,5.400000
+2023-Q2,"other community, social and personal services",1000.000000,1.900000,4.900000
+2023-Q2,other manufacturing industries,500.000000,1.600000,2.800000
+2023-Q2,other professional services,1100.000000,1.500000,4.600000
+2023-Q2,other transport and storage services,300.000000,1.700000,3.500000
+2023-Q2,others,400.000000,1.300000,3.300000
+2023-Q2,"paper,rubber,plastic products and printing",200.000000,1.300000,2.900000
+2023-Q2,"petroleum, chemical and pharmaceutical products",600.000000,1.200000,2.700000
+2023-Q2,professional services,6000.000000,1.900000,4.200000
+2023-Q2,public administration and education,10300.000000,1.000000,6.100000
+2023-Q2,real estate services,1200.000000,1.700000,5.300000
+2023-Q2,retail trade,700.000000,12.800000,2.500000
+2023-Q2,security and investigation,,2.300000,3.800000
+2023-Q2,services,44500.000000,2.300000,4.600000
+2023-Q2,"telecommunications, broadcasting and publishing",1000.000000,1.300000,3.500000
+2023-Q2,transport equipment,1000.000000,1.500000,2.800000
+2023-Q2,transportation and storage,1000.000000,1.700000,3.600000
+2023-Q2,water transport and supporting services,300.000000,1.900000,2.100000
+2023-Q2,wholesale and retail trade,3600.000000,4.800000,2.800000
+2023-Q2,wholesale trade,2900.000000,1.400000,3.000000
+2024-Q2,accommodation,600.000000,3.300000,8.300000
+2024-Q2,accommodation and food services,1400.000000,2.400000,4.100000
+2024-Q2,administrative and support services,1100.000000,1.900000,3.400000
+2024-Q2,air transport and supporting services,400.000000,1.200000,5.200000
+2024-Q2,architectural and engineering services,1200.000000,2.000000,2.700000
+2024-Q2,"arts, entertainment and recreation",300.000000,1.200000,3.500000
+2024-Q2,cleaning and landscaping,100.000000,2.100000,3.300000
+2024-Q2,"community, social and personal services",14300.000000,1.300000,4.600000
+2024-Q2,construction,2300.000000,2.000000,2.600000
+2024-Q2,"electronic, computer and optical products",1400.000000,1.000000,2.300000
+2024-Q2,"fabricated metal products, machinery and equipment",700.000000,1.200000,2.100000
+2024-Q2,financial and insurance services,5200.000000,1.600000,3.000000
+2024-Q2,financial services,4400.000000,1.600000,2.900000
+2024-Q2,food and beverage services,800.000000,2.200000,3.400000
+2024-Q2,"food, beverages and tobacco",200.000000,1.700000,2.800000
+2024-Q2,health and social services,4200.000000,1.800000,4.100000
+2024-Q2,information and communications,6200.000000,2.000000,5.400000
+2024-Q2,insurance services,800.000000,1.500000,3.700000
+2024-Q2,it and other information services,5500.000000,2.200000,5.900000
+2024-Q2,land transport and supporting services,200.000000,1.000000,4.000000
+2024-Q2,"legal, accounting and management services",3200.000000,1.900000,4.200000
+2024-Q2,manufacturing,4200.000000,1.600000,2.200000
+2024-Q2,other administrative and support services,900.000000,2.000000,3.300000
+2024-Q2,"other community, social and personal services",800.000000,1.700000,3.600000
+2024-Q2,other manufacturing industries,300.000000,1.400000,2.000000
+2024-Q2,other professional services,1000.000000,1.800000,4.000000
+2024-Q2,other transport and storage services,300.000000,1.100000,3.900000
+2024-Q2,others,200.000000,1.300000,2.100000
+2024-Q2,"paper,rubber,plastic products and printing",300.000000,1.500000,2.200000
+2024-Q2,"petroleum, chemical and pharmaceutical products",600.000000,1.200000,2.500000
+2024-Q2,professional services,5400.000000,1.900000,3.600000
+2024-Q2,public administration and education,9000.000000,1.000000,5.300000
+2024-Q2,real estate services,800.000000,1.300000,4.300000
+2024-Q2,retail trade,700.000000,1.700000,3.400000
+2024-Q2,security and investigation,100.000000,1.300000,3.600000
+2024-Q2,services,38700.000000,1.600000,3.900000
+2024-Q2,"telecommunications, broadcasting and publishing",800.000000,1.200000,3.500000
+2024-Q2,transport equipment,700.000000,3.500000,2.000000
+2024-Q2,transportation and storage,1400.000000,1.200000,3.900000
+2024-Q2,water transport and supporting services,500.000000,1.300000,2.700000
+2024-Q2,wholesale and retail trade,2900.000000,1.400000,3.000000
+2024-Q2,wholesale trade,2200.000000,1.300000,2.800000
+2025-Q2,accommodation,400.000000,2.600000,6.500000
+2025-Q2,accommodation and food services,1200.000000,1.700000,3.000000
+2025-Q2,administrative and support services,900.000000,1.600000,3.200000
+2025-Q2,air transport and supporting services,400.000000,1.000000,6.100000
+2025-Q2,architectural and engineering services,1100.000000,1.700000,2.100000
+2025-Q2,"arts, entertainment and recreation",500.000000,1.200000,3.500000
+2025-Q2,cleaning and landscaping,100.000000,1.300000,4.000000
+2025-Q2,"community, social and personal services",13200.000000,1.000000,4.200000
+2025-Q2,construction,2500.000000,1.700000,2.200000
+2025-Q2,"electronic, computer and optical products",1400.000000,0.800000,2.700000
+2025-Q2,"fabricated metal products, machinery and equipment",800.000000,1.000000,1.600000
+2025-Q2,financial and insurance services,5900.000000,1.400000,3.200000
+2025-Q2,financial services,5300.000000,1.400000,3.300000
+2025-Q2,food and beverage services,800.000000,1.400000,2.500000
+2025-Q2,"food, beverages and tobacco",200.000000,1.300000,2.200000
+2025-Q2,health and social services,3400.000000,1.600000,3.700000
+2025-Q2,information and communications,5500.000000,1.800000,4.600000
+2025-Q2,insurance services,600.000000,1.400000,2.900000
+2025-Q2,it and other information services,4800.000000,2.000000,5.100000
+2025-Q2,land transport and supporting services,200.000000,0.500000,2.700000
+2025-Q2,"legal, accounting and management services",2400.000000,1.400000,3.000000
+2025-Q2,manufacturing,4100.000000,1.000000,1.900000
+2025-Q2,other administrative and support services,800.000000,1.800000,2.800000
+2025-Q2,"other community, social and personal services",800.000000,1.300000,3.400000
+2025-Q2,other manufacturing industries,500.000000,1.500000,2.300000
+2025-Q2,other professional services,1000.000000,1.700000,4.000000
+2025-Q2,other transport and storage services,200.000000,1.000000,2.800000
+2025-Q2,others,400.000000,0.800000,2.700000
+2025-Q2,"paper,rubber,plastic products and printing",100.000000,0.900000,1.800000
+2025-Q2,"petroleum, chemical and pharmaceutical products",400.000000,0.800000,1.800000
+2025-Q2,professional services,4500.000000,1.500000,2.800000
+2025-Q2,public administration and education,8600.000000,0.700000,4.800000
+2025-Q2,real estate services,700.000000,1.900000,3.000000
+2025-Q2,retail trade,600.000000,1.200000,2.900000
+2025-Q2,security and investigation,,0.800000,2.300000
+2025-Q2,services,36000.000000,1.300000,3.400000
+2025-Q2,"telecommunications, broadcasting and publishing",600.000000,0.900000,2.900000
+2025-Q2,transport equipment,500.000000,1.000000,1.400000
+2025-Q2,transportation and storage,1200.000000,0.900000,3.300000
+2025-Q2,water transport and supporting services,500.000000,0.900000,2.200000
+2025-Q2,wholesale and retail trade,2800.000000,1.100000,2.500000
+2025-Q2,wholesale trade,2200.000000,1.100000,2.400000
+2026-Q2,accommodation,400.000000,1.800000,6.000000
+2026-Q2,accommodation and food services,900.000000,1.500000,3.100000
+2026-Q2,administrative and support services,400.000000,0.900000,1.600000
+2026-Q2,air transport and supporting services,100.000000,0.300000,0.600000
+2026-Q2,architectural and engineering services,1100.000000,1.400000,2.400000
+2026-Q2,"arts, entertainment and recreation",200.000000,0.900000,2.400000
+2026-Q2,cleaning and landscaping,100.000000,1.000000,1.600000
+2026-Q2,"community, social and personal services",12400.000000,0.800000,3.800000
+2026-Q2,construction,3000.000000,1.600000,2.800000
+2026-Q2,"electronic, computer and optical products",1700.000000,1.000000,3.300000
+2026-Q2,"fabricated metal products, machinery and equipment",1400.000000,1.200000,2.700000
+2026-Q2,financial and insurance services,4500.000000,1.100000,3.000000
+2026-Q2,financial services,3900.000000,1.200000,3.100000
+2026-Q2,food and beverage services,500.000000,1.400000,2.600000
+2026-Q2,"food, beverages and tobacco",300.000000,1.000000,2.000000
+2026-Q2,health and social services,3200.000000,0.900000,3.000000
+2026-Q2,information and communications,3900.000000,1.800000,3.700000
+2026-Q2,insurance services,600.000000,1.000000,2.400000
+2026-Q2,it and other information services,3600.000000,2.200000,4.400000
+2026-Q2,land transport and supporting services,100.000000,0.700000,2.000000
+2026-Q2,"legal, accounting and management services",2500.000000,1.400000,3.000000
+2026-Q2,manufacturing,5000.000000,1.000000,2.300000
+2026-Q2,other administrative and support services,300.000000,1.000000,1.600000
+2026-Q2,"other community, social and personal services",600.000000,1.400000,3.200000
+2026-Q2,other manufacturing industries,300.000000,1.200000,1.800000
+2026-Q2,other professional services,1100.000000,2.100000,4.500000
+2026-Q2,other transport and storage services,300.000000,1.000000,4.200000
+2026-Q2,others,400.000000,0.700000,2.900000
+2026-Q2,"paper,rubber,plastic products and printing",100.000000,0.900000,2.300000
+2026-Q2,"petroleum, chemical and pharmaceutical products",600.000000,0.900000,2.300000
+2026-Q2,professional services,4700.000000,1.500000,3.000000
+2026-Q2,public administration and education,8400.000000,0.600000,4.800000
+2026-Q2,real estate services,800.000000,1.100000,3.900000
+2026-Q2,retail trade,500.000000,1.300000,2.500000
+2026-Q2,security and investigation,,0.200000,1.400000
+2026-Q2,services,30800.000000,1.200000,3.000000
+2026-Q2,"telecommunications, broadcasting and publishing",300.000000,0.700000,1.300000
+2026-Q2,transport equipment,600.000000,0.700000,1.100000
+2026-Q2,transportation and storage,700.000000,0.900000,2.400000
+2026-Q2,water transport and supporting services,300.000000,1.100000,1.500000
+2026-Q2,wholesale and retail trade,2500.000000,1.400000,2.400000
+2026-Q2,wholesale trade,2000.000000,1.400000,2.400000

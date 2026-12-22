@@ -1,0 +1,13 @@
+task,A,B,C,D,E,mechanism,weak_link,positive,negative,survives_one_positive_removed
+Analyst · routine reports,-,-,0,0,-,Reusable summaries lower production hours,More internal customers,0,3,False
+Data engineer · integration,+,+,+,0,0,Models and equipment need maintained inputs,Vendor bundling,3,0,True
+Statistician · experiments,+,0,+,0,0,Deployment creates comparison problems,Teams skip evaluation,2,0,False
+Developer · boilerplate,0,-,0,0,-,Generation removes implementation time,Lower costs induce new applications,0,2,False
+Model reviewer · assurance,+,+,0,+,0,More deployments or regimes require testing,Automated validation gains acceptance,3,0,True
+Risk analyst · exceptions,+,0,0,+,+,Credit stress and new controls increase casework,Rules automate triage,3,0,True
+Process engineer · yield,0,0,+,+,-,Ramp losses and duplicated production lines matter,New capacity located elsewhere,2,1,False
+Robot integrator · controls,0,0,+,0,-,Installation precedes scaled automated output,Turnkey imports,1,1,False
+Rail engineer · reliability,0,0,+,0,0,New sensors add integration and monitoring work,Remote servicing by vendor,1,0,False
+Power engineer · connections,+,+,+,0,-,Compute and plant additions require electrical works,Power limits cancel planned sites,3,1,False
+Logistics analyst · sourcing,0,-,+,+,0,Network changes increase routing complexity,Platforms absorb redesign,2,1,False
+Support agent · first line,0,-,0,0,-,Self-service lowers contact intensity,Volume or language demand rises,0,2,False

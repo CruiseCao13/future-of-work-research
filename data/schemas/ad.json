@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ad_id",
+    "source_id",
+    "url",
+    "employer",
+    "title",
+    "normal_title",
+    "segment",
+    "market",
+    "locations",
+    "sg_only",
+    "employment_type",
+    "workplace",
+    "first_published",
+    "collected",
+    "deadline",
+    "posting_group",
+    "verification",
+    "text_fingerprint",
+    "family",
+    "technical",
+    "level",
+    "skills",
+    "ai_outside_notice",
+    "minimum_section_skills",
+    "preferred_hint_skills",
+    "sections",
+    "degree_mentions",
+    "preferred_degree_mentions",
+    "certification_mentions",
+    "experience_floor_mention",
+    "experience_upper_mention",
+    "salary_min",
+    "salary_max",
+    "currency",
+    "frequency",
+    "pay_basis",
+    "work_eligibility_mention",
+    "representative"
+  ],
+  "properties": {
+    "ad_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "employer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normal_title": {
+      "type": "string"
+    },
+    "segment": {
+      "type": "string"
+    },
+    "market": {
+      "type": "string"
+    },
+    "locations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sg_only": {
+      "type": "string",
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    "employment_type": {
+      "type": "string"
+    },
+    "workplace": {
+      "type": "string"
+    },
+    "first_published": {
+      "type": "string"
+    },
+    "collected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "deadline": {
+      "type": "string"
+    },
+    "posting_group": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string",
+      "minLength": 1,
+      "const": "API"
+    },
+    "text_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "family": {
+      "type": "string"
+    },
+    "technical": {
+      "type": "string",
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    "level": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "string"
+    },
+    "ai_outside_notice": {
+      "type": "string",
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    "minimum_section_skills": {
+      "type": "string"
+    },
+    "preferred_hint_skills": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "string"
+    },
+    "degree_mentions": {
+      "type": "string"
+    },
+    "preferred_degree_mentions": {
+      "type": "string"
+    },
+    "certification_mentions": {
+      "type": "string"
+    },
+    "experience_floor_mention": {
+      "type": "string"
+    },
+    "experience_upper_mention": {
+      "type": "string"
+    },
+    "salary_min": {
+      "type": "string"
+    },
+    "salary_max": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "frequency": {
+      "type": "string"
+    },
+    "pay_basis": {
+      "type": "string"
+    },
+    "work_eligibility_mention": {
+      "type": "string",
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    "representative": {
+      "type": "string"
+    }
+  }
+}

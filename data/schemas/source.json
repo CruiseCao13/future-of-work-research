@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "organisation",
+    "published",
+    "period",
+    "retrieved",
+    "url",
+    "doi",
+    "category",
+    "geography",
+    "version",
+    "licence",
+    "redistribution",
+    "reliability",
+    "limitations",
+    "sha256"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organisation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "published": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    },
+    "retrieved": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "doi": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "geography": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "redistribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reliability": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^([a-f0-9]{64})?$"
+    }
+  }
+}

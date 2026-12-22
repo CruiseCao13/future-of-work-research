@@ -1,0 +1,13 @@
+sample,start,end,cells,declines,median_change_pp,median_nominal_pct,median_real_pct
+regular,2019,2024,51,39,-2.900000,21.888889,4.753749
+regular,2021,2024,66,53,-6.300000,16.805556,2.533085
+regular,2022,2024,84,79,-8.400000,7.317073,-0.020195
+regular,2023,2024,87,63,-4.200000,3.663986,1.244468
+all labels,2022,2024,84,79,-8.400000,7.317073,-0.020195
+ignore footnote markers,2022,2024,99,91,-8.100000,7.567568,0.213173
+exclude Nanyang Technological University,2022,2024,56,52,-7.650000,6.344098,-0.926648
+exclude National University of Singapore,2022,2024,59,56,-10.200000,7.317073,-0.020195
+exclude Singapore Institute of Technology,2022,2024,68,63,-8.200000,7.868707,0.493723
+exclude Singapore Management University,2022,2024,80,75,-8.400000,7.317073,-0.020195
+exclude Singapore University of Social Sciences,2022,2024,76,72,-9.000000,7.317073,-0.020195
+exclude Singapore University of Technology and Design,2022,2024,81,77,-8.500000,7.317073,-0.020195

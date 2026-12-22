@@ -1,0 +1,51 @@
+role,onet,candidate_basis,other_task_or_boundary
+Data Analyst,15-2051.01,Reporting and query analysis,Inference may fit 15-2041.00
+Data Scientist,15-2051.00,Model building and data preparation,Research computing may fit 15-1221.00
+Data Engineer,15-1243.01,Warehouse pipelines,Infrastructure programming may fit 15-1252.00
+Analytics Engineer,15-1243.01,Transforming data for analysis,Dashboard work may fit 15-2051.01
+Statistician,15-2041.00,Statistical design and inference,Biostatistics has 15-2041.01
+Applied Scientist,15-1221.00,Computer research,Other sciences need a discipline
+Machine Learning Engineer,15-1252.00,Software deployment,Model research may fit 15-1221.00
+AI Engineer,15-1252.00,Application implementation,Research may fit 15-1221.00
+AI Research Scientist,15-1221.00,Original computer science research,Implementation may fit 15-1252.00
+MLOps Engineer,15-1299.08,Systems integration,Release engineering may fit 15-1252.00
+Software Engineer,15-1252.00,Software design and development,Hardware needs a different code
+Cloud Engineer,15-1299.08,Infrastructure integration,Network design may fit 15-1241.00
+Database Engineer,15-1243.00,Architecture and schemas,Administration may fit 15-1242.00
+Business Intelligence Analyst,15-2051.01,BI reports,Parent aggregates data scientists
+Quantitative Researcher,13-2099.01,Financial quantitative modelling,Other research requires a discipline
+Quantitative Developer,15-1252.00,Trading software implementation,Financial modelling may fit 13-2099.01
+Financial Analyst,13-2051.00,Analysing investment alternatives,Budget analysis may fit 13-2031.00
+Risk Analyst,13-2054.00,Financial risk exposure,Nonfinancial risks need a domain
+Credit Risk Modeller,13-2054.00,Portfolio risk measurement,Loan evaluation may fit 13-2041.00
+Actuary,15-2011.00,Insurance loss analysis,Credential route needs separate verification
+Investment Analyst,13-2051.00,Evaluating securities,Asset advice may fit 13-2052.00
+Economist,19-3011.00,Economic interpretation,Statistical support may fit 15-2041.00
+Econometrician,19-3011.00,Modelling economic relationships,Methods research may fit 15-2041.00
+Operations Research Analyst,15-2031.00,Optimisation under constraints,Generic analysis needs task review
+Decision Scientist,15-2031.00,Decision models,Product experiments may fit 15-2051.00
+Product Analyst,13-1161.00,Customer and market research,Reporting may fit 15-2051.01
+Supply Chain Analyst,13-1081.02,Delivery and inventory analysis,Network optimisation may fit 15-2031.00
+Transportation Analyst,19-3099.01,Route and demand planning,Freight analysis may fit 13-1081.02
+Railway Engineer,17-2051.01,Transport infrastructure design,Train driving is 53-4011.00
+Reliability Engineer,17-2112.00,Industrial system performance,Machine design may fit 17-2141.00
+Maintenance Engineer,17-2141.00,Mechanical system engineering,Plant repair may fit 49-9041.00
+Systems Engineer,15-1299.08,Computing systems integration,Physical systems need a discipline
+Control Engineer,17-2071.00,Electrical control design,Integrated control may fit 17-2199.05
+Automation Engineer,17-2199.05,Integrated mechanical and electrical control,Software automation may fit 15-1252.00
+Robotics Engineer,17-2199.08,Robotic systems design,Parent engineering residual is too broad
+Embedded Systems Engineer,17-2061.00,Hardware architecture,Firmware may fit 15-1252.00
+Firmware Engineer,15-1252.00,Embedded software,Board design may fit 17-2061.00
+Computer Vision Engineer,15-1252.00,Vision application development,Research may fit 15-1221.00
+Manufacturing Engineer,17-2112.03,Production process integration,Parent includes industrial engineering
+Process Engineer,17-2041.00,Chemical process design,Production layout may fit 17-2112.03
+Semiconductor Engineer,17-2072.00,Electronic component design,Fabrication may fit 17-2131.00
+Quality Engineer,17-2112.02,Validation methods,Process improvement may fit 17-2112.00
+Energy Analyst,17-2199.03,Engineering energy efficiency,Market analysis may fit 19-3011.00
+Power Systems Engineer,17-2071.00,Electrical distribution,Operations need task review
+Battery Engineer,17-2131.00,Cell materials,Pack circuits may fit 17-2071.00
+Electrical Engineer,17-2071.00,Electrical system design,Electronics may fit 17-2072.00
+Technical Product Manager,15-1299.09,IT delivery only,Commercial product strategy falls outside this proxy
+Solutions Architect,15-1299.08,Computing systems architecture,Network design may fit 15-1241.00
+Technology Consultant,15-1211.00,IT systems advisory,Organisation design may fit 13-1111.00
+AI Governance Specialist,13-1041.00,Compliance review only,Model testing may fit 15-1253.00

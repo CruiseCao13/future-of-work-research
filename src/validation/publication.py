@@ -1,0 +1,79 @@
+"""Generate a publication index and check headline outputs against source-based filters."""
+
+from pathlib import Path
+import json
+import pandas as pd
+from src.validation.registry import publish, records
+
+
+def summary():
+    ads = pd.read_csv("data/processed/hiring_ads.csv")
+    sources = records(Path("references/sources.csv"))
+    sample = pd.read_csv("tables/hiring_samples.csv").set_index("sample").loc["All"]
+    n_ads = len(ads)
+    n_pay = ads.salary_min.notna().sum()
+    assert sample.ads == n_ads == 1017 and sample.salary == n_pay == 22
+    assert ads.employer.nunique() == 85 and ads.sg_only.sum() == 719
+    cohort = pd.read_csv("tables/sg_pairs.csv")
+    assert len(cohort) == 84 and (cohort.change_pp < 0).sum() == 79
+    markers = pd.read_csv("tables/sg_sensitivity.csv")
+    assert markers.loc[markers["sample"] == "ignore footnote markers", "cells"].item() == 99
+    reports = sorted(Path("reports").glob("[0-9][0-9]-*.md"))
+    assert [r.name[:2] for r in reports] == [f"{n:02}" for n in range(26)]
+    lines = [
+        "# Research reports",
+        "",
+        "Release 0.1.0 · 22 December 2026 · [Claim index](../references/claims.csv)",
+        "",
+    ]
+    for doc in reports:
+        lines.append(f"- [{doc.read_text().splitlines()[0].lstrip('# ')}]({doc.name})")
+    Path("reports/README.md").write_text("\n".join(lines) + "\n")
+    series = pd.read_csv("tables/comparison_markets.csv")
+    state = {
+        "release": "0.1.0",
+        "dataset": "2026.12.22-1",
+        "cutoff": "2026-12-22",
+        "repository": "https://github.com/CruiseCao13/future-of-work-research",
+        "reports": [r.name for r in reports],
+        "source_records": len(sources),
+        "source_hashes": sum(bool(r["sha256"]) for r in sources),
+        "board_sources": sum(r["category"] == "Employer job board" for r in sources),
+        "claim_records": len(records(Path("references/claims.csv"))),
+        "jobs": {
+            "ads": n_ads,
+            "employers": ads.employer.nunique(),
+            "strict_location": int(ads.sg_only.sum()),
+            "sgd_numeric": int(n_pay),
+            "annual_base": int(sample.annual_base),
+            "title_families": ads.family.nunique() - 1,
+            "unclassified": int(ads.family.eq("Unclassified").sum()),
+        },
+        "economies": sorted(set(series.iso) - {"WLD"}),
+        "sg_wage_labels": len(pd.read_csv("tables/sg_wages.csv")),
+        "role_proxies": len(pd.read_csv("tables/comparison_roles.csv")),
+        "us_detailed": len(pd.read_csv("data/snapshots/comparison_bls.csv")) - 1,
+        "figure_count": sum(p.suffix in {".png", ".svg"} for p in Path("figures").iterdir()),
+        "table_count": len(list(Path("tables").glob("*.csv"))),
+        "checkpoints": {
+            "analysis": "executed",
+            "salary_association": "blocked",
+            "longitudinal_ads": "planned",
+            "scheduled_execution": "unverified",
+            "causal_ai": "unresolved",
+            "external_peer_review": "none",
+        },
+        "resume": "NEXT_STEPS.md",
+        "version_control": "See updates/release-0.1.0.md for the analytical revision and the published release tag for the full package.",
+    }
+    Path("research_state.json").write_text(json.dumps(state, indent=2) + "\n")
+    print(
+        json.dumps(
+            {k: v for k, v in state.items() if k not in ["economies", "reports", "checkpoints"]}
+        )
+    )
+
+
+if __name__ == "__main__":
+    publish()
+    summary()

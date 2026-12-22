@@ -1,0 +1,74 @@
+{
+  "vacancies": {
+    "sha256": "2c771f037ac6e81dd166793062051c37dc42b2396aba186d05d369bcbf74b287",
+    "updated": "2026-09-22",
+    "methodology": "b786356b9ae0b3aa082bd322f3100f4918b1a8fe644afe32ed9368faf9542713",
+    "title": "Number of Job Vacancy by Industry and Occupation - Quarterly",
+    "organisation": "Ministry of Manpower",
+    "start": "1998-01-01",
+    "end": "2026-06-30"
+  },
+  "rates": {
+    "sha256": "2eb9ffdce18899be81063db12368a1ac7b3aa7a304b55cfa8a27f293299e809d",
+    "updated": "2026-09-22",
+    "methodology": "3074f9bf52615d92002e464dc9d3a13e03430862b90f89ae8aa39e0d05f5774a",
+    "title": "Job Vacancy Rate by Industry - Quarterly",
+    "organisation": "Ministry of Manpower",
+    "start": "1998-01-01",
+    "end": "2026-06-30"
+  },
+  "wages": {
+    "sha256": "a347f55b800201374edf0ca06d40eaafd723b32d37ac5ef79541a724ad2a911e",
+    "updated": "2026-11-18",
+    "methodology": "1676abbd5b863af99cc12ed0a82a4225259e8cc554fd4aea60621ae2c92a1a74",
+    "title": "Resident Occupational Wages, June 2025",
+    "organisation": "Ministry of Manpower",
+    "start": "2025-06-01",
+    "end": "2025-06-30"
+  },
+  "graduates": {
+    "sha256": "c602089f5f651698d4036d71f15b4f246eccd201d824076ca991b9af6685c03b",
+    "updated": "2026-03-05",
+    "methodology": "41b4cc993fbc4a1e58e7342d1f4cd6659d001a2f86b2712ae1f48bd171bdd576",
+    "title": "Graduate Employment Survey - NTU, NUS, SIT, SMU, SUSS & SUTD",
+    "organisation": "Ministry of Education",
+    "start": "2013-11-01",
+    "end": "2025-03-31"
+  },
+  "change": {
+    "sha256": "c40fc2ea8e227f1b1e46a9f210321a0575e09adb7dfaa911e6b75421b6afe7db",
+    "updated": "2026-11-19",
+    "methodology": "6ce6c78400fa56e4349351352764bb1836403451d2479a6be74e637f8a6529b2",
+    "title": "Changes In Employment By Sector, (Compared To The Previous Period), Annual",
+    "organisation": "Singapore Department of Statistics",
+    "start": "1991-01-01",
+    "end": "2025-12-31"
+  },
+  "recruitment": {
+    "sha256": "f0fa7749d4ac30465a11df43d94287a872d6795d6f27e25f7e066d2415681dec",
+    "updated": "2026-09-22",
+    "methodology": "bd8075d083aeaf1a9cfc527fbd88c446ef9a8eff92a155f610975ddcb60129fe",
+    "title": "Average Monthly Recruitment Rate by Industry and Occupation - Quarterly",
+    "organisation": "Ministry of Manpower",
+    "start": "1998-01-01",
+    "end": "2026-06-30"
+  },
+  "cpi": {
+    "sha256": "bfb2d5b987960b07c046330e5dc0d537e0d0093438194fb639685f29f07d893c",
+    "updated": "2026-11-24",
+    "methodology": "3b8e69d64cf6917d39bb45f0af8e63fc9d4e0d03ec4111ef520bba111c76169d",
+    "title": "Consumer Price Index (CPI), 2024 As Base Year, Annual",
+    "organisation": "Singapore Department of Statistics",
+    "start": "1961-01-01",
+    "end": "2025-12-31"
+  },
+  "quarterly": {
+    "sha256": "12170b74e49effffb0d3b16ed390355748876590562c95685b1ebdf4132c39bc",
+    "updated": "2026-12-21",
+    "methodology": "86a02049005445752b4d6a0cca5df4ade8e89f01c79de328bcb06340ea17b332",
+    "title": "Job Vacancies By Industry And Occupational Group (SSIC 2020) (End Of Period), Quarterly",
+    "organisation": "Singapore Department of Statistics",
+    "start": "1990-01-01",
+    "end": "2026-09-30"
+  }
+}
