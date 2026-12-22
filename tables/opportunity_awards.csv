@@ -1,16 +1,16 @@
-topic,decisions,awards,none,buyers,years,bundled,largest_buyer,without_largest,remaining_years,single,vendors,repeat_vendor_awards,median_sgd,below_1k,median_excl_below_1k
-All,12052,11413,639,112,5,2835,Housing and Development Board,10306,5,9294,3523,7296,474877.5,369,518976.0
-AI terms,40,37,3,22,5,11,Institute of Technical Education,32,5,33,29,7,309320.0,0,309320.0
-Model checks,0,0,0,0,0,0,,0,0,0,0,0,,0,
-Wider model screen,3,3,0,3,3,1,Building and Construction Authority,2,2,2,2,0,281800.0,0,281800.0
-Data checks,0,0,0,0,0,0,,0,0,0,0,0,,0,
-Digitisation,11,11,0,6,5,1,National Library Board,5,4,10,9,2,205865.0,1,261500.0
-Data platforms,22,19,3,17,5,6,National Library Board,17,5,19,15,8,3532178.57,0,3532178.57
-Process automation,6,6,0,5,3,5,Ministry of Finance - Vital,4,2,4,2,3,431075.0,0,431075.0
-Robotics,37,35,2,16,5,18,Institute of Technical Education,29,5,25,22,5,238000.0,0,238000.0
-Monitoring systems,37,33,4,13,5,8,Housing and Development Board,24,5,32,23,13,556453.0,0,556453.0
-Calibration,19,19,0,7,5,11,"Agency for Science, Technology and Research",11,4,12,8,7,326676.0,0,326676.0
-Energy work,15,15,0,5,4,3,National Environment Agency,5,4,12,10,4,443600.0,0,443600.0
-Equipment upkeep,60,56,4,15,5,29,Institute of Technical Education,48,5,39,33,11,275650.0,0,275650.0
-Inventory,27,26,1,18,5,6,People's Association,22,4,23,20,5,482376.0,0,482376.0
-Financial data,3,3,0,3,3,1,Central Provident Fund Board,2,2,3,3,0,2180000.0,0,2180000.0
+topic,decisions,awards,none,buyers,years,bundled,largest_buyer,buyers_tied_at_max,without_largest,remaining_years,single,vendors,repeat_vendor_awards,median_sgd,below_1k,median_excl_below_1k
+All,12052,11413,639,112,5,2835,Housing and Development Board,1,10306,5,9294,3523,7296,474877.5,369,518976.0
+AI terms,40,37,3,22,5,11,Institute of Technical Education,1,32,5,33,29,7,309320.0,0,309320.0
+Model checks,0,0,0,0,0,0,,0,0,0,0,0,0,,0,
+Wider model screen,3,3,0,3,3,1,Building and Construction Authority,3,2,2,2,2,0,281800.0,0,281800.0
+Data checks,0,0,0,0,0,0,,0,0,0,0,0,0,,0,
+Digitisation,11,11,0,6,5,1,National Library Board,1,5,4,10,9,2,205865.0,1,261500.0
+Data platforms,22,19,3,17,5,6,Inland Revenue Authority of Singapore,2,17,5,19,15,8,3532178.57,0,3532178.57
+Process automation,6,6,0,5,3,5,Ministry of Finance - Vital,1,4,2,4,2,3,431075.0,0,431075.0
+Robotics,37,35,2,16,5,18,Institute of Technical Education,1,29,5,25,22,5,238000.0,0,238000.0
+Monitoring systems,37,33,4,13,5,8,Housing and Development Board,1,24,5,32,23,13,556453.0,0,556453.0
+Calibration,19,19,0,7,5,11,"Agency for Science, Technology and Research",1,11,4,12,8,7,326676.0,0,326676.0
+Energy work,15,15,0,5,4,3,National Environment Agency,1,5,4,12,10,4,443600.0,0,443600.0
+Equipment upkeep,60,56,4,15,5,29,"Agency for Science, Technology and Research",2,48,5,39,33,11,275650.0,0,275650.0
+Inventory,27,26,1,18,5,6,People's Association,1,22,4,23,20,5,482376.0,0,482376.0
+Financial data,3,3,0,3,3,1,Central Provident Fund Board,3,2,2,3,3,0,2180000.0,0,2180000.0

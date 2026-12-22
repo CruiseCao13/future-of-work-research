@@ -67,7 +67,9 @@ def run():
         counts = w.buyer.value_counts()
         single = w[w.vendor != ""]
         amounts = single.amount
-        top = counts.index[0] if len(w) else None
+        # Select one reproducible label when multiple buyers share the largest count.
+        leaders = sorted(counts.index[counts == counts.max()])
+        top = leaders[0] if leaders else None
         rest = w[w.buyer != top]
         rows.append(
             dict(
@@ -79,6 +81,7 @@ def run():
                 years=w.fy.nunique(),
                 bundled=w.bundle.sum(),
                 largest_buyer=top,
+                buyers_tied_at_max=len(leaders),
                 without_largest=len(rest),
                 remaining_years=rest.fy.nunique(),
                 single=len(single),

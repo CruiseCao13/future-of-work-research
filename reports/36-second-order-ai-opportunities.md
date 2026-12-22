@@ -20,6 +20,8 @@ We grouped [MOF open tender decisions](https://data.gov.sg/datasets/d_acde110600
 | Model checks, narrow phrase rule | 0 | 0 | 0 | 0 | 0 |
 | Data checks, narrow phrase rule | 0 | 0 | 0 | 0 | 0 |
 
+Four screens have tied leaders, including data platforms and equipment upkeep. The [award table](../tables/opportunity_awards.csv) gives the number at the maximum and names the first in alphabetical order. Dropping any one tied leader yields the same remaining award count and year coverage in this vintage. This test does not remove all leading buyers together.
+
 ![Evidence of repeated work](../figures/opportunity_awards.png)
 
 ## Buyer evidence and its limits

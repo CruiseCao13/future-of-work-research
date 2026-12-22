@@ -37,6 +37,21 @@ def test_lookup_abstention_and_previous_exclusion():
 def test_tender_integrity():
     d = pd.read_csv(OUTPUT)
     assert d.tender.is_unique and len(d) == 12052 and d.lines.sum() == 18464
+    awards = d[d.won == 1].iloc[::-1]
+    summary = pd.read_csv("tables/opportunity_awards.csv", keep_default_na=False)
+    for row in summary.itertuples():
+        matches = awards.topics.fillna("").str.split("|", regex=False).map(
+            lambda tags: row.topic in tags
+        )
+        pool = awards if row.topic == "All" else awards[matches]
+        totals = pool.groupby("buyer").size()
+        leaders = sorted(totals.index[totals.eq(totals.max())])
+        assert row.buyers_tied_at_max == len(leaders)
+        assert row.largest_buyer == (leaders[0] if leaders else "")
+        for buyer in leaders:
+            remaining = pool[pool.buyer != buyer]
+            assert len(remaining) == row.without_largest
+            assert remaining.fy.nunique() == row.remaining_years
     assert (d.won == 0).sum() == 639
     assert d.loc[d.amount.notna(), "status"].eq("Awarded to Suppliers").all()
     keys = ["tender", "prior"]
