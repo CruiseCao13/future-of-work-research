@@ -1,0 +1,16 @@
+use,model,n,mae,wins
+Hotel,persistence,84,20.14984,0
+Hotel,two_year_mean,84,23.52019,33
+Hotel,lag_change,84,26.92741,16
+Mixed Development,persistence,254,17.31682,0
+Mixed Development,two_year_mean,254,21.05136,103
+Mixed Development,lag_change,254,18.99736,69
+Office,persistence,238,11.64834,0
+Office,two_year_mean,238,13.28433,91
+Office,lag_change,238,12.36626,104
+Retail,persistence,117,25.65059,0
+Retail,two_year_mean,117,31.80135,41
+Retail,lag_change,117,31.40950,30
+All,persistence,693,17.12046,0
+All,two_year_mean,693,20.49808,268
+All,lag_change,693,19.77679,219
