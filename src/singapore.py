@@ -122,6 +122,13 @@ def compare(g):
     for start in (2019, 2021, 2022, 2023):
         add(matched(g, start, 2024), start, 2024, "regular")
     add(matched(g, 2022, 2024, False), 2022, 2024, "all labels")
+    relaxed = g[
+        ~g.degree.str.contains(r"Cum Laude|\bLaws?\b|Pharmacy|Medicine|Architecture", case=False)
+    ].copy()
+    relaxed.degree = relaxed.degree.str.replace(r"[#^*]", "", regex=True).str.strip()
+    if relaxed.duplicated(["year"] + KEY).any():
+        raise ValueError("Ambiguous relaxed link")
+    add(matched(relaxed, 2022, 2024, False), 2022, 2024, "ignore footnote markers")
     x = matched(g, 2022, 2024)
     for uni in sorted(x.university.unique()):
         add(x[x.university != uni], 2022, 2024, "exclude " + uni)

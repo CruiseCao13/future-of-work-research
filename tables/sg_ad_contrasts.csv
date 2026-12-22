@@ -1,0 +1,11 @@
+sample,cohort,ads,employers,largest_count,python_or_sql,firms_mentioning,ad_share_pct,equal_employer_pct
+inclusive,Data engineering,12,5,6,7,5,58.33,80.0
+inclusive,Data science,16,7,7,14,6,87.5,80.95
+inclusive,Finance,515,26,129,192,19,37.28,40.45
+inclusive,Industrial and physical systems,69,8,15,19,4,27.54,18.7
+inclusive,Logistics,16,3,10,1,1,6.25,11.11
+strict,Data engineering,10,4,6,5,4,50.0,70.83
+strict,Data science,13,6,7,12,5,92.31,83.33
+strict,Finance,301,25,98,95,18,31.56,41.25
+strict,Industrial and physical systems,57,6,15,18,4,31.58,24.98
+strict,Logistics,16,3,10,1,1,6.25,11.11

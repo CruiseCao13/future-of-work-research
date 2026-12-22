@@ -1,0 +1,13 @@
+source_id,pass,financial_services,age_band,current_at_2026_12_22,new_from_2027_01_01,renewals_expiring_from_2028_01_01
+S-EP,EP,0,23 and below,5600,6000,6000
+S-EP,EP,0,30,7223,7750,7750
+S-EP,EP,0,45 and above,10700,11500,11500
+S-EP,EP,1,23 and below,6200,6600,6600
+S-EP,EP,1,30,7982,8541,8541
+S-EP,EP,1,45 and above,11800,12700,12700
+S-SP,S Pass,0,23 and below,3300,3600,3600
+S-SP,S Pass,0,30,3777,4077,4077
+S-SP,S Pass,0,45 and above,4800,5100,5100
+S-SP,S Pass,1,23 and below,3800,4000,4000
+S-SP,S Pass,1,30,4389,4525,4525
+S-SP,S Pass,1,45 and above,5650,5650,5650
