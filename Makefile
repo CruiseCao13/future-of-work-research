@@ -28,6 +28,7 @@ analyse:
 	$(P) -m src.contrasts
 	$(P) -m src.industry.analyse
 	$(P) -m src.comparison.analyse
+	$(P) -m src.profiles
 	$(P) -m src.scenarios.compare
 
 figures:

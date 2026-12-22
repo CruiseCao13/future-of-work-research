@@ -64,7 +64,7 @@ def summary():
             "external_peer_review": "none",
         },
         "resume": "NEXT_STEPS.md",
-        "version_control": "Use release ref or updates/release-0.1.0.md for immutable revision.",
+        "version_control": "See updates/release-0.1.0.md for the analytical revision and the published release tag for the full package.",
     }
     Path("research_state.json").write_text(json.dumps(state, indent=2) + "\n")
     print(

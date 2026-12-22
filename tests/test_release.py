@@ -10,7 +10,7 @@ from src.validation.links import check
 def test_catalogue():
     sources, claims = validate()
     assert len({x["url"] for x in sources}) == len(sources)
-    assert len(claims) >= 89
+    assert len(claims) == 90
 
 
 def test_links():

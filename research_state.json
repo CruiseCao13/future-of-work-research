@@ -34,7 +34,7 @@
   "source_records": 143,
   "source_hashes": 111,
   "board_sources": 85,
-  "claim_records": 89,
+  "claim_records": 90,
   "jobs": {
     "ads": 1017,
     "employers": 85,
@@ -75,7 +75,7 @@
   "role_proxies": 50,
   "us_detailed": 831,
   "figure_count": 21,
-  "table_count": 46,
+  "table_count": 47,
   "checkpoints": {
     "analysis": "executed",
     "salary_association": "blocked",
@@ -85,5 +85,5 @@
     "external_peer_review": "none"
   },
   "resume": "NEXT_STEPS.md",
-  "version_control": "Use release ref or updates/release-0.1.0.md for immutable revision."
+  "version_control": "See updates/release-0.1.0.md for the analytical revision and the published release tag for the full package."
 }

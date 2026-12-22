@@ -51,6 +51,12 @@ Existing workplace automation may correlate with projected growth without causin
 
 The [50 study titles](../tables/comparison_roles.csv) map to 33 candidate US occupation profiles and 26 parent codes. Some correspond to narrow specialisms inside the same broad category. Attaching a separate growth estimate to each would multiply the appearance of evidence. A decline in the programmer category could also reflect changing boundaries with development work. These US projections do not identify structural demand in Singapore, and no extension through 2036 is made.
 
+## How much of the 50-role list can be observed locally?
+
+The [role evidence table](../tables/role_evidence.csv) places the 50 study labels alongside the US profile definition, selected task, parent education and training, Singapore ad counts and, where the official label matches, local SSOC, ISCO and wage quartiles. All 50 have a candidate definition, 46 a rated task. Only 17 phrases occur intact in a sampled ad title and 13 match a whole MOM wage label after one spelling normalisation. These are different selection rules. For example, software engineer occurs in 67 ads, 58 under strict geography. The official wage category software developer is related but differently named, so the automatic link stays blank.
+
+The [title screen](../src/profiles.py) searches a lower-case word-boundary phrase anywhere in a normalised title. It can include a manager hiring for a team or miss abbreviations and different word orders. Counts can overlap and zero means no literal match. Inspect the supplied ad IDs before interpreting a role. Keep US parent characteristics distinct from local hiring conditions. A shared occupation boundary does not establish identical tasks or compensation.
+
 ## Conclusion and references
 
 Track net change and replacement opportunities separately. Treat access as a question about credentials, workplace training and firms' actual selection, and abandon rankings that fail under relevant constraints. [Comparison claims C12–C15](../data/metadata/comparison_claims.csv) provide an audit trail.
