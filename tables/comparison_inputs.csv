@@ -1,0 +1,116 @@
+nem,occupation,jobs_2025_k,jobs_2035_k,share_2025_pct,share_2035_pct,change_k,growth_pct,self_employed_pct,openings_annual_k,wage_median_usd,education,experience,training
+13-1011,"Agents and business managers of artists, performers, and athletes",26.9,29.5,0,0,2.6,9.7,45.4,2.4,82890,Bachelor's degree,Less than 5 years,None
+13-1031,"Claims adjusters, examiners, and investigators",376.1,355.5,0.2,0.2,-20.6,-5.5,1.6,20.9,78000,High school diploma or equivalent,None,Long-term on-the-job training
+13-1032,"Insurance appraisers, auto damage",13.5,12.4,0,0,-1.2,-8.7,2,0.7,78240,Postsecondary nondegree award,None,Moderate-term on-the-job training
+13-1041,Compliance officers,436.4,453.1,0.3,0.3,16.7,3.8,0.7,32.7,80730,Bachelor's degree,None,Moderate-term on-the-job training
+13-1051,Cost estimators,226.4,219.5,0.1,0.1,-6.9,-3.1,1.3,17.6,78740,Bachelor's degree,None,Moderate-term on-the-job training
+13-1071,Human resources specialists,939.7,999.7,0.6,0.6,60.1,6.4,1.1,73.7,75940,Bachelor's degree,None,None
+13-1075,Labor relations specialists,66.3,67.7,0,0,1.4,2.1,1.2,4.8,95420,Bachelor's degree,Less than 5 years,None
+13-1081,Logisticians,255.1,300,0.1,0.2,44.9,17.6,1.2,26.6,82320,Bachelor's degree,None,None
+13-1082,Project management specialists,1094.3,1167.4,0.6,0.7,73.2,6.7,1.2,76.5,102320,Bachelor's degree,None,None
+13-1111,Management analysts,1077.1,1186.3,0.6,0.7,109.2,10.1,14,94.1,101860,Bachelor's degree,Less than 5 years,None
+13-1121,"Meeting, convention, and event planners",172.1,182.1,0.1,0.1,10,5.8,10.1,16.8,61160,Bachelor's degree,None,None
+13-1131,Fundraisers,140.9,148.7,0.1,0.1,7.8,5.5,0.5,10,72550,Bachelor's degree,None,None
+13-1141,"Compensation, benefits, and job analysis specialists",118.1,125.2,0.1,0.1,7.1,6,,9,78210,Bachelor's degree,Less than 5 years,None
+13-1151,Training and development specialists,472.5,523.7,0.3,0.3,51.1,10.8,0.6,46,69280,Bachelor's degree,Less than 5 years,None
+13-1161,Market research analysts and marketing specialists,952.7,1019,0.6,0.6,66.3,7,3.8,82,78760,Bachelor's degree,None,None
+13-2011,Accountants and auditors,1595.2,1674.6,0.9,1,79.4,5,5.5,115.3,83680,Bachelor's degree,None,None
+13-2031,Budget analysts,50.4,51.3,0,0,1,1.9,0.8,2.9,91640,Bachelor's degree,None,None
+13-2041,Credit analysts,64.7,61.9,0,0,-2.8,-4.3,,3.1,83510,Bachelor's degree,None,None
+13-2051,Financial and investment analysts,377.2,404.3,0.2,0.2,27.1,7.2,2.2,24.7,102740,Bachelor's degree,None,None
+13-2052,Personal financial advisors,299.4,303.5,0.2,0.2,4.1,1.4,9.7,17.1,105070,Bachelor's degree,None,Long-term on-the-job training
+13-2053,Insurance underwriters,125.6,120.8,0.1,0.1,-4.8,-3.8,0.4,6.8,81370,Bachelor's degree,None,Moderate-term on-the-job training
+13-2054,Financial risk specialists,66,70.8,0,0,4.9,7.4,0.5,4.8,117330,Bachelor's degree,None,None
+13-2061,Financial examiners,70,76.5,0,0,6.5,9.3,,4.5,94160,Bachelor's degree,None,Long-term on-the-job training
+13-2071,Credit counselors,31.2,32.3,0,0,1,3.3,0.9,2,52230,Bachelor's degree,None,Moderate-term on-the-job training
+13-2072,Loan officers,283,286,0.2,0.2,3.1,1.1,1.4,17.1,76690,Bachelor's degree,Less than 5 years,Moderate-term on-the-job training
+13-2081,"Tax examiners and collectors, and revenue agents",60.1,59.5,0,0,-0.6,-1,,4.4,62370,Bachelor's degree,None,Moderate-term on-the-job training
+13-2082,Tax preparers,95.8,100.3,0.1,0.1,4.5,4.7,17.6,9.4,54920,High school diploma or equivalent,None,Moderate-term on-the-job training
+15-1211,Computer systems analysts,544.4,587.2,0.3,0.3,42.9,7.9,2.6,32.9,105850,Bachelor's degree,None,None
+15-1212,Information security analysts,192.9,233.4,0.1,0.1,40.6,21,0.2,14.1,129180,Bachelor's degree,Less than 5 years,None
+15-1221,Computer and information research scientists,38.6,47,0,0,8.4,21.8,,2.9,140300,Master's degree,None,None
+15-1231,Computer network support specialists,152.5,154.4,0.1,0.1,1.9,1.2,2.5,9,76220,Associate's degree,None,Moderate-term on-the-job training
+15-1232,Computer user support specialists,750.6,724.4,0.4,0.4,-26.2,-3.5,2.5,39.7,61860,"Some college, no degree",None,Moderate-term on-the-job training
+15-1241,Computer network architects,181.8,195.8,0.1,0.1,14.1,7.7,0.4,9.6,134050,Bachelor's degree,5 years or more,None
+15-1242,Database administrators,75,74.9,0,0,-0.1,-0.1,1.8,3.3,104620,Bachelor's degree,None,None
+15-1243,Database architects,69.5,76,0,0,6.5,9.4,2.1,3.9,139500,Bachelor's degree,Less than 5 years,None
+15-1244,Network and computer systems administrators,323.6,310.4,0.2,0.2,-13.2,-4.1,0.2,13.4,99130,Bachelor's degree,None,None
+15-1251,Computer programmers,110.8,102.7,0.1,0.1,-8.1,-7.3,14.6,4.4,100390,Bachelor's degree,None,None
+15-1252,Software developers,1717.8,1892.6,1,1.1,174.7,10.2,1.5,95.3,135980,Bachelor's degree,None,None
+15-1253,Software quality assurance analysts and testers,187.6,198.2,0.1,0.1,10.6,5.7,,10.7,104300,Bachelor's degree,None,None
+15-1254,Web developers,87.4,90.6,0.1,0.1,3.3,3.8,17.5,5.3,92650,Bachelor's degree,None,None
+15-1255,Web and digital interface designers,132.7,140.8,0.1,0.1,8,6,13.3,8.3,104000,Bachelor's degree,None,None
+15-2011,Actuaries,31.2,34.1,0,0,2.9,9.2,,1.5,130000,Bachelor's degree,None,Long-term on-the-job training
+15-2031,Operations research analysts,113.1,126.6,0.1,0.1,13.5,11.9,,7.5,88940,Bachelor's degree,None,None
+15-2041,Statisticians,31.3,34.7,0,0,3.4,11,1.3,1.9,105650,Master's degree,None,None
+15-2051,Data scientists,275.6,371,0.2,0.2,95.4,34.6,1.9,24.8,120230,Bachelor's degree,None,None
+17-1011,"Architects, except landscape and naval",124.6,129.9,0.1,0.1,5.3,4.3,14,6.9,99280,Bachelor's degree,None,Internship/residency
+17-1012,Landscape architects,23.5,24.5,0,0,1,4.4,16.7,1.7,79870,Bachelor's degree,None,Internship/residency
+17-1021,Cartographers and photogrammetrists,14.7,15.7,0,0,1.1,7.4,1.2,0.9,81390,Bachelor's degree,None,None
+17-1022,Surveyors,52,55,0,0,3,5.8,2.1,3.1,75440,Bachelor's degree,None,Internship/residency
+17-2011,Aerospace engineers,68.7,74.4,0,0,5.7,8.3,0.2,3.8,134960,Bachelor's degree,None,None
+17-2031,Bioengineers and biomedical engineers,23.8,25.7,0,0,1.8,7.6,,1.2,109370,Bachelor's degree,None,None
+17-2041,Chemical engineers,21.9,22.9,0,0,1,4.7,2.4,1.1,125040,Bachelor's degree,None,None
+17-2051,Civil engineers,380.6,405.1,0.2,0.2,24.5,6.4,1.9,22.7,100840,Bachelor's degree,None,None
+17-2061,Computer hardware engineers,76.1,83,0,0,6.9,9.1,,4.1,161740,Bachelor's degree,None,None
+17-2071,Electrical engineers,199.7,219.5,0.1,0.1,19.8,9.9,0.5,11.4,120630,Bachelor's degree,None,None
+17-2072,"Electronics engineers, except computer",98.2,101.8,0.1,0.1,3.6,3.7,0.4,4.9,130220,Bachelor's degree,None,None
+17-2081,Environmental engineers,39.1,41.6,0,0,2.4,6.3,,2.3,107110,Bachelor's degree,None,None
+17-2111,"Health and safety engineers, except mining safety engineers and inspectors",22.3,23.5,0,0,1.2,5.4,0.3,1.2,115160,Bachelor's degree,None,None
+17-2112,Industrial engineers,365.1,410.6,0.2,0.2,45.4,12.4,0.3,23.1,102440,Bachelor's degree,None,None
+17-2131,Materials engineers,23.8,25.6,0,0,1.8,7.5,3.7,1.3,112860,Bachelor's degree,None,None
+17-2141,Mechanical engineers,298.5,332,0.2,0.2,33.5,11.2,0.5,17.8,104110,Bachelor's degree,None,None
+17-2161,Nuclear engineers,16.6,16.6,0,0,0.1,0.4,5.7,0.8,133970,Bachelor's degree,None,None
+17-2171,Petroleum engineers,18.5,18.8,0,0,0.4,2,1.7,1,144910,Bachelor's degree,None,None
+17-3011,Architectural and civil drafters,104.1,109.5,0.1,0.1,5.4,5.2,0.4,9.1,66150,Associate's degree,None,None
+17-3012,Electrical and electronics drafters,18.9,18.2,0,0,-0.6,-3.4,5,1.4,76870,Associate's degree,None,None
+17-3013,Mechanical drafters,42.1,39.6,0,0,-2.5,-6,5.1,2.9,71550,Associate's degree,None,None
+17-3021,Aerospace engineering and operations technologists and technicians,11.6,12.9,0,0,1.4,11.9,1.2,1.1,82890,Associate's degree,None,None
+17-3022,Civil engineering technologists and technicians,70.9,73.2,0,0,2.3,3.2,0.7,6.1,64950,Associate's degree,None,None
+17-3023,Electrical and electronic engineering technologists and technicians,96.9,99.2,0.1,0.1,2.3,2.4,1.4,8.1,78190,Associate's degree,None,None
+17-3024,Electro-mechanical and mechatronics technologists and technicians,15.7,16.2,0,0,0.4,2.6,1.2,1.4,73900,Associate's degree,None,None
+17-3025,Environmental engineering technologists and technicians,12.5,12.9,0,0,0.4,3.1,1,1.1,59920,Associate's degree,None,None
+17-3026,Industrial engineering technologists and technicians,76.7,79,0,0,2.4,3.1,1.2,6.6,66120,Associate's degree,None,None
+17-3027,Mechanical engineering technologists and technicians,36.9,37.4,0,0,0.5,1.3,1.2,3.1,74510,Associate's degree,None,None
+17-3028,Calibration technologists and technicians,17,17.8,0,0,0.8,4.8,1.2,1.5,67820,Associate's degree,None,None
+17-3031,Surveying and mapping technicians,58.8,62.2,0,0,3.4,5.8,1.1,6.9,54240,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-1011,"First-line supervisors of mechanics, installers, and repairers",629,654.5,0.4,0.4,25.5,4.1,0.5,48.9,79860,High school diploma or equivalent,Less than 5 years,None
+49-2011,"Computer, automated teller, and office machine repairers",72.1,69.9,0,0,-2.1,-3,8.6,6.1,47810,"Some college, no degree",None,Short-term on-the-job training
+49-2021,"Radio, cellular, and tower equipment installers and repairers",11.3,11.4,0,0,0.1,1.2,0.7,1,63520,Associate's degree,None,Moderate-term on-the-job training
+49-2022,"Telecommunications equipment installers and repairers, except line installers",143.1,138.4,0.1,0.1,-4.7,-3.3,0.8,11.3,63890,Postsecondary nondegree award,None,Moderate-term on-the-job training
+49-2091,Avionics technicians,19.8,21.6,0,0,1.9,9.4,4.2,1.7,82280,Postsecondary nondegree award,None,None
+49-2092,"Electric motor, power tool, and related repairers",16.1,16.8,0,0,0.7,4.4,3.4,1.4,56210,High school diploma or equivalent,Less than 5 years,Moderate-term on-the-job training
+49-2094,"Electrical and electronics repairers, commercial and industrial equipment",65.5,65.7,0,0,0.2,0.3,,4.7,74090,Postsecondary nondegree award,None,Long-term on-the-job training
+49-2095,"Electrical and electronics repairers, powerhouse, substation, and relay",20.9,22.9,0,0,2,9.7,,1.8,103020,Postsecondary nondegree award,Less than 5 years,Moderate-term on-the-job training
+49-2097,Audiovisual equipment installers and repairers,22.4,23.4,0,0,1.1,4.8,10.1,2.2,52600,Postsecondary nondegree award,None,Short-term on-the-job training
+49-2098,Security and fire alarm systems installers,86.3,92.1,0.1,0.1,5.9,6.8,0.9,8.5,60070,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-3011,Aircraft mechanics and service technicians,140,147.6,0.1,0.1,7.5,5.4,0.8,11.4,79870,Postsecondary nondegree award,None,None
+49-3021,Automotive body and related repairers,163.2,169.3,0.1,0.1,6.1,3.7,8.5,12.6,54890,High school diploma or equivalent,None,Long-term on-the-job training
+49-3022,Automotive glass installers and repairers,22.6,23.9,0,0,1.3,5.7,10.2,1.3,47630,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-3023,Automotive service technicians and mechanics,825.8,866.7,0.5,0.5,40.9,5,14.6,66.2,50620,Postsecondary nondegree award,None,Short-term on-the-job training
+49-3031,Bus and truck mechanics and diesel engine specialists,316,327.4,0.2,0.2,11.4,3.6,5.9,24.4,61770,High school diploma or equivalent,None,Long-term on-the-job training
+49-3041,Farm equipment mechanics and service technicians,41.9,46.4,0,0,4.5,10.7,1.8,3.7,56550,High school diploma or equivalent,None,Long-term on-the-job training
+49-3042,"Mobile heavy equipment mechanics, except engines",180.3,192.5,0.1,0.1,12.1,6.7,1.8,15,65510,High school diploma or equivalent,None,Long-term on-the-job training
+49-3043,Rail car repairers,20.1,20.6,0,0,0.5,2.6,1.9,1.6,67530,High school diploma or equivalent,None,Long-term on-the-job training
+49-3051,Motorboat mechanics and service technicians,25,26.2,0,0,1.2,4.9,7.3,2.6,57550,High school diploma or equivalent,None,Long-term on-the-job training
+49-3052,Motorcycle mechanics,14.2,14.5,0,0,0.3,2.1,7.5,1.4,48580,Postsecondary nondegree award,None,Short-term on-the-job training
+49-3053,Outdoor power equipment and other small engine mechanics,38.3,39.2,0,0,0.9,2.3,7.2,3.8,47880,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-3091,Bicycle repairers,12.2,11.5,0,0,-0.7,-5.7,2.5,1.2,42780,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-3092,Recreational vehicle service technicians,17.5,19.2,0,0,1.7,9.7,2.5,2.2,52000,High school diploma or equivalent,None,Long-term on-the-job training
+49-3093,Tire repairers and changers,112.2,116,0.1,0.1,3.8,3.4,2.4,12.9,37710,High school diploma or equivalent,None,Short-term on-the-job training
+49-9011,Mechanical door repairers,28.4,30.3,0,0,1.8,6.4,3.9,2.1,55720,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-9012,"Control and valve installers and repairers, except mechanical door",50.4,52.6,0,0,2.2,4.3,3.2,3.6,74340,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",440.9,489.1,0.3,0.3,48.2,10.9,6.3,40.6,61010,Postsecondary nondegree award,None,Long-term on-the-job training
+49-9031,Home appliance repairers,40.5,41.3,0,0,0.8,1.9,20.3,2.8,50990,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-9041,Industrial machinery mechanics,446.9,526.6,0.3,0.3,79.7,17.8,1.3,44.4,64520,High school diploma or equivalent,None,Long-term on-the-job training
+49-9043,"Maintenance workers, machinery",59.7,58.6,0,0,-1.2,-1.9,0.3,4.4,60850,High school diploma or equivalent,None,Long-term on-the-job training
+49-9044,Millwrights,40.7,41,0,0,0.4,0.9,,3.2,65700,High school diploma or equivalent,None,Apprenticeship
+49-9051,Electrical power-line installers and repairers,131.9,145.5,0.1,0.1,13.6,10.3,0.3,10.9,95320,High school diploma or equivalent,None,Long-term on-the-job training
+49-9052,Telecommunications line installers and repairers,103.4,99.9,0.1,0.1,-3.5,-3.4,4.9,8,74330,High school diploma or equivalent,None,Long-term on-the-job training
+49-9062,Medical equipment repairers,71.8,80.9,0,0,9.1,12.6,8.5,8.2,61660,Associate's degree,None,Moderate-term on-the-job training
+49-9071,"Maintenance and repair workers, general",1621.8,1690.5,1,1,68.6,4.2,0.9,148.7,49590,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-9081,Wind turbine service technicians,11.8,15.3,0,0,3.5,29.5,14.7,1.5,64120,Postsecondary nondegree award,None,Long-term on-the-job training
+49-9091,"Coin, vending, and amusement machine servicers and repairers",34.7,33.5,0,0,-1.2,-3.4,23.4,3.8,47450,High school diploma or equivalent,None,Short-term on-the-job training
+49-9094,Locksmiths and safe repairers,18.7,16.5,0,0,-2.2,-11.7,18.5,1.2,51320,High school diploma or equivalent,None,Long-term on-the-job training
+49-9096,Riggers,22.5,23.4,0,0,0.9,3.9,,1.7,62640,High school diploma or equivalent,None,Moderate-term on-the-job training
+49-9098,"Helpers--installation, maintenance, and repair workers",97.1,102.2,0.1,0.1,5.1,5.3,1.3,13.6,39630,High school diploma or equivalent,None,Short-term on-the-job training

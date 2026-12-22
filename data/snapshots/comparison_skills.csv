@@ -1,0 +1,2245 @@
+onet,element,name,importance,date,source,suppress,domain
+13-1041.00,2.A.1.a,Reading Comprehension,4.0,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.1.b,Active Listening,3.75,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.1.c,Writing,3.75,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.1.d,Speaking,3.88,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.1.e,Mathematics,2.12,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.1.f,Science,1.0,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.2.a,Critical Thinking,3.5,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.2.b,Active Learning,3.0,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.2.c,Learning Strategies,2.88,08/2024,Analyst,N,essential_skills
+13-1041.00,2.A.2.d,Monitoring,3.38,08/2024,Analyst,N,essential_skills
+13-1081.02,2.A.1.a,Reading Comprehension,4.0,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.1.b,Active Listening,3.88,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.1.c,Writing,3.38,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.1.d,Speaking,3.75,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.1.e,Mathematics,3.0,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.1.f,Science,1.75,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.2.a,Critical Thinking,4.0,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.2.b,Active Learning,3.12,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.2.c,Learning Strategies,2.75,08/2020,Analyst,N,essential_skills
+13-1081.02,2.A.2.d,Monitoring,3.75,08/2020,Analyst,N,essential_skills
+13-1161.00,2.A.1.a,Reading Comprehension,4.0,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.1.b,Active Listening,4.0,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.1.c,Writing,4.0,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.1.d,Speaking,3.88,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.1.e,Mathematics,3.12,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.1.f,Science,2.0,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.2.a,Critical Thinking,4.0,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.2.b,Active Learning,3.75,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.2.c,Learning Strategies,2.88,08/2026,Analyst,N,essential_skills
+13-1161.00,2.A.2.d,Monitoring,3.12,08/2026,Analyst,N,essential_skills
+13-2099.01,2.A.1.a,Reading Comprehension,4.0,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.1.b,Active Listening,3.75,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.1.c,Writing,3.5,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.1.d,Speaking,3.75,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.1.e,Mathematics,4.38,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.1.f,Science,1.88,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.2.a,Critical Thinking,4.12,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.2.b,Active Learning,3.75,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.2.c,Learning Strategies,3.0,08/2023,Analyst,N,essential_skills
+13-2099.01,2.A.2.d,Monitoring,3.0,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.a,Reading Comprehension,3.88,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.b,Active Listening,3.75,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.c,Writing,3.38,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.d,Speaking,4.0,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.e,Mathematics,3.0,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.1.f,Science,2.25,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.2.a,Critical Thinking,3.75,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.2.b,Active Learning,3.62,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.2.c,Learning Strategies,3.12,08/2023,Analyst,N,essential_skills
+15-1211.00,2.A.2.d,Monitoring,3.38,08/2023,Analyst,N,essential_skills
+15-1221.00,2.A.1.a,Reading Comprehension,3.75,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.1.b,Active Listening,3.75,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.1.c,Writing,3.38,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.1.d,Speaking,3.5,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.1.e,Mathematics,3.38,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.1.f,Science,3.12,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.2.a,Critical Thinking,4.0,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.2.b,Active Learning,3.5,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.2.c,Learning Strategies,3.0,08/2019,Analyst,N,essential_skills
+15-1221.00,2.A.2.d,Monitoring,3.12,08/2019,Analyst,N,essential_skills
+15-1243.00,2.A.1.a,Reading Comprehension,3.88,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.1.b,Active Listening,3.5,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.1.c,Writing,3.12,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.1.d,Speaking,3.5,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.1.e,Mathematics,3.0,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.1.f,Science,1.88,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.2.a,Critical Thinking,3.88,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.2.b,Active Learning,3.25,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.2.c,Learning Strategies,2.88,08/2023,Analyst,N,essential_skills
+15-1243.00,2.A.2.d,Monitoring,3.12,08/2023,Analyst,N,essential_skills
+15-1243.01,2.A.1.a,Reading Comprehension,3.88,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.1.b,Active Listening,3.5,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.1.c,Writing,3.25,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.1.d,Speaking,3.38,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.1.e,Mathematics,3.0,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.1.f,Science,1.88,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.2.a,Critical Thinking,3.88,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.2.b,Active Learning,3.0,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.2.c,Learning Strategies,2.62,08/2018,Analyst,N,essential_skills
+15-1243.01,2.A.2.d,Monitoring,2.88,08/2018,Analyst,N,essential_skills
+15-1252.00,2.A.1.a,Reading Comprehension,3.5,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.1.b,Active Listening,3.38,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.1.c,Writing,3.25,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.1.d,Speaking,3.12,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.1.e,Mathematics,2.75,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.1.f,Science,2.12,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.2.a,Critical Thinking,3.88,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.2.b,Active Learning,3.5,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.2.c,Learning Strategies,2.62,08/2025,Analyst,N,essential_skills
+15-1252.00,2.A.2.d,Monitoring,3.0,08/2025,Analyst,N,essential_skills
+15-1299.08,2.A.1.a,Reading Comprehension,4.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.1.b,Active Listening,4.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.1.c,Writing,3.88,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.1.d,Speaking,3.88,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.1.e,Mathematics,3.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.1.f,Science,3.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.2.a,Critical Thinking,4.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.2.b,Active Learning,3.62,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.2.c,Learning Strategies,3.0,08/2024,Analyst,N,essential_skills
+15-1299.08,2.A.2.d,Monitoring,3.5,08/2024,Analyst,N,essential_skills
+15-1299.09,2.A.1.a,Reading Comprehension,4.0,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.1.b,Active Listening,4.0,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.1.c,Writing,4.0,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.1.d,Speaking,3.88,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.1.e,Mathematics,2.88,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.1.f,Science,2.12,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.2.a,Critical Thinking,4.12,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.2.b,Active Learning,3.38,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.2.c,Learning Strategies,3.0,08/2019,Analyst,N,essential_skills
+15-1299.09,2.A.2.d,Monitoring,3.62,08/2019,Analyst,N,essential_skills
+15-2011.00,2.A.1.a,Reading Comprehension,4.12,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.1.b,Active Listening,4.0,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.1.c,Writing,3.88,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.1.d,Speaking,3.88,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.1.e,Mathematics,4.38,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.1.f,Science,1.88,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.2.a,Critical Thinking,4.0,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.2.b,Active Learning,3.38,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.2.c,Learning Strategies,2.75,08/2026,Analyst,N,essential_skills
+15-2011.00,2.A.2.d,Monitoring,3.0,08/2026,Analyst,N,essential_skills
+15-2031.00,2.A.1.a,Reading Comprehension,4.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.1.b,Active Listening,4.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.1.c,Writing,4.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.1.d,Speaking,4.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.1.e,Mathematics,4.5,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.1.f,Science,3.25,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.2.a,Critical Thinking,4.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.2.b,Active Learning,3.88,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.2.c,Learning Strategies,3.0,08/2024,Analyst,N,essential_skills
+15-2031.00,2.A.2.d,Monitoring,2.88,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.a,Reading Comprehension,4.0,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.b,Active Listening,3.88,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.c,Writing,3.75,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.d,Speaking,3.88,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.e,Mathematics,4.88,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.1.f,Science,3.5,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.2.a,Critical Thinking,4.0,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.2.b,Active Learning,3.75,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.2.c,Learning Strategies,3.12,08/2024,Analyst,N,essential_skills
+15-2041.00,2.A.2.d,Monitoring,3.0,08/2024,Analyst,N,essential_skills
+15-2051.00,2.A.1.a,Reading Comprehension,3.88,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.1.b,Active Listening,3.5,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.1.c,Writing,3.5,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.1.d,Speaking,3.62,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.1.e,Mathematics,4.38,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.1.f,Science,2.5,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.2.a,Critical Thinking,4.25,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.2.b,Active Learning,3.62,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.2.c,Learning Strategies,2.75,08/2026,Analyst,N,essential_skills
+15-2051.00,2.A.2.d,Monitoring,3.25,08/2026,Analyst,N,essential_skills
+15-2051.01,2.A.1.a,Reading Comprehension,4.0,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.1.b,Active Listening,3.88,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.1.c,Writing,3.75,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.1.d,Speaking,3.88,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.1.e,Mathematics,3.5,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.1.f,Science,1.62,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.2.a,Critical Thinking,3.88,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.2.b,Active Learning,3.88,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.2.c,Learning Strategies,3.0,08/2024,Analyst,N,essential_skills
+15-2051.01,2.A.2.d,Monitoring,3.12,08/2024,Analyst,N,essential_skills
+17-2041.00,2.A.1.a,Reading Comprehension,4.0,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.1.b,Active Listening,3.25,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.1.c,Writing,3.12,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.1.d,Speaking,3.5,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.1.e,Mathematics,3.75,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.1.f,Science,4.12,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.2.a,Critical Thinking,4.12,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.2.b,Active Learning,3.88,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.2.c,Learning Strategies,2.88,08/2025,Analyst,N,essential_skills
+17-2041.00,2.A.2.d,Monitoring,3.12,08/2025,Analyst,N,essential_skills
+17-2051.01,2.A.1.a,Reading Comprehension,4.0,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.1.b,Active Listening,3.75,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.1.c,Writing,4.0,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.1.d,Speaking,4.0,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.1.e,Mathematics,3.88,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.1.f,Science,3.0,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.2.a,Critical Thinking,4.0,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.2.b,Active Learning,3.25,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.2.c,Learning Strategies,3.12,08/2023,Analyst,N,essential_skills
+17-2051.01,2.A.2.d,Monitoring,3.25,08/2023,Analyst,N,essential_skills
+17-2061.00,2.A.1.a,Reading Comprehension,4.0,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.1.b,Active Listening,3.88,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.1.c,Writing,3.88,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.1.d,Speaking,3.88,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.1.e,Mathematics,3.25,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.1.f,Science,2.88,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.2.a,Critical Thinking,4.0,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.2.b,Active Learning,3.75,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.2.c,Learning Strategies,2.88,08/2021,Analyst,N,essential_skills
+17-2061.00,2.A.2.d,Monitoring,3.12,08/2021,Analyst,N,essential_skills
+17-2071.00,2.A.1.a,Reading Comprehension,4.0,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.1.b,Active Listening,3.88,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.1.c,Writing,4.12,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.1.d,Speaking,3.88,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.1.e,Mathematics,3.38,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.1.f,Science,3.0,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.2.a,Critical Thinking,4.0,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.2.b,Active Learning,3.88,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.2.c,Learning Strategies,3.0,08/2023,Analyst,N,essential_skills
+17-2071.00,2.A.2.d,Monitoring,3.5,08/2023,Analyst,N,essential_skills
+17-2072.00,2.A.1.a,Reading Comprehension,4.0,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.1.b,Active Listening,3.75,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.1.c,Writing,3.5,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.1.d,Speaking,3.88,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.1.e,Mathematics,3.5,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.1.f,Science,3.0,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.2.a,Critical Thinking,4.0,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.2.b,Active Learning,3.12,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.2.c,Learning Strategies,3.0,08/2022,Analyst,N,essential_skills
+17-2072.00,2.A.2.d,Monitoring,3.38,08/2022,Analyst,N,essential_skills
+17-2112.00,2.A.1.a,Reading Comprehension,4.0,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.1.b,Active Listening,4.0,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.1.c,Writing,3.75,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.1.d,Speaking,3.88,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.1.e,Mathematics,3.25,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.1.f,Science,2.12,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.2.a,Critical Thinking,4.0,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.2.b,Active Learning,3.25,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.2.c,Learning Strategies,2.75,08/2020,Analyst,N,essential_skills
+17-2112.00,2.A.2.d,Monitoring,3.38,08/2020,Analyst,N,essential_skills
+17-2112.02,2.A.1.a,Reading Comprehension,4.12,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.1.b,Active Listening,3.88,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.1.c,Writing,4.0,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.1.d,Speaking,4.0,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.1.e,Mathematics,3.12,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.1.f,Science,3.75,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.2.a,Critical Thinking,4.0,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.2.b,Active Learning,3.25,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.2.c,Learning Strategies,3.0,08/2018,Analyst,N,essential_skills
+17-2112.02,2.A.2.d,Monitoring,3.88,08/2018,Analyst,N,essential_skills
+17-2112.03,2.A.1.a,Reading Comprehension,4.0,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.1.b,Active Listening,3.88,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.1.c,Writing,3.75,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.1.d,Speaking,3.88,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.1.e,Mathematics,4.0,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.1.f,Science,3.12,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.2.a,Critical Thinking,3.75,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.2.b,Active Learning,3.62,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.2.c,Learning Strategies,3.25,07/2017,Analyst,N,essential_skills
+17-2112.03,2.A.2.d,Monitoring,3.88,07/2017,Analyst,N,essential_skills
+17-2131.00,2.A.1.a,Reading Comprehension,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.1.b,Active Listening,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.1.c,Writing,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.1.d,Speaking,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.1.e,Mathematics,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.1.f,Science,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.2.a,Critical Thinking,4.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.2.b,Active Learning,3.75,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.2.c,Learning Strategies,3.0,08/2026,Analyst,N,essential_skills
+17-2131.00,2.A.2.d,Monitoring,3.25,08/2026,Analyst,N,essential_skills
+17-2141.00,2.A.1.a,Reading Comprehension,3.88,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.1.b,Active Listening,3.88,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.1.c,Writing,3.38,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.1.d,Speaking,3.38,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.1.e,Mathematics,3.75,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.1.f,Science,3.75,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.2.a,Critical Thinking,3.88,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.2.b,Active Learning,3.5,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.2.c,Learning Strategies,2.88,08/2024,Analyst,N,essential_skills
+17-2141.00,2.A.2.d,Monitoring,3.25,08/2024,Analyst,N,essential_skills
+17-2141.02,2.A.1.a,Reading Comprehension,4.0,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.1.b,Active Listening,3.75,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.1.c,Writing,3.88,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.1.d,Speaking,3.88,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.1.e,Mathematics,3.88,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.1.f,Science,3.25,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.2.a,Critical Thinking,4.12,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.2.b,Active Learning,3.38,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.2.c,Learning Strategies,2.88,08/2022,Analyst,N,essential_skills
+17-2141.02,2.A.2.d,Monitoring,3.12,08/2022,Analyst,N,essential_skills
+17-2199.03,2.A.1.a,Reading Comprehension,4.12,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.1.b,Active Listening,4.0,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.1.c,Writing,4.0,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.1.d,Speaking,3.88,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.1.e,Mathematics,3.88,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.1.f,Science,3.88,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.2.a,Critical Thinking,4.0,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.2.b,Active Learning,4.0,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.2.c,Learning Strategies,2.88,08/2026,Analyst,N,essential_skills
+17-2199.03,2.A.2.d,Monitoring,3.88,08/2026,Analyst,N,essential_skills
+17-2199.05,2.A.1.a,Reading Comprehension,3.75,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.1.b,Active Listening,3.62,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.1.c,Writing,3.75,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.1.d,Speaking,3.5,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.1.e,Mathematics,3.38,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.1.f,Science,3.12,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.2.a,Critical Thinking,3.75,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.2.b,Active Learning,3.12,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.2.c,Learning Strategies,3.12,08/2022,Analyst,N,essential_skills
+17-2199.05,2.A.2.d,Monitoring,3.38,08/2022,Analyst,N,essential_skills
+17-2199.08,2.A.1.a,Reading Comprehension,3.88,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.1.b,Active Listening,3.88,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.1.c,Writing,3.75,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.1.d,Speaking,3.25,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.1.e,Mathematics,3.75,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.1.f,Science,3.12,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.2.a,Critical Thinking,4.0,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.2.b,Active Learning,3.75,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.2.c,Learning Strategies,3.38,08/2018,Analyst,N,essential_skills
+17-2199.08,2.A.2.d,Monitoring,3.88,08/2018,Analyst,N,essential_skills
+19-3011.00,2.A.1.a,Reading Comprehension,4.12,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.1.b,Active Listening,4.0,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.1.c,Writing,4.0,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.1.d,Speaking,4.0,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.1.e,Mathematics,4.12,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.1.f,Science,1.88,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.2.a,Critical Thinking,4.12,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.2.b,Active Learning,3.75,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.2.c,Learning Strategies,3.12,08/2024,Analyst,N,essential_skills
+19-3011.00,2.A.2.d,Monitoring,3.12,08/2024,Analyst,N,essential_skills
+19-3099.01,2.A.1.a,Reading Comprehension,4.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.1.b,Active Listening,4.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.1.c,Writing,4.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.1.d,Speaking,4.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.1.e,Mathematics,3.38,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.1.f,Science,2.38,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.2.a,Critical Thinking,4.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.2.b,Active Learning,3.75,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.2.c,Learning Strategies,3.0,08/2023,Analyst,N,essential_skills
+19-3099.01,2.A.2.d,Monitoring,3.12,08/2023,Analyst,N,essential_skills
+53-4031.00,2.A.1.a,Reading Comprehension,3.12,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.1.b,Active Listening,3.5,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.1.c,Writing,3.0,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.1.d,Speaking,3.75,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.1.e,Mathematics,2.25,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.1.f,Science,1.5,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.2.a,Critical Thinking,3.62,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.2.b,Active Learning,3.0,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.2.c,Learning Strategies,2.75,07/2013,Analyst,N,essential_skills
+53-4031.00,2.A.2.d,Monitoring,3.75,07/2013,Analyst,N,essential_skills
+13-1041.00,2.B.1.a,Social Perceptiveness,3.5,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.1.b,Coordination,3.12,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.1.c,Persuasion,3.25,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.1.d,Negotiation,3.12,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.1.e,Instructing,2.88,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.1.f,Service Orientation,3.12,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.2.i,Complex Problem Solving,3.25,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.a,Operations Analysis,1.25,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.b,Technology Design,1.38,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.c,Equipment Selection,1.0,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.d,Installation,1.0,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.e,Programming,1.62,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.g,Operations Monitoring,2.12,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.h,Operation and Control,1.88,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.j,Equipment Maintenance,1.0,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.k,Troubleshooting,1.62,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.l,Repairing,1.0,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.3.m,Quality Control Analysis,2.12,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.4.e,Judgment and Decision Making,3.62,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.4.g,Systems Analysis,2.75,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.4.h,Systems Evaluation,2.62,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.5.a,Time Management,3.25,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.5.b,Management of Financial Resources,1.88,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.5.c,Management of Material Resources,1.88,08/2024,Analyst,N,transferable_skills
+13-1041.00,2.B.5.d,Management of Personnel Resources,2.75,08/2024,Analyst,N,transferable_skills
+13-1081.02,2.B.1.a,Social Perceptiveness,3.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.1.b,Coordination,3.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.1.c,Persuasion,2.88,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.1.d,Negotiation,2.88,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.1.e,Instructing,2.88,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.1.f,Service Orientation,3.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.2.i,Complex Problem Solving,3.88,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.a,Operations Analysis,2.12,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.b,Technology Design,1.88,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.c,Equipment Selection,1.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.d,Installation,1.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.e,Programming,2.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.g,Operations Monitoring,2.12,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.h,Operation and Control,1.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.j,Equipment Maintenance,1.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.k,Troubleshooting,1.5,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.l,Repairing,1.0,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.3.m,Quality Control Analysis,2.25,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.4.e,Judgment and Decision Making,3.62,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.4.g,Systems Analysis,3.75,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.4.h,Systems Evaluation,3.75,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.5.a,Time Management,3.25,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.5.b,Management of Financial Resources,2.5,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.5.c,Management of Material Resources,2.62,08/2020,Analyst,N,transferable_skills
+13-1081.02,2.B.5.d,Management of Personnel Resources,3.0,08/2020,Analyst,N,transferable_skills
+13-1161.00,2.B.1.a,Social Perceptiveness,3.12,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.1.b,Coordination,3.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.1.c,Persuasion,3.12,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.1.d,Negotiation,2.62,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.1.e,Instructing,2.5,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.1.f,Service Orientation,2.75,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.2.i,Complex Problem Solving,3.75,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.a,Operations Analysis,2.62,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.b,Technology Design,1.75,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.c,Equipment Selection,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.d,Installation,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.e,Programming,2.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.g,Operations Monitoring,1.75,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.h,Operation and Control,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.j,Equipment Maintenance,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.k,Troubleshooting,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.l,Repairing,1.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.3.m,Quality Control Analysis,1.5,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.4.e,Judgment and Decision Making,3.75,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.4.g,Systems Analysis,3.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.4.h,Systems Evaluation,3.12,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.5.a,Time Management,3.0,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.5.b,Management of Financial Resources,1.88,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.5.c,Management of Material Resources,1.88,08/2026,Analyst,N,transferable_skills
+13-1161.00,2.B.5.d,Management of Personnel Resources,2.62,08/2026,Analyst,N,transferable_skills
+13-2099.01,2.B.1.a,Social Perceptiveness,3.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.1.b,Coordination,3.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.1.c,Persuasion,3.12,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.1.d,Negotiation,2.88,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.1.e,Instructing,3.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.1.f,Service Orientation,2.88,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.2.i,Complex Problem Solving,3.88,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.a,Operations Analysis,2.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.b,Technology Design,1.88,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.c,Equipment Selection,1.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.d,Installation,1.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.e,Programming,2.62,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.g,Operations Monitoring,2.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.h,Operation and Control,1.12,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.j,Equipment Maintenance,1.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.k,Troubleshooting,1.12,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.l,Repairing,1.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.3.m,Quality Control Analysis,1.75,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.4.e,Judgment and Decision Making,3.75,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.4.g,Systems Analysis,3.25,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.4.h,Systems Evaluation,3.25,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.5.a,Time Management,3.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.5.b,Management of Financial Resources,2.88,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.5.c,Management of Material Resources,2.0,08/2023,Analyst,N,transferable_skills
+13-2099.01,2.B.5.d,Management of Personnel Resources,2.62,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.a,Social Perceptiveness,3.12,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.b,Coordination,3.12,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.c,Persuasion,2.75,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.d,Negotiation,2.5,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.e,Instructing,2.88,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.1.f,Service Orientation,3.0,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.2.i,Complex Problem Solving,3.38,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.a,Operations Analysis,3.0,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.b,Technology Design,2.88,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.c,Equipment Selection,2.25,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.d,Installation,1.62,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.e,Programming,3.25,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.g,Operations Monitoring,3.0,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.h,Operation and Control,2.5,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.j,Equipment Maintenance,1.88,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.k,Troubleshooting,3.12,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.l,Repairing,1.88,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.3.m,Quality Control Analysis,3.0,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.4.e,Judgment and Decision Making,3.62,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.4.g,Systems Analysis,3.75,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.4.h,Systems Evaluation,3.75,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.5.a,Time Management,3.12,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.5.b,Management of Financial Resources,2.12,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.5.c,Management of Material Resources,2.0,08/2023,Analyst,N,transferable_skills
+15-1211.00,2.B.5.d,Management of Personnel Resources,2.88,08/2023,Analyst,N,transferable_skills
+15-1221.00,2.B.1.a,Social Perceptiveness,3.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.1.b,Coordination,3.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.1.c,Persuasion,2.75,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.1.d,Negotiation,2.5,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.1.e,Instructing,3.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.1.f,Service Orientation,2.75,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.2.i,Complex Problem Solving,4.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.a,Operations Analysis,3.12,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.b,Technology Design,3.12,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.c,Equipment Selection,1.88,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.d,Installation,1.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.e,Programming,3.62,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.g,Operations Monitoring,2.62,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.h,Operation and Control,2.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.j,Equipment Maintenance,1.12,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.k,Troubleshooting,2.38,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.l,Repairing,1.12,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.3.m,Quality Control Analysis,2.38,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.4.e,Judgment and Decision Making,4.0,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.4.g,Systems Analysis,3.75,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.4.h,Systems Evaluation,3.62,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.5.a,Time Management,3.38,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.5.b,Management of Financial Resources,2.5,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.5.c,Management of Material Resources,2.25,08/2019,Analyst,N,transferable_skills
+15-1221.00,2.B.5.d,Management of Personnel Resources,2.88,08/2019,Analyst,N,transferable_skills
+15-1243.00,2.B.1.a,Social Perceptiveness,3.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.1.b,Coordination,3.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.1.c,Persuasion,2.88,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.1.d,Negotiation,2.62,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.1.e,Instructing,2.88,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.1.f,Service Orientation,3.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.2.i,Complex Problem Solving,3.88,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.a,Operations Analysis,3.12,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.b,Technology Design,3.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.c,Equipment Selection,1.62,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.d,Installation,1.62,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.e,Programming,3.38,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.g,Operations Monitoring,2.12,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.h,Operation and Control,1.75,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.j,Equipment Maintenance,1.12,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.k,Troubleshooting,1.88,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.l,Repairing,1.12,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.3.m,Quality Control Analysis,2.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.4.e,Judgment and Decision Making,3.88,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.4.g,Systems Analysis,3.75,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.4.h,Systems Evaluation,3.25,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.5.a,Time Management,3.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.5.b,Management of Financial Resources,2.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.5.c,Management of Material Resources,2.0,08/2023,Analyst,N,transferable_skills
+15-1243.00,2.B.5.d,Management of Personnel Resources,2.5,08/2023,Analyst,N,transferable_skills
+15-1243.01,2.B.1.a,Social Perceptiveness,3.0,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.1.b,Coordination,3.12,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.1.c,Persuasion,2.75,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.1.d,Negotiation,2.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.1.e,Instructing,2.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.1.f,Service Orientation,2.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.2.i,Complex Problem Solving,3.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.a,Operations Analysis,2.75,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.b,Technology Design,2.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.c,Equipment Selection,1.5,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.d,Installation,1.0,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.e,Programming,3.75,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.g,Operations Monitoring,2.5,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.h,Operation and Control,1.88,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.j,Equipment Maintenance,1.12,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.k,Troubleshooting,1.62,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.l,Repairing,1.12,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.3.m,Quality Control Analysis,2.38,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.4.e,Judgment and Decision Making,3.38,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.4.g,Systems Analysis,3.5,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.4.h,Systems Evaluation,3.25,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.5.a,Time Management,2.88,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.5.b,Management of Financial Resources,1.75,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.5.c,Management of Material Resources,1.88,08/2018,Analyst,N,transferable_skills
+15-1243.01,2.B.5.d,Management of Personnel Resources,2.12,08/2018,Analyst,N,transferable_skills
+15-1252.00,2.B.1.a,Social Perceptiveness,2.88,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.1.b,Coordination,3.0,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.1.c,Persuasion,2.75,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.1.d,Negotiation,2.62,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.1.e,Instructing,2.88,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.1.f,Service Orientation,2.88,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.2.i,Complex Problem Solving,3.38,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.a,Operations Analysis,3.25,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.b,Technology Design,3.38,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.c,Equipment Selection,2.12,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.d,Installation,1.88,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.e,Programming,4.0,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.g,Operations Monitoring,2.75,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.h,Operation and Control,2.0,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.j,Equipment Maintenance,1.25,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.k,Troubleshooting,2.62,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.l,Repairing,1.12,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.3.m,Quality Control Analysis,2.75,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.4.e,Judgment and Decision Making,3.62,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.4.g,Systems Analysis,3.5,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.4.h,Systems Evaluation,3.38,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.5.a,Time Management,3.12,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.5.b,Management of Financial Resources,1.75,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.5.c,Management of Material Resources,1.62,08/2025,Analyst,N,transferable_skills
+15-1252.00,2.B.5.d,Management of Personnel Resources,2.25,08/2025,Analyst,N,transferable_skills
+15-1299.08,2.B.1.a,Social Perceptiveness,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.1.b,Coordination,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.1.c,Persuasion,2.88,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.1.d,Negotiation,2.75,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.1.e,Instructing,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.1.f,Service Orientation,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.2.i,Complex Problem Solving,3.75,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.a,Operations Analysis,3.75,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.b,Technology Design,2.5,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.c,Equipment Selection,2.12,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.d,Installation,1.62,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.e,Programming,3.5,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.g,Operations Monitoring,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.h,Operation and Control,2.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.j,Equipment Maintenance,1.88,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.k,Troubleshooting,2.5,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.l,Repairing,1.75,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.3.m,Quality Control Analysis,3.12,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.4.e,Judgment and Decision Making,3.38,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.4.g,Systems Analysis,3.88,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.4.h,Systems Evaluation,3.88,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.5.a,Time Management,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.5.b,Management of Financial Resources,2.12,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.5.c,Management of Material Resources,2.0,08/2024,Analyst,N,transferable_skills
+15-1299.08,2.B.5.d,Management of Personnel Resources,3.0,08/2024,Analyst,N,transferable_skills
+15-1299.09,2.B.1.a,Social Perceptiveness,3.38,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.1.b,Coordination,4.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.1.c,Persuasion,3.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.1.d,Negotiation,3.38,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.1.e,Instructing,3.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.1.f,Service Orientation,3.25,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.2.i,Complex Problem Solving,3.38,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.a,Operations Analysis,2.38,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.b,Technology Design,2.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.c,Equipment Selection,1.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.d,Installation,1.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.e,Programming,2.25,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.g,Operations Monitoring,2.25,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.h,Operation and Control,1.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.j,Equipment Maintenance,1.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.k,Troubleshooting,1.5,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.l,Repairing,1.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.3.m,Quality Control Analysis,2.5,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.4.e,Judgment and Decision Making,3.62,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.4.g,Systems Analysis,3.75,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.4.h,Systems Evaluation,3.5,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.5.a,Time Management,4.0,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.5.b,Management of Financial Resources,3.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.5.c,Management of Material Resources,3.12,08/2019,Analyst,N,transferable_skills
+15-1299.09,2.B.5.d,Management of Personnel Resources,3.88,08/2019,Analyst,N,transferable_skills
+15-2011.00,2.B.1.a,Social Perceptiveness,3.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.1.b,Coordination,3.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.1.c,Persuasion,2.88,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.1.d,Negotiation,3.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.1.e,Instructing,2.75,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.1.f,Service Orientation,3.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.2.i,Complex Problem Solving,4.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.a,Operations Analysis,3.12,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.b,Technology Design,1.75,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.c,Equipment Selection,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.d,Installation,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.e,Programming,2.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.g,Operations Monitoring,1.88,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.h,Operation and Control,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.j,Equipment Maintenance,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.k,Troubleshooting,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.l,Repairing,1.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.3.m,Quality Control Analysis,1.75,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.4.e,Judgment and Decision Making,4.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.4.g,Systems Analysis,3.75,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.4.h,Systems Evaluation,3.88,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.5.a,Time Management,3.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.5.b,Management of Financial Resources,2.62,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.5.c,Management of Material Resources,2.0,08/2026,Analyst,N,transferable_skills
+15-2011.00,2.B.5.d,Management of Personnel Resources,2.75,08/2026,Analyst,N,transferable_skills
+15-2031.00,2.B.1.a,Social Perceptiveness,2.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.1.b,Coordination,3.12,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.1.c,Persuasion,2.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.1.d,Negotiation,2.12,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.1.e,Instructing,3.0,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.1.f,Service Orientation,2.75,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.2.i,Complex Problem Solving,4.12,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.a,Operations Analysis,3.75,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.b,Technology Design,1.75,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.c,Equipment Selection,1.0,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.d,Installation,1.0,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.e,Programming,2.62,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.g,Operations Monitoring,1.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.h,Operation and Control,1.12,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.j,Equipment Maintenance,1.0,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.k,Troubleshooting,1.25,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.l,Repairing,1.0,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.3.m,Quality Control Analysis,1.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.4.e,Judgment and Decision Making,3.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.4.g,Systems Analysis,3.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.4.h,Systems Evaluation,3.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.5.a,Time Management,3.12,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.5.b,Management of Financial Resources,1.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.5.c,Management of Material Resources,1.88,08/2024,Analyst,N,transferable_skills
+15-2031.00,2.B.5.d,Management of Personnel Resources,2.62,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.a,Social Perceptiveness,2.75,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.b,Coordination,2.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.c,Persuasion,2.5,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.d,Negotiation,2.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.e,Instructing,2.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.1.f,Service Orientation,2.25,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.2.i,Complex Problem Solving,3.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.a,Operations Analysis,2.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.b,Technology Design,1.62,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.c,Equipment Selection,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.d,Installation,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.e,Programming,3.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.g,Operations Monitoring,1.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.h,Operation and Control,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.j,Equipment Maintenance,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.k,Troubleshooting,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.l,Repairing,1.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.3.m,Quality Control Analysis,2.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.4.e,Judgment and Decision Making,3.38,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.4.g,Systems Analysis,3.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.4.h,Systems Evaluation,3.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.5.a,Time Management,3.0,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.5.b,Management of Financial Resources,1.88,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.5.c,Management of Material Resources,1.75,08/2024,Analyst,N,transferable_skills
+15-2041.00,2.B.5.d,Management of Personnel Resources,2.25,08/2024,Analyst,N,transferable_skills
+15-2051.00,2.B.1.a,Social Perceptiveness,2.88,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.1.b,Coordination,2.88,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.1.c,Persuasion,2.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.1.d,Negotiation,2.25,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.1.e,Instructing,2.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.1.f,Service Orientation,2.5,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.2.i,Complex Problem Solving,3.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.a,Operations Analysis,1.5,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.b,Technology Design,1.62,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.c,Equipment Selection,1.12,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.d,Installation,1.0,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.e,Programming,3.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.g,Operations Monitoring,1.88,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.h,Operation and Control,1.25,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.j,Equipment Maintenance,1.0,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.k,Troubleshooting,1.12,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.l,Repairing,1.0,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.3.m,Quality Control Analysis,1.88,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.4.e,Judgment and Decision Making,3.38,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.4.g,Systems Analysis,2.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.4.h,Systems Evaluation,2.75,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.5.a,Time Management,3.0,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.5.b,Management of Financial Resources,1.38,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.5.c,Management of Material Resources,1.5,08/2026,Analyst,N,transferable_skills
+15-2051.00,2.B.5.d,Management of Personnel Resources,2.38,08/2026,Analyst,N,transferable_skills
+15-2051.01,2.B.1.a,Social Perceptiveness,2.88,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.1.b,Coordination,3.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.1.c,Persuasion,2.88,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.1.d,Negotiation,2.5,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.1.e,Instructing,3.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.1.f,Service Orientation,2.88,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.2.i,Complex Problem Solving,3.38,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.a,Operations Analysis,1.88,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.b,Technology Design,1.62,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.c,Equipment Selection,1.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.d,Installation,1.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.e,Programming,2.5,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.g,Operations Monitoring,1.75,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.h,Operation and Control,1.38,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.j,Equipment Maintenance,1.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.k,Troubleshooting,1.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.l,Repairing,1.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.3.m,Quality Control Analysis,2.0,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.4.e,Judgment and Decision Making,3.62,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.4.g,Systems Analysis,3.12,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.4.h,Systems Evaluation,3.12,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.5.a,Time Management,3.12,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.5.b,Management of Financial Resources,1.88,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.5.c,Management of Material Resources,1.75,08/2024,Analyst,N,transferable_skills
+15-2051.01,2.B.5.d,Management of Personnel Resources,2.12,08/2024,Analyst,N,transferable_skills
+17-2041.00,2.B.1.a,Social Perceptiveness,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.1.b,Coordination,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.1.c,Persuasion,2.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.1.d,Negotiation,2.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.1.e,Instructing,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.1.f,Service Orientation,2.75,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.2.i,Complex Problem Solving,4.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.a,Operations Analysis,3.62,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.b,Technology Design,2.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.c,Equipment Selection,1.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.d,Installation,1.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.e,Programming,2.25,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.g,Operations Monitoring,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.h,Operation and Control,2.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.j,Equipment Maintenance,1.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.k,Troubleshooting,2.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.l,Repairing,1.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.3.m,Quality Control Analysis,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.4.e,Judgment and Decision Making,3.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.4.g,Systems Analysis,3.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.4.h,Systems Evaluation,3.88,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.5.a,Time Management,3.0,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.5.b,Management of Financial Resources,2.38,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.5.c,Management of Material Resources,2.5,08/2025,Analyst,N,transferable_skills
+17-2041.00,2.B.5.d,Management of Personnel Resources,2.75,08/2025,Analyst,N,transferable_skills
+17-2051.01,2.B.1.a,Social Perceptiveness,2.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.1.b,Coordination,3.62,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.1.c,Persuasion,3.12,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.1.d,Negotiation,3.12,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.1.e,Instructing,3.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.1.f,Service Orientation,3.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.2.i,Complex Problem Solving,3.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.a,Operations Analysis,3.38,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.b,Technology Design,2.75,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.c,Equipment Selection,1.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.d,Installation,1.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.e,Programming,1.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.g,Operations Monitoring,2.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.h,Operation and Control,2.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.j,Equipment Maintenance,1.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.k,Troubleshooting,2.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.l,Repairing,1.0,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.3.m,Quality Control Analysis,2.62,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.4.e,Judgment and Decision Making,3.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.4.g,Systems Analysis,3.75,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.4.h,Systems Evaluation,3.75,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.5.a,Time Management,3.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.5.b,Management of Financial Resources,2.75,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.5.c,Management of Material Resources,2.88,08/2023,Analyst,N,transferable_skills
+17-2051.01,2.B.5.d,Management of Personnel Resources,3.25,08/2023,Analyst,N,transferable_skills
+17-2061.00,2.B.1.a,Social Perceptiveness,2.75,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.1.b,Coordination,3.12,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.1.c,Persuasion,2.62,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.1.d,Negotiation,2.25,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.1.e,Instructing,3.0,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.1.f,Service Orientation,2.62,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.2.i,Complex Problem Solving,3.88,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.a,Operations Analysis,3.38,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.b,Technology Design,2.62,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.c,Equipment Selection,2.5,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.d,Installation,1.88,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.e,Programming,2.5,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.g,Operations Monitoring,3.0,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.h,Operation and Control,1.75,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.j,Equipment Maintenance,2.12,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.k,Troubleshooting,2.62,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.l,Repairing,2.12,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.3.m,Quality Control Analysis,2.88,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.4.e,Judgment and Decision Making,3.62,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.4.g,Systems Analysis,3.38,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.4.h,Systems Evaluation,3.38,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.5.a,Time Management,3.12,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.5.b,Management of Financial Resources,1.75,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.5.c,Management of Material Resources,1.88,08/2021,Analyst,N,transferable_skills
+17-2061.00,2.B.5.d,Management of Personnel Resources,2.62,08/2021,Analyst,N,transferable_skills
+17-2071.00,2.B.1.a,Social Perceptiveness,3.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.1.b,Coordination,3.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.1.c,Persuasion,2.88,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.1.d,Negotiation,2.75,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.1.e,Instructing,3.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.1.f,Service Orientation,2.75,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.2.i,Complex Problem Solving,3.88,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.a,Operations Analysis,3.12,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.b,Technology Design,2.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.c,Equipment Selection,2.12,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.d,Installation,1.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.e,Programming,2.12,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.g,Operations Monitoring,2.88,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.h,Operation and Control,1.38,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.j,Equipment Maintenance,2.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.k,Troubleshooting,2.75,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.l,Repairing,2.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.3.m,Quality Control Analysis,3.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.4.e,Judgment and Decision Making,3.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.4.g,Systems Analysis,3.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.4.h,Systems Evaluation,3.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.5.a,Time Management,3.0,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.5.b,Management of Financial Resources,2.38,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.5.c,Management of Material Resources,2.25,08/2023,Analyst,N,transferable_skills
+17-2071.00,2.B.5.d,Management of Personnel Resources,3.0,08/2023,Analyst,N,transferable_skills
+17-2072.00,2.B.1.a,Social Perceptiveness,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.1.b,Coordination,3.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.1.c,Persuasion,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.1.d,Negotiation,2.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.1.e,Instructing,3.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.1.f,Service Orientation,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.2.i,Complex Problem Solving,4.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.a,Operations Analysis,3.25,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.b,Technology Design,3.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.c,Equipment Selection,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.d,Installation,1.62,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.e,Programming,2.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.g,Operations Monitoring,3.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.h,Operation and Control,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.j,Equipment Maintenance,2.88,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.k,Troubleshooting,3.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.l,Repairing,2.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.3.m,Quality Control Analysis,3.12,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.4.e,Judgment and Decision Making,3.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.4.g,Systems Analysis,3.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.4.h,Systems Evaluation,3.38,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.5.a,Time Management,2.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.5.b,Management of Financial Resources,2.0,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.5.c,Management of Material Resources,2.75,08/2022,Analyst,N,transferable_skills
+17-2072.00,2.B.5.d,Management of Personnel Resources,2.75,08/2022,Analyst,N,transferable_skills
+17-2112.00,2.B.1.a,Social Perceptiveness,3.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.1.b,Coordination,3.12,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.1.c,Persuasion,2.62,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.1.d,Negotiation,2.38,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.1.e,Instructing,3.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.1.f,Service Orientation,2.75,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.2.i,Complex Problem Solving,3.88,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.a,Operations Analysis,2.5,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.b,Technology Design,2.12,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.c,Equipment Selection,1.25,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.d,Installation,1.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.e,Programming,1.88,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.g,Operations Monitoring,2.38,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.h,Operation and Control,2.25,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.j,Equipment Maintenance,1.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.k,Troubleshooting,2.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.l,Repairing,1.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.3.m,Quality Control Analysis,2.25,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.4.e,Judgment and Decision Making,3.12,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.4.g,Systems Analysis,3.25,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.4.h,Systems Evaluation,3.25,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.5.a,Time Management,3.0,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.5.b,Management of Financial Resources,2.12,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.5.c,Management of Material Resources,2.5,08/2020,Analyst,N,transferable_skills
+17-2112.00,2.B.5.d,Management of Personnel Resources,2.88,08/2020,Analyst,N,transferable_skills
+17-2112.02,2.B.1.a,Social Perceptiveness,3.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.1.b,Coordination,3.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.1.c,Persuasion,2.88,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.1.d,Negotiation,2.75,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.1.e,Instructing,2.75,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.1.f,Service Orientation,2.75,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.2.i,Complex Problem Solving,3.75,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.a,Operations Analysis,3.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.b,Technology Design,1.88,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.c,Equipment Selection,1.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.d,Installation,1.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.e,Programming,1.88,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.g,Operations Monitoring,3.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.h,Operation and Control,2.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.j,Equipment Maintenance,1.38,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.k,Troubleshooting,2.25,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.l,Repairing,1.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.3.m,Quality Control Analysis,3.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.4.e,Judgment and Decision Making,3.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.4.g,Systems Analysis,3.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.4.h,Systems Evaluation,3.12,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.5.a,Time Management,3.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.5.b,Management of Financial Resources,1.75,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.5.c,Management of Material Resources,2.0,08/2018,Analyst,N,transferable_skills
+17-2112.02,2.B.5.d,Management of Personnel Resources,2.75,08/2018,Analyst,N,transferable_skills
+17-2112.03,2.B.1.a,Social Perceptiveness,3.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.1.b,Coordination,3.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.1.c,Persuasion,3.12,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.1.d,Negotiation,3.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.1.e,Instructing,3.12,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.1.f,Service Orientation,3.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.2.i,Complex Problem Solving,4.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.a,Operations Analysis,3.25,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.b,Technology Design,3.62,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.c,Equipment Selection,2.88,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.d,Installation,2.5,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.e,Programming,1.88,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.g,Operations Monitoring,3.88,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.h,Operation and Control,2.62,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.j,Equipment Maintenance,2.62,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.k,Troubleshooting,3.5,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.l,Repairing,2.62,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.3.m,Quality Control Analysis,3.25,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.4.e,Judgment and Decision Making,3.88,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.4.g,Systems Analysis,3.75,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.4.h,Systems Evaluation,3.75,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.5.a,Time Management,3.5,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.5.b,Management of Financial Resources,2.88,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.5.c,Management of Material Resources,3.0,07/2017,Analyst,N,transferable_skills
+17-2112.03,2.B.5.d,Management of Personnel Resources,2.88,07/2017,Analyst,N,transferable_skills
+17-2131.00,2.B.1.a,Social Perceptiveness,3.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.1.b,Coordination,3.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.1.c,Persuasion,3.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.1.d,Negotiation,2.88,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.1.e,Instructing,3.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.1.f,Service Orientation,2.75,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.2.i,Complex Problem Solving,4.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.a,Operations Analysis,3.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.b,Technology Design,2.75,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.c,Equipment Selection,1.75,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.d,Installation,1.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.e,Programming,1.62,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.g,Operations Monitoring,3.12,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.h,Operation and Control,2.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.j,Equipment Maintenance,1.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.k,Troubleshooting,1.88,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.l,Repairing,1.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.3.m,Quality Control Analysis,3.38,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.4.e,Judgment and Decision Making,3.62,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.4.g,Systems Analysis,3.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.4.h,Systems Evaluation,3.25,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.5.a,Time Management,3.0,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.5.b,Management of Financial Resources,2.38,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.5.c,Management of Material Resources,2.62,08/2026,Analyst,N,transferable_skills
+17-2131.00,2.B.5.d,Management of Personnel Resources,3.0,08/2026,Analyst,N,transferable_skills
+17-2141.00,2.B.1.a,Social Perceptiveness,2.88,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.1.b,Coordination,3.0,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.1.c,Persuasion,2.75,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.1.d,Negotiation,2.62,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.1.e,Instructing,2.88,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.1.f,Service Orientation,2.88,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.2.i,Complex Problem Solving,3.75,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.a,Operations Analysis,3.5,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.b,Technology Design,3.12,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.c,Equipment Selection,2.25,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.d,Installation,2.0,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.e,Programming,2.38,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.g,Operations Monitoring,3.12,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.h,Operation and Control,2.75,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.j,Equipment Maintenance,2.12,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.k,Troubleshooting,2.88,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.l,Repairing,1.88,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.3.m,Quality Control Analysis,3.12,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.4.e,Judgment and Decision Making,3.75,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.4.g,Systems Analysis,3.38,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.4.h,Systems Evaluation,3.38,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.5.a,Time Management,3.0,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.5.b,Management of Financial Resources,2.5,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.5.c,Management of Material Resources,2.38,08/2024,Analyst,N,transferable_skills
+17-2141.00,2.B.5.d,Management of Personnel Resources,2.88,08/2024,Analyst,N,transferable_skills
+17-2141.02,2.B.1.a,Social Perceptiveness,3.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.1.b,Coordination,3.5,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.1.c,Persuasion,3.12,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.1.d,Negotiation,3.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.1.e,Instructing,3.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.1.f,Service Orientation,2.88,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.2.i,Complex Problem Solving,4.12,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.a,Operations Analysis,3.75,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.b,Technology Design,3.12,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.c,Equipment Selection,1.88,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.d,Installation,1.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.e,Programming,2.75,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.g,Operations Monitoring,2.88,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.h,Operation and Control,2.12,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.j,Equipment Maintenance,1.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.k,Troubleshooting,2.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.l,Repairing,1.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.3.m,Quality Control Analysis,3.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.4.e,Judgment and Decision Making,3.88,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.4.g,Systems Analysis,3.75,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.4.h,Systems Evaluation,3.75,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.5.a,Time Management,3.25,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.5.b,Management of Financial Resources,2.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.5.c,Management of Material Resources,2.0,08/2022,Analyst,N,transferable_skills
+17-2141.02,2.B.5.d,Management of Personnel Resources,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.03,2.B.1.a,Social Perceptiveness,3.25,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.1.b,Coordination,3.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.1.c,Persuasion,3.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.1.d,Negotiation,2.75,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.1.e,Instructing,2.88,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.1.f,Service Orientation,2.88,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.2.i,Complex Problem Solving,4.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.a,Operations Analysis,3.25,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.b,Technology Design,2.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.c,Equipment Selection,1.12,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.d,Installation,1.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.e,Programming,1.75,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.g,Operations Monitoring,2.38,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.h,Operation and Control,1.88,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.j,Equipment Maintenance,1.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.k,Troubleshooting,1.75,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.l,Repairing,1.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.3.m,Quality Control Analysis,2.38,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.4.e,Judgment and Decision Making,3.88,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.4.g,Systems Analysis,4.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.4.h,Systems Evaluation,3.88,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.5.a,Time Management,3.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.5.b,Management of Financial Resources,2.25,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.5.c,Management of Material Resources,2.0,08/2026,Analyst,N,transferable_skills
+17-2199.03,2.B.5.d,Management of Personnel Resources,2.62,08/2026,Analyst,N,transferable_skills
+17-2199.05,2.B.1.a,Social Perceptiveness,2.75,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.1.b,Coordination,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.1.c,Persuasion,2.88,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.1.d,Negotiation,2.62,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.1.e,Instructing,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.1.f,Service Orientation,2.88,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.2.i,Complex Problem Solving,3.88,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.a,Operations Analysis,3.12,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.b,Technology Design,3.12,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.c,Equipment Selection,2.38,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.d,Installation,1.62,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.e,Programming,2.5,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.g,Operations Monitoring,3.12,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.h,Operation and Control,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.j,Equipment Maintenance,1.5,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.k,Troubleshooting,2.25,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.l,Repairing,1.38,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.3.m,Quality Control Analysis,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.4.e,Judgment and Decision Making,3.88,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.4.g,Systems Analysis,3.25,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.4.h,Systems Evaluation,3.38,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.5.a,Time Management,3.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.5.b,Management of Financial Resources,2.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.5.c,Management of Material Resources,2.0,08/2022,Analyst,N,transferable_skills
+17-2199.05,2.B.5.d,Management of Personnel Resources,2.75,08/2022,Analyst,N,transferable_skills
+17-2199.08,2.B.1.a,Social Perceptiveness,3.0,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.1.b,Coordination,3.38,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.1.c,Persuasion,3.0,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.1.d,Negotiation,2.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.1.e,Instructing,3.0,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.1.f,Service Orientation,2.38,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.2.i,Complex Problem Solving,3.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.a,Operations Analysis,3.25,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.b,Technology Design,3.38,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.c,Equipment Selection,3.12,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.d,Installation,2.5,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.e,Programming,3.12,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.g,Operations Monitoring,3.62,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.h,Operation and Control,2.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.j,Equipment Maintenance,3.38,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.k,Troubleshooting,3.62,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.l,Repairing,2.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.3.m,Quality Control Analysis,3.62,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.4.e,Judgment and Decision Making,3.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.4.g,Systems Analysis,3.88,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.4.h,Systems Evaluation,3.38,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.5.a,Time Management,3.62,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.5.b,Management of Financial Resources,2.62,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.5.c,Management of Material Resources,2.12,08/2018,Analyst,N,transferable_skills
+17-2199.08,2.B.5.d,Management of Personnel Resources,3.12,08/2018,Analyst,N,transferable_skills
+19-3011.00,2.B.1.a,Social Perceptiveness,3.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.1.b,Coordination,3.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.1.c,Persuasion,3.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.1.d,Negotiation,2.25,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.1.e,Instructing,3.25,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.1.f,Service Orientation,3.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.2.i,Complex Problem Solving,3.75,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.a,Operations Analysis,2.62,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.b,Technology Design,1.38,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.c,Equipment Selection,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.d,Installation,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.e,Programming,2.12,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.g,Operations Monitoring,1.5,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.h,Operation and Control,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.j,Equipment Maintenance,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.k,Troubleshooting,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.l,Repairing,1.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.3.m,Quality Control Analysis,1.25,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.4.e,Judgment and Decision Making,4.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.4.g,Systems Analysis,3.12,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.4.h,Systems Evaluation,3.25,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.5.a,Time Management,3.0,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.5.b,Management of Financial Resources,1.62,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.5.c,Management of Material Resources,1.62,08/2024,Analyst,N,transferable_skills
+19-3011.00,2.B.5.d,Management of Personnel Resources,2.5,08/2024,Analyst,N,transferable_skills
+19-3099.01,2.B.1.a,Social Perceptiveness,3.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.1.b,Coordination,3.62,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.1.c,Persuasion,3.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.1.d,Negotiation,3.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.1.e,Instructing,2.88,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.1.f,Service Orientation,3.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.2.i,Complex Problem Solving,4.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.a,Operations Analysis,3.25,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.b,Technology Design,1.62,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.c,Equipment Selection,1.12,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.d,Installation,1.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.e,Programming,2.25,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.g,Operations Monitoring,1.88,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.h,Operation and Control,1.62,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.j,Equipment Maintenance,1.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.k,Troubleshooting,1.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.l,Repairing,1.0,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.3.m,Quality Control Analysis,1.5,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.4.e,Judgment and Decision Making,3.88,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.4.g,Systems Analysis,3.5,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.4.h,Systems Evaluation,3.75,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.5.a,Time Management,3.25,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.5.b,Management of Financial Resources,2.12,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.5.c,Management of Material Resources,2.38,08/2023,Analyst,N,transferable_skills
+19-3099.01,2.B.5.d,Management of Personnel Resources,2.75,08/2023,Analyst,N,transferable_skills
+53-4031.00,2.B.1.a,Social Perceptiveness,2.88,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.1.b,Coordination,3.75,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.1.c,Persuasion,3.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.1.d,Negotiation,2.5,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.1.e,Instructing,2.88,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.1.f,Service Orientation,2.88,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.2.i,Complex Problem Solving,3.25,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.a,Operations Analysis,1.88,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.b,Technology Design,1.38,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.c,Equipment Selection,1.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.d,Installation,1.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.e,Programming,1.5,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.g,Operations Monitoring,3.38,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.h,Operation and Control,3.25,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.j,Equipment Maintenance,1.12,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.k,Troubleshooting,2.25,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.l,Repairing,1.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.3.m,Quality Control Analysis,3.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.4.e,Judgment and Decision Making,3.5,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.4.g,Systems Analysis,3.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.4.h,Systems Evaluation,3.0,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.5.a,Time Management,3.5,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.5.b,Management of Financial Resources,1.75,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.5.c,Management of Material Resources,1.88,07/2013,Analyst,N,transferable_skills
+53-4031.00,2.B.5.d,Management of Personnel Resources,3.0,07/2013,Analyst,N,transferable_skills
+13-1041.00,2.C.1.a,Administration and Management,3.15,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.1.b,Administrative,3.12,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.1.c,Economics and Accounting,1.7,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.1.d,Sales and Marketing,1.13,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.1.e,Customer and Personal Service,3.94,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.1.f,Personnel and Human Resources,1.57,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.2.a,Production and Processing,1.65,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.2.b,Food Production,1.0,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.3.a,Computers and Electronics,3.22,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.3.b,Engineering and Technology,1.31,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.3.c,Design,1.17,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.3.d,Building and Construction,1.36,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.3.e,Mechanical,1.64,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.a,Mathematics,2.52,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.b,Physics,1.43,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.c,Chemistry,1.5,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.d,Biology,1.5,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.e,Psychology,2.58,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.f,Sociology and Anthropology,2.13,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.4.g,Geography,1.59,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.5.a,Medicine and Dentistry,2.0,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.5.b,Therapy and Counseling,2.19,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.6,Education and Training,2.99,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.7.a,English Language,3.98,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.7.b,Foreign Language,2.02,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.7.c,Fine Arts,1.17,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.7.d,History and Archeology,1.38,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.7.e,Philosophy and Theology,1.94,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.8.a,Public Safety and Security,3.36,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.8.b,Law and Government,4.1,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.9.a,Telecommunications,2.63,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.9.b,Communications and Media,2.32,11/2020,Analyst - Transition,N,knowledge
+13-1041.00,2.C.10,Transportation,2.14,11/2020,Analyst - Transition,N,knowledge
+13-1081.02,2.C.1.a,Administration and Management,3.5,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.1.b,Administrative,3.05,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.1.c,Economics and Accounting,2.5,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.1.d,Sales and Marketing,1.77,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.1.e,Customer and Personal Service,3.45,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.1.f,Personnel and Human Resources,2.18,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.2.a,Production and Processing,3.05,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.2.b,Food Production,1.41,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.3.a,Computers and Electronics,3.86,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.3.b,Engineering and Technology,2.41,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.3.c,Design,1.86,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.3.d,Building and Construction,1.45,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.3.e,Mechanical,1.95,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.a,Mathematics,3.62,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.b,Physics,1.73,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.c,Chemistry,1.45,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.d,Biology,1.32,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.e,Psychology,1.82,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.f,Sociology and Anthropology,1.59,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.4.g,Geography,3.05,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.5.a,Medicine and Dentistry,1.23,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.5.b,Therapy and Counseling,1.41,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.6,Education and Training,3.14,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.7.a,English Language,4.18,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.7.b,Foreign Language,1.95,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.7.c,Fine Arts,1.09,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.7.d,History and Archeology,1.41,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.7.e,Philosophy and Theology,1.45,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.8.a,Public Safety and Security,2.77,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.8.b,Law and Government,3.0,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.9.a,Telecommunications,2.77,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.9.b,Communications and Media,2.77,08/2020,Occupational Expert,,knowledge
+13-1081.02,2.C.10,Transportation,3.82,08/2020,Occupational Expert,,knowledge
+13-1161.00,2.C.1.a,Administration and Management,3.4,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.1.b,Administrative,2.95,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.1.c,Economics and Accounting,2.47,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.1.d,Sales and Marketing,3.65,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.1.e,Customer and Personal Service,3.4,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.1.f,Personnel and Human Resources,1.75,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.2.a,Production and Processing,1.85,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.2.b,Food Production,1.21,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.3.a,Computers and Electronics,2.84,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.3.b,Engineering and Technology,1.53,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.3.c,Design,1.8,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.3.d,Building and Construction,1.15,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.3.e,Mechanical,1.05,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.a,Mathematics,2.95,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.b,Physics,1.0,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.c,Chemistry,1.1,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.d,Biology,1.06,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.e,Psychology,2.5,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.f,Sociology and Anthropology,2.53,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.4.g,Geography,2.0,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.5.a,Medicine and Dentistry,1.26,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.5.b,Therapy and Counseling,1.15,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.6,Education and Training,2.11,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.7.a,English Language,4.21,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.7.b,Foreign Language,1.74,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.7.c,Fine Arts,1.16,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.7.d,History and Archeology,1.55,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.7.e,Philosophy and Theology,1.61,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.8.a,Public Safety and Security,1.42,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.8.b,Law and Government,1.84,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.9.a,Telecommunications,1.79,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.9.b,Communications and Media,2.79,08/2026,Occupational Expert,,knowledge
+13-1161.00,2.C.10,Transportation,1.11,08/2026,Occupational Expert,,knowledge
+13-2099.01,2.C.1.a,Administration and Management,2.1,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.1.b,Administrative,1.5,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.1.c,Economics and Accounting,4.2,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.1.d,Sales and Marketing,1.85,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.1.e,Customer and Personal Service,2.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.1.f,Personnel and Human Resources,2.0,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.2.a,Production and Processing,1.7,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.2.b,Food Production,1.0,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.3.a,Computers and Electronics,3.7,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.3.b,Engineering and Technology,2.7,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.3.c,Design,2.1,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.3.d,Building and Construction,1.1,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.3.e,Mechanical,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.a,Mathematics,4.63,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.b,Physics,1.3,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.c,Chemistry,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.d,Biology,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.e,Psychology,2.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.f,Sociology and Anthropology,1.7,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.4.g,Geography,1.35,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.5.a,Medicine and Dentistry,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.5.b,Therapy and Counseling,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.6,Education and Training,2.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.7.a,English Language,3.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.7.b,Foreign Language,1.1,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.7.c,Fine Arts,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.7.d,History and Archeology,1.25,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.7.e,Philosophy and Theology,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.8.a,Public Safety and Security,1.05,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.8.b,Law and Government,1.9,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.9.a,Telecommunications,1.37,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.9.b,Communications and Media,2.0,08/2023,Occupational Expert,,knowledge
+13-2099.01,2.C.10,Transportation,1.16,08/2023,Occupational Expert,,knowledge
+15-1211.00,2.C.1.a,Administration and Management,3.2,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.1.b,Administrative,2.57,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.1.c,Economics and Accounting,2.3,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.1.d,Sales and Marketing,2.08,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.1.e,Customer and Personal Service,3.7,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.1.f,Personnel and Human Resources,2.42,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.2.a,Production and Processing,1.73,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.2.b,Food Production,1.0,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.3.a,Computers and Electronics,4.63,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.3.b,Engineering and Technology,2.7,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.3.c,Design,2.12,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.3.d,Building and Construction,1.13,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.3.e,Mechanical,1.57,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.a,Mathematics,3.25,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.b,Physics,1.29,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.c,Chemistry,1.19,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.d,Biology,1.16,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.e,Psychology,1.42,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.f,Sociology and Anthropology,1.33,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.4.g,Geography,1.54,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.5.a,Medicine and Dentistry,1.18,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.5.b,Therapy and Counseling,1.22,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.6,Education and Training,2.99,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.7.a,English Language,3.48,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.7.b,Foreign Language,1.01,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.7.c,Fine Arts,1.0,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.7.d,History and Archeology,1.2,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.7.e,Philosophy and Theology,1.26,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.8.a,Public Safety and Security,2.24,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.8.b,Law and Government,2.29,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.9.a,Telecommunications,2.97,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.9.b,Communications and Media,2.36,08/2023,Incumbent,N,knowledge
+15-1211.00,2.C.10,Transportation,1.31,08/2023,Incumbent,N,knowledge
+15-1221.00,2.C.1.a,Administration and Management,3.3,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.1.b,Administrative,2.59,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.1.c,Economics and Accounting,2.17,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.1.d,Sales and Marketing,2.71,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.1.e,Customer and Personal Service,2.71,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.1.f,Personnel and Human Resources,2.46,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.2.a,Production and Processing,2.47,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.2.b,Food Production,1.05,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.3.a,Computers and Electronics,4.57,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.3.b,Engineering and Technology,3.95,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.3.c,Design,3.27,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.3.d,Building and Construction,1.56,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.3.e,Mechanical,2.07,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.a,Mathematics,4.06,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.b,Physics,2.84,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.c,Chemistry,1.85,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.d,Biology,1.9,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.e,Psychology,2.39,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.f,Sociology and Anthropology,1.89,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.4.g,Geography,1.85,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.5.a,Medicine and Dentistry,1.38,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.5.b,Therapy and Counseling,1.31,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.6,Education and Training,2.66,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.7.a,English Language,3.89,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.7.b,Foreign Language,1.28,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.7.c,Fine Arts,1.32,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.7.d,History and Archeology,1.43,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.7.e,Philosophy and Theology,1.41,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.8.a,Public Safety and Security,2.41,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.8.b,Law and Government,2.01,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.9.a,Telecommunications,3.09,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.9.b,Communications and Media,2.28,08/2019,Incumbent,N,knowledge
+15-1221.00,2.C.10,Transportation,1.28,08/2019,Incumbent,N,knowledge
+15-1243.00,2.C.1.a,Administration and Management,2.86,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.1.b,Administrative,1.81,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.1.c,Economics and Accounting,1.86,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.1.d,Sales and Marketing,1.62,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.1.e,Customer and Personal Service,2.33,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.1.f,Personnel and Human Resources,1.76,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.2.a,Production and Processing,2.0,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.2.b,Food Production,1.05,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.3.a,Computers and Electronics,4.3,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.3.b,Engineering and Technology,3.95,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.3.c,Design,3.71,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.3.d,Building and Construction,1.1,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.3.e,Mechanical,1.19,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.a,Mathematics,3.67,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.b,Physics,1.25,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.c,Chemistry,1.19,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.d,Biology,1.1,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.e,Psychology,1.67,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.f,Sociology and Anthropology,1.33,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.4.g,Geography,1.65,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.5.a,Medicine and Dentistry,1.14,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.5.b,Therapy and Counseling,1.15,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.6,Education and Training,2.62,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.7.a,English Language,3.14,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.7.b,Foreign Language,1.38,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.7.c,Fine Arts,1.14,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.7.d,History and Archeology,1.14,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.7.e,Philosophy and Theology,1.1,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.8.a,Public Safety and Security,1.95,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.8.b,Law and Government,2.24,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.9.a,Telecommunications,2.05,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.9.b,Communications and Media,2.0,08/2023,Occupational Expert,,knowledge
+15-1243.00,2.C.10,Transportation,1.24,08/2023,Occupational Expert,,knowledge
+15-1243.01,2.C.1.a,Administration and Management,2.61,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.1.b,Administrative,1.91,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.1.c,Economics and Accounting,2.22,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.1.d,Sales and Marketing,1.74,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.1.e,Customer and Personal Service,2.43,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.1.f,Personnel and Human Resources,2.0,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.2.a,Production and Processing,2.13,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.2.b,Food Production,1.0,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.3.a,Computers and Electronics,4.26,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.3.b,Engineering and Technology,2.87,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.3.c,Design,3.04,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.3.d,Building and Construction,1.09,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.3.e,Mechanical,1.05,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.a,Mathematics,3.23,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.b,Physics,1.18,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.c,Chemistry,1.0,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.d,Biology,1.0,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.e,Psychology,1.52,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.f,Sociology and Anthropology,1.26,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.4.g,Geography,1.35,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.5.a,Medicine and Dentistry,1.13,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.5.b,Therapy and Counseling,1.0,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.6,Education and Training,2.22,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.7.a,English Language,3.18,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.7.b,Foreign Language,1.13,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.7.c,Fine Arts,1.09,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.7.d,History and Archeology,1.05,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.7.e,Philosophy and Theology,1.09,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.8.a,Public Safety and Security,1.17,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.8.b,Law and Government,1.61,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.9.a,Telecommunications,2.04,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.9.b,Communications and Media,1.61,08/2018,Occupational Expert,,knowledge
+15-1243.01,2.C.10,Transportation,1.17,08/2018,Occupational Expert,,knowledge
+15-1252.00,2.C.1.a,Administration and Management,2.25,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.1.b,Administrative,2.12,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.1.c,Economics and Accounting,2.47,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.1.d,Sales and Marketing,2.19,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.1.e,Customer and Personal Service,3.56,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.1.f,Personnel and Human Resources,2.36,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.2.a,Production and Processing,2.54,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.2.b,Food Production,1.12,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.3.a,Computers and Electronics,4.75,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.3.b,Engineering and Technology,2.8,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.3.c,Design,2.7,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.3.d,Building and Construction,1.11,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.3.e,Mechanical,1.41,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.a,Mathematics,3.57,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.b,Physics,1.28,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.c,Chemistry,1.24,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.d,Biology,1.14,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.e,Psychology,1.6,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.f,Sociology and Anthropology,1.33,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.4.g,Geography,1.27,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.5.a,Medicine and Dentistry,1.0,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.5.b,Therapy and Counseling,1.04,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.6,Education and Training,2.84,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.7.a,English Language,3.27,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.7.b,Foreign Language,1.14,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.7.c,Fine Arts,1.0,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.7.d,History and Archeology,1.05,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.7.e,Philosophy and Theology,1.16,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.8.a,Public Safety and Security,2.57,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.8.b,Law and Government,1.74,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.9.a,Telecommunications,2.62,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.9.b,Communications and Media,1.74,08/2025,Incumbent,N,knowledge
+15-1252.00,2.C.10,Transportation,1.72,08/2025,Incumbent,N,knowledge
+15-1299.08,2.C.1.a,Administration and Management,3.29,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.1.b,Administrative,2.64,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.1.c,Economics and Accounting,2.14,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.1.d,Sales and Marketing,1.95,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.1.e,Customer and Personal Service,3.86,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.1.f,Personnel and Human Resources,2.32,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.2.a,Production and Processing,2.64,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.2.b,Food Production,1.23,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.3.a,Computers and Electronics,4.91,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.3.b,Engineering and Technology,3.77,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.3.c,Design,2.91,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.3.d,Building and Construction,1.81,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.3.e,Mechanical,2.36,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.a,Mathematics,2.91,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.b,Physics,1.91,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.c,Chemistry,1.36,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.d,Biology,1.18,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.e,Psychology,1.82,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.f,Sociology and Anthropology,1.41,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.4.g,Geography,1.59,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.5.a,Medicine and Dentistry,1.36,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.5.b,Therapy and Counseling,1.23,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.6,Education and Training,2.55,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.7.a,English Language,4.09,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.7.b,Foreign Language,1.41,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.7.c,Fine Arts,1.14,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.7.d,History and Archeology,1.32,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.7.e,Philosophy and Theology,1.36,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.8.a,Public Safety and Security,2.55,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.8.b,Law and Government,2.09,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.9.a,Telecommunications,3.95,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.9.b,Communications and Media,2.45,08/2024,Occupational Expert,,knowledge
+15-1299.08,2.C.10,Transportation,1.59,08/2024,Occupational Expert,,knowledge
+15-1299.09,2.C.1.a,Administration and Management,4.0,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.1.b,Administrative,3.29,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.1.c,Economics and Accounting,3.35,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.1.d,Sales and Marketing,2.76,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.1.e,Customer and Personal Service,4.24,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.1.f,Personnel and Human Resources,3.14,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.2.a,Production and Processing,2.7,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.2.b,Food Production,1.14,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.3.a,Computers and Electronics,4.19,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.3.b,Engineering and Technology,3.58,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.3.c,Design,2.86,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.3.d,Building and Construction,2.19,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.3.e,Mechanical,2.19,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.a,Mathematics,3.14,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.b,Physics,1.81,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.c,Chemistry,1.71,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.d,Biology,1.3,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.e,Psychology,2.6,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.f,Sociology and Anthropology,2.25,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.4.g,Geography,1.95,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.5.a,Medicine and Dentistry,1.33,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.5.b,Therapy and Counseling,1.81,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.6,Education and Training,2.95,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.7.a,English Language,4.29,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.7.b,Foreign Language,1.62,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.7.c,Fine Arts,1.24,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.7.d,History and Archeology,1.33,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.7.e,Philosophy and Theology,1.67,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.8.a,Public Safety and Security,2.6,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.8.b,Law and Government,2.75,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.9.a,Telecommunications,3.19,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.9.b,Communications and Media,3.1,08/2019,Occupational Expert,,knowledge
+15-1299.09,2.C.10,Transportation,2.0,08/2019,Occupational Expert,,knowledge
+15-2011.00,2.C.1.a,Administration and Management,3.03,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.1.b,Administrative,2.74,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.1.c,Economics and Accounting,4.06,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.1.d,Sales and Marketing,2.15,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.1.e,Customer and Personal Service,2.29,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.1.f,Personnel and Human Resources,2.12,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.2.a,Production and Processing,1.65,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.2.b,Food Production,1.09,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.3.a,Computers and Electronics,3.44,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.3.b,Engineering and Technology,1.5,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.3.c,Design,1.53,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.3.d,Building and Construction,1.21,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.3.e,Mechanical,1.12,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.a,Mathematics,4.85,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.b,Physics,1.3,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.c,Chemistry,1.06,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.d,Biology,1.18,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.e,Psychology,1.65,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.f,Sociology and Anthropology,1.64,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.4.g,Geography,1.48,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.5.a,Medicine and Dentistry,1.73,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.5.b,Therapy and Counseling,1.3,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.6,Education and Training,1.79,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.7.a,English Language,3.12,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.7.b,Foreign Language,1.15,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.7.c,Fine Arts,1.06,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.7.d,History and Archeology,1.19,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.7.e,Philosophy and Theology,1.26,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.8.a,Public Safety and Security,1.39,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.8.b,Law and Government,2.85,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.9.a,Telecommunications,1.33,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.9.b,Communications and Media,1.68,08/2026,Occupational Expert,,knowledge
+15-2011.00,2.C.10,Transportation,1.15,08/2026,Occupational Expert,,knowledge
+15-2031.00,2.C.1.a,Administration and Management,2.81,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.1.b,Administrative,1.55,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.1.c,Economics and Accounting,2.62,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.1.d,Sales and Marketing,2.0,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.1.e,Customer and Personal Service,2.52,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.1.f,Personnel and Human Resources,2.29,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.2.a,Production and Processing,3.71,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.2.b,Food Production,1.33,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.3.a,Computers and Electronics,4.1,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.3.b,Engineering and Technology,3.95,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.3.c,Design,3.1,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.3.d,Building and Construction,1.29,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.3.e,Mechanical,1.62,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.a,Mathematics,4.71,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.b,Physics,1.81,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.c,Chemistry,1.38,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.d,Biology,1.24,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.e,Psychology,1.76,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.f,Sociology and Anthropology,1.86,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.4.g,Geography,1.71,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.5.a,Medicine and Dentistry,1.0,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.5.b,Therapy and Counseling,1.19,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.6,Education and Training,3.05,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.7.a,English Language,3.57,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.7.b,Foreign Language,1.38,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.7.c,Fine Arts,1.05,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.7.d,History and Archeology,1.24,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.7.e,Philosophy and Theology,1.24,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.8.a,Public Safety and Security,2.0,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.8.b,Law and Government,2.1,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.9.a,Telecommunications,1.71,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.9.b,Communications and Media,2.14,08/2024,Occupational Expert,,knowledge
+15-2031.00,2.C.10,Transportation,2.05,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.a,Administration and Management,2.81,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.b,Administrative,2.33,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.c,Economics and Accounting,2.24,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.d,Sales and Marketing,1.9,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.e,Customer and Personal Service,2.48,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.1.f,Personnel and Human Resources,1.86,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.2.a,Production and Processing,2.0,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.2.b,Food Production,1.33,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.3.a,Computers and Electronics,4.19,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.3.b,Engineering and Technology,2.33,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.3.c,Design,1.71,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.3.d,Building and Construction,1.0,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.3.e,Mechanical,1.29,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.a,Mathematics,4.67,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.b,Physics,1.71,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.c,Chemistry,1.71,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.d,Biology,2.43,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.e,Psychology,1.81,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.f,Sociology and Anthropology,1.62,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.4.g,Geography,1.71,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.5.a,Medicine and Dentistry,2.0,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.5.b,Therapy and Counseling,1.14,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.6,Education and Training,2.9,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.7.a,English Language,3.9,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.7.b,Foreign Language,1.29,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.7.c,Fine Arts,1.05,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.7.d,History and Archeology,1.19,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.7.e,Philosophy and Theology,1.24,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.8.a,Public Safety and Security,1.52,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.8.b,Law and Government,1.95,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.9.a,Telecommunications,1.57,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.9.b,Communications and Media,2.24,08/2024,Occupational Expert,,knowledge
+15-2041.00,2.C.10,Transportation,1.1,08/2024,Occupational Expert,,knowledge
+15-2051.00,2.C.1.a,Administration and Management,2.12,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.1.b,Administrative,1.96,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.1.c,Economics and Accounting,1.84,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.1.d,Sales and Marketing,1.92,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.1.e,Customer and Personal Service,1.92,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.1.f,Personnel and Human Resources,1.8,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.2.a,Production and Processing,1.84,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.2.b,Food Production,1.2,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.3.a,Computers and Electronics,4.24,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.3.b,Engineering and Technology,2.88,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.3.c,Design,2.12,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.3.d,Building and Construction,1.33,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.3.e,Mechanical,1.36,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.a,Mathematics,4.52,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.b,Physics,1.84,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.c,Chemistry,1.28,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.d,Biology,1.28,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.e,Psychology,1.92,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.f,Sociology and Anthropology,1.72,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.4.g,Geography,1.52,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.5.a,Medicine and Dentistry,1.44,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.5.b,Therapy and Counseling,1.2,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.6,Education and Training,2.28,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.7.a,English Language,3.0,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.7.b,Foreign Language,1.12,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.7.c,Fine Arts,1.12,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.7.d,History and Archeology,1.24,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.7.e,Philosophy and Theology,1.4,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.8.a,Public Safety and Security,1.56,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.8.b,Law and Government,1.68,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.9.a,Telecommunications,1.48,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.9.b,Communications and Media,2.2,08/2026,Occupational Expert,,knowledge
+15-2051.00,2.C.10,Transportation,1.28,08/2026,Occupational Expert,,knowledge
+15-2051.01,2.C.1.a,Administration and Management,3.14,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.1.b,Administrative,2.43,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.1.c,Economics and Accounting,3.0,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.1.d,Sales and Marketing,2.45,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.1.e,Customer and Personal Service,3.1,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.1.f,Personnel and Human Resources,1.91,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.2.a,Production and Processing,1.75,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.2.b,Food Production,1.14,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.3.a,Computers and Electronics,4.29,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.3.b,Engineering and Technology,2.36,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.3.c,Design,2.43,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.3.d,Building and Construction,1.14,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.3.e,Mechanical,1.14,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.a,Mathematics,3.82,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.b,Physics,1.09,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.c,Chemistry,1.09,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.d,Biology,1.09,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.e,Psychology,2.18,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.f,Sociology and Anthropology,2.23,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.4.g,Geography,2.23,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.5.a,Medicine and Dentistry,1.18,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.5.b,Therapy and Counseling,1.18,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.6,Education and Training,2.5,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.7.a,English Language,3.77,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.7.b,Foreign Language,1.36,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.7.c,Fine Arts,1.5,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.7.d,History and Archeology,1.73,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.7.e,Philosophy and Theology,1.45,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.8.a,Public Safety and Security,1.55,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.8.b,Law and Government,2.14,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.9.a,Telecommunications,1.55,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.9.b,Communications and Media,2.59,08/2024,Occupational Expert,,knowledge
+15-2051.01,2.C.10,Transportation,1.18,08/2024,Occupational Expert,,knowledge
+17-2041.00,2.C.1.a,Administration and Management,2.83,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.1.b,Administrative,1.91,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.1.c,Economics and Accounting,2.57,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.1.d,Sales and Marketing,1.91,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.1.e,Customer and Personal Service,2.17,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.1.f,Personnel and Human Resources,1.87,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.2.a,Production and Processing,3.95,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.2.b,Food Production,1.52,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.3.a,Computers and Electronics,3.17,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.3.b,Engineering and Technology,4.78,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.3.c,Design,4.0,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.3.d,Building and Construction,2.61,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.3.e,Mechanical,3.05,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.a,Mathematics,4.26,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.b,Physics,3.96,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.c,Chemistry,4.65,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.d,Biology,1.96,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.e,Psychology,1.48,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.f,Sociology and Anthropology,1.26,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.4.g,Geography,1.52,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.5.a,Medicine and Dentistry,1.09,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.5.b,Therapy and Counseling,1.09,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.6,Education and Training,2.7,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.7.a,English Language,3.74,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.7.b,Foreign Language,1.35,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.7.c,Fine Arts,1.04,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.7.d,History and Archeology,1.17,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.7.e,Philosophy and Theology,1.09,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.8.a,Public Safety and Security,2.78,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.8.b,Law and Government,2.3,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.9.a,Telecommunications,1.65,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.9.b,Communications and Media,2.04,08/2025,Occupational Expert,,knowledge
+17-2041.00,2.C.10,Transportation,1.7,08/2025,Occupational Expert,,knowledge
+17-2051.01,2.C.1.a,Administration and Management,3.5,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.1.b,Administrative,2.55,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.1.c,Economics and Accounting,2.68,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.1.d,Sales and Marketing,2.45,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.1.e,Customer and Personal Service,3.5,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.1.f,Personnel and Human Resources,2.24,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.2.a,Production and Processing,2.68,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.2.b,Food Production,1.09,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.3.a,Computers and Electronics,3.45,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.3.b,Engineering and Technology,4.9,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.3.c,Design,4.77,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.3.d,Building and Construction,4.23,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.3.e,Mechanical,2.5,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.a,Mathematics,4.18,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.b,Physics,3.68,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.c,Chemistry,2.29,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.d,Biology,1.91,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.e,Psychology,2.18,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.f,Sociology and Anthropology,1.77,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.4.g,Geography,2.77,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.5.a,Medicine and Dentistry,1.14,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.5.b,Therapy and Counseling,1.32,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.6,Education and Training,3.0,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.7.a,English Language,3.73,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.7.b,Foreign Language,1.18,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.7.c,Fine Arts,1.09,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.7.d,History and Archeology,1.82,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.7.e,Philosophy and Theology,1.5,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.8.a,Public Safety and Security,3.32,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.8.b,Law and Government,3.38,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.9.a,Telecommunications,2.05,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.9.b,Communications and Media,2.86,08/2023,Occupational Expert,,knowledge
+17-2051.01,2.C.10,Transportation,4.55,08/2023,Occupational Expert,,knowledge
+17-2061.00,2.C.1.a,Administration and Management,2.72,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.1.b,Administrative,2.31,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.1.c,Economics and Accounting,1.9,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.1.d,Sales and Marketing,2.04,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.1.e,Customer and Personal Service,2.21,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.1.f,Personnel and Human Resources,2.14,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.2.a,Production and Processing,2.83,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.2.b,Food Production,1.07,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.3.a,Computers and Electronics,4.71,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.3.b,Engineering and Technology,4.66,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.3.c,Design,4.14,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.3.d,Building and Construction,1.24,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.3.e,Mechanical,2.07,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.a,Mathematics,4.14,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.b,Physics,3.43,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.c,Chemistry,2.03,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.d,Biology,1.41,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.e,Psychology,1.71,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.f,Sociology and Anthropology,1.31,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.4.g,Geography,1.31,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.5.a,Medicine and Dentistry,1.38,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.5.b,Therapy and Counseling,1.25,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.6,Education and Training,2.9,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.7.a,English Language,3.79,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.7.b,Foreign Language,1.48,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.7.c,Fine Arts,1.1,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.7.d,History and Archeology,1.17,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.7.e,Philosophy and Theology,1.24,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.8.a,Public Safety and Security,2.28,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.8.b,Law and Government,2.25,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.9.a,Telecommunications,3.1,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.9.b,Communications and Media,2.38,08/2021,Occupational Expert,,knowledge
+17-2061.00,2.C.10,Transportation,1.52,08/2021,Occupational Expert,,knowledge
+17-2071.00,2.C.1.a,Administration and Management,2.89,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.1.b,Administrative,2.9,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.1.c,Economics and Accounting,2.31,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.1.d,Sales and Marketing,2.2,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.1.e,Customer and Personal Service,3.1,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.1.f,Personnel and Human Resources,2.29,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.2.a,Production and Processing,3.25,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.2.b,Food Production,1.33,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.3.a,Computers and Electronics,4.67,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.3.b,Engineering and Technology,4.74,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.3.c,Design,4.11,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.3.d,Building and Construction,2.3,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.3.e,Mechanical,3.19,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.a,Mathematics,3.72,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.b,Physics,3.58,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.c,Chemistry,2.36,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.d,Biology,1.15,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.e,Psychology,1.75,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.f,Sociology and Anthropology,1.42,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.4.g,Geography,1.8,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.5.a,Medicine and Dentistry,1.29,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.5.b,Therapy and Counseling,1.28,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.6,Education and Training,2.87,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.7.a,English Language,3.77,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.7.b,Foreign Language,1.56,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.7.c,Fine Arts,1.1,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.7.d,History and Archeology,1.3,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.7.e,Philosophy and Theology,1.37,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.8.a,Public Safety and Security,3.18,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.8.b,Law and Government,2.37,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.9.a,Telecommunications,2.61,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.9.b,Communications and Media,2.42,08/2023,Incumbent,N,knowledge
+17-2071.00,2.C.10,Transportation,2.12,08/2023,Incumbent,N,knowledge
+17-2072.00,2.C.1.a,Administration and Management,2.72,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.1.b,Administrative,2.1,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.1.c,Economics and Accounting,1.94,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.1.d,Sales and Marketing,2.16,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.1.e,Customer and Personal Service,2.62,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.1.f,Personnel and Human Resources,2.11,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.2.a,Production and Processing,2.82,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.2.b,Food Production,1.0,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.3.a,Computers and Electronics,4.55,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.3.b,Engineering and Technology,4.75,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.3.c,Design,4.34,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.3.d,Building and Construction,2.11,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.3.e,Mechanical,3.2,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.a,Mathematics,4.04,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.b,Physics,3.17,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.c,Chemistry,2.4,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.d,Biology,1.35,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.e,Psychology,1.5,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.f,Sociology and Anthropology,1.33,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.4.g,Geography,1.48,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.5.a,Medicine and Dentistry,1.31,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.5.b,Therapy and Counseling,1.4,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.6,Education and Training,3.01,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.7.a,English Language,3.75,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.7.b,Foreign Language,1.51,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.7.c,Fine Arts,1.13,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.7.d,History and Archeology,1.15,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.7.e,Philosophy and Theology,1.09,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.8.a,Public Safety and Security,2.4,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.8.b,Law and Government,2.65,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.9.a,Telecommunications,2.51,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.9.b,Communications and Media,1.76,08/2022,Incumbent,N,knowledge
+17-2072.00,2.C.10,Transportation,1.42,08/2022,Incumbent,N,knowledge
+17-2112.00,2.C.1.a,Administration and Management,3.45,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.1.b,Administrative,3.01,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.1.c,Economics and Accounting,2.56,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.1.d,Sales and Marketing,2.35,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.1.e,Customer and Personal Service,3.42,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.1.f,Personnel and Human Resources,2.81,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.2.a,Production and Processing,4.28,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.2.b,Food Production,1.35,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.3.a,Computers and Electronics,3.77,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.3.b,Engineering and Technology,4.41,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.3.c,Design,4.08,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.3.d,Building and Construction,2.86,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.3.e,Mechanical,4.2,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.a,Mathematics,3.89,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.b,Physics,3.1,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.c,Chemistry,2.65,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.d,Biology,1.5,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.e,Psychology,2.29,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.f,Sociology and Anthropology,1.57,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.4.g,Geography,1.54,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.5.a,Medicine and Dentistry,1.4,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.5.b,Therapy and Counseling,1.31,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.6,Education and Training,3.34,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.7.a,English Language,3.96,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.7.b,Foreign Language,1.28,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.7.c,Fine Arts,1.34,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.7.d,History and Archeology,1.29,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.7.e,Philosophy and Theology,1.3,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.8.a,Public Safety and Security,3.12,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.8.b,Law and Government,2.62,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.9.a,Telecommunications,2.16,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.9.b,Communications and Media,2.25,08/2020,Incumbent,N,knowledge
+17-2112.00,2.C.10,Transportation,2.28,08/2020,Incumbent,N,knowledge
+17-2112.02,2.C.1.a,Administration and Management,3.15,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.1.b,Administrative,2.9,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.1.c,Economics and Accounting,1.95,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.1.d,Sales and Marketing,1.9,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.1.e,Customer and Personal Service,3.7,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.1.f,Personnel and Human Resources,2.45,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.2.a,Production and Processing,4.15,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.2.b,Food Production,1.42,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.3.a,Computers and Electronics,3.15,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.3.b,Engineering and Technology,4.26,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.3.c,Design,3.6,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.3.d,Building and Construction,1.58,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.3.e,Mechanical,3.35,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.a,Mathematics,3.65,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.b,Physics,2.8,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.c,Chemistry,2.6,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.d,Biology,1.89,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.e,Psychology,2.11,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.f,Sociology and Anthropology,1.42,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.4.g,Geography,1.53,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.5.a,Medicine and Dentistry,1.7,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.5.b,Therapy and Counseling,1.05,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.6,Education and Training,3.25,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.7.a,English Language,3.75,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.7.b,Foreign Language,1.45,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.7.c,Fine Arts,1.0,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.7.d,History and Archeology,1.21,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.7.e,Philosophy and Theology,1.15,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.8.a,Public Safety and Security,2.5,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.8.b,Law and Government,2.9,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.9.a,Telecommunications,2.16,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.9.b,Communications and Media,2.25,08/2018,Occupational Expert,,knowledge
+17-2112.02,2.C.10,Transportation,1.8,08/2018,Occupational Expert,,knowledge
+17-2112.03,2.C.1.a,Administration and Management,3.23,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.1.b,Administrative,2.77,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.1.c,Economics and Accounting,2.62,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.1.d,Sales and Marketing,2.08,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.1.e,Customer and Personal Service,2.54,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.1.f,Personnel and Human Resources,2.38,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.2.a,Production and Processing,4.42,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.2.b,Food Production,1.27,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.3.a,Computers and Electronics,3.81,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.3.b,Engineering and Technology,4.42,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.3.c,Design,4.0,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.3.d,Building and Construction,2.48,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.3.e,Mechanical,4.08,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.a,Mathematics,3.96,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.b,Physics,3.42,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.c,Chemistry,2.58,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.d,Biology,1.6,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.e,Psychology,2.25,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.f,Sociology and Anthropology,1.44,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.4.g,Geography,1.6,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.5.a,Medicine and Dentistry,1.36,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.5.b,Therapy and Counseling,1.62,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.6,Education and Training,3.15,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.7.a,English Language,3.77,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.7.b,Foreign Language,1.54,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.7.c,Fine Arts,1.0,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.7.d,History and Archeology,1.15,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.7.e,Philosophy and Theology,1.54,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.8.a,Public Safety and Security,2.85,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.8.b,Law and Government,2.76,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.9.a,Telecommunications,2.04,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.9.b,Communications and Media,2.24,07/2017,Occupational Expert,,knowledge
+17-2112.03,2.C.10,Transportation,2.5,07/2017,Occupational Expert,,knowledge
+17-2131.00,2.C.1.a,Administration and Management,2.68,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.1.b,Administrative,2.58,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.1.c,Economics and Accounting,2.16,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.1.d,Sales and Marketing,2.08,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.1.e,Customer and Personal Service,2.32,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.1.f,Personnel and Human Resources,1.96,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.2.a,Production and Processing,4.17,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.2.b,Food Production,1.2,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.3.a,Computers and Electronics,3.44,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.3.b,Engineering and Technology,4.71,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.3.c,Design,3.4,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.3.d,Building and Construction,2.12,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.3.e,Mechanical,3.2,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.a,Mathematics,4.25,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.b,Physics,4.12,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.c,Chemistry,3.75,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.d,Biology,1.64,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.e,Psychology,1.36,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.f,Sociology and Anthropology,1.24,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.4.g,Geography,1.64,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.5.a,Medicine and Dentistry,1.36,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.5.b,Therapy and Counseling,1.2,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.6,Education and Training,2.76,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.7.a,English Language,3.88,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.7.b,Foreign Language,1.44,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.7.c,Fine Arts,1.12,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.7.d,History and Archeology,1.32,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.7.e,Philosophy and Theology,1.36,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.8.a,Public Safety and Security,2.17,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.8.b,Law and Government,1.88,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.9.a,Telecommunications,1.72,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.9.b,Communications and Media,2.24,08/2026,Occupational Expert,,knowledge
+17-2131.00,2.C.10,Transportation,1.72,08/2026,Occupational Expert,,knowledge
+17-2141.00,2.C.1.a,Administration and Management,3.21,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.1.b,Administrative,3.22,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.1.c,Economics and Accounting,2.39,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.1.d,Sales and Marketing,2.48,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.1.e,Customer and Personal Service,3.09,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.1.f,Personnel and Human Resources,2.65,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.2.a,Production and Processing,4.34,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.2.b,Food Production,1.0,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.3.a,Computers and Electronics,3.63,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.3.b,Engineering and Technology,4.46,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.3.c,Design,4.5,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.3.d,Building and Construction,2.68,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.3.e,Mechanical,4.23,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.a,Mathematics,3.88,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.b,Physics,3.38,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.c,Chemistry,2.63,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.d,Biology,1.85,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.e,Psychology,2.08,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.f,Sociology and Anthropology,1.83,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.4.g,Geography,1.76,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.5.a,Medicine and Dentistry,1.63,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.5.b,Therapy and Counseling,1.42,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.6,Education and Training,3.39,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.7.a,English Language,4.06,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.7.b,Foreign Language,1.64,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.7.c,Fine Arts,1.32,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.7.d,History and Archeology,1.32,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.7.e,Philosophy and Theology,1.5,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.8.a,Public Safety and Security,3.73,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.8.b,Law and Government,2.62,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.9.a,Telecommunications,2.3,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.9.b,Communications and Media,2.32,08/2024,Incumbent,N,knowledge
+17-2141.00,2.C.10,Transportation,2.13,08/2024,Incumbent,N,knowledge
+17-2141.02,2.C.1.a,Administration and Management,3.24,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.1.b,Administrative,2.38,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.1.c,Economics and Accounting,2.52,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.1.d,Sales and Marketing,2.1,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.1.e,Customer and Personal Service,2.71,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.1.f,Personnel and Human Resources,2.19,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.2.a,Production and Processing,3.33,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.2.b,Food Production,1.29,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.3.a,Computers and Electronics,3.85,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.3.b,Engineering and Technology,4.71,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.3.c,Design,3.86,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.3.d,Building and Construction,1.76,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.3.e,Mechanical,4.14,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.a,Mathematics,4.33,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.b,Physics,4.35,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.c,Chemistry,3.0,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.d,Biology,1.57,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.e,Psychology,1.79,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.f,Sociology and Anthropology,1.48,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.4.g,Geography,1.75,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.5.a,Medicine and Dentistry,1.1,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.5.b,Therapy and Counseling,1.1,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.6,Education and Training,2.81,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.7.a,English Language,3.7,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.7.b,Foreign Language,1.85,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.7.c,Fine Arts,1.05,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.7.d,History and Archeology,1.38,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.7.e,Philosophy and Theology,1.24,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.8.a,Public Safety and Security,2.67,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.8.b,Law and Government,2.6,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.9.a,Telecommunications,2.43,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.9.b,Communications and Media,2.33,08/2022,Occupational Expert,,knowledge
+17-2141.02,2.C.10,Transportation,3.76,08/2022,Occupational Expert,,knowledge
+17-2199.03,2.C.1.a,Administration and Management,3.05,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.1.b,Administrative,2.9,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.1.c,Economics and Accounting,3.2,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.1.d,Sales and Marketing,2.55,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.1.e,Customer and Personal Service,3.55,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.1.f,Personnel and Human Resources,2.25,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.2.a,Production and Processing,2.1,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.2.b,Food Production,1.05,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.3.a,Computers and Electronics,3.25,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.3.b,Engineering and Technology,4.6,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.3.c,Design,3.9,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.3.d,Building and Construction,4.1,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.3.e,Mechanical,4.21,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.a,Mathematics,4.25,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.b,Physics,3.45,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.c,Chemistry,2.35,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.d,Biology,1.7,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.e,Psychology,1.65,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.f,Sociology and Anthropology,1.35,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.4.g,Geography,1.75,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.5.a,Medicine and Dentistry,1.05,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.5.b,Therapy and Counseling,1.0,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.6,Education and Training,2.55,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.7.a,English Language,3.75,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.7.b,Foreign Language,1.3,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.7.c,Fine Arts,1.05,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.7.d,History and Archeology,1.25,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.7.e,Philosophy and Theology,1.15,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.8.a,Public Safety and Security,2.6,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.8.b,Law and Government,3.05,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.9.a,Telecommunications,1.9,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.9.b,Communications and Media,1.8,08/2026,Occupational Expert,,knowledge
+17-2199.03,2.C.10,Transportation,1.7,08/2026,Occupational Expert,,knowledge
+17-2199.05,2.C.1.a,Administration and Management,2.36,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.1.b,Administrative,2.52,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.1.c,Economics and Accounting,2.18,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.1.d,Sales and Marketing,1.28,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.1.e,Customer and Personal Service,1.99,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.1.f,Personnel and Human Resources,1.91,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.2.a,Production and Processing,4.15,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.2.b,Food Production,1.11,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.3.a,Computers and Electronics,3.02,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.3.b,Engineering and Technology,4.65,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.3.c,Design,4.25,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.3.d,Building and Construction,2.19,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.3.e,Mechanical,4.11,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.a,Mathematics,3.89,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.b,Physics,3.27,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.c,Chemistry,2.13,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.d,Biology,1.31,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.e,Psychology,1.55,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.f,Sociology and Anthropology,1.23,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.4.g,Geography,1.09,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.5.a,Medicine and Dentistry,1.09,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.5.b,Therapy and Counseling,1.01,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.6,Education and Training,2.87,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.7.a,English Language,2.97,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.7.b,Foreign Language,1.33,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.7.c,Fine Arts,1.0,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.7.d,History and Archeology,1.0,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.7.e,Philosophy and Theology,1.04,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.8.a,Public Safety and Security,2.76,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.8.b,Law and Government,1.5,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.9.a,Telecommunications,2.05,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.9.b,Communications and Media,1.98,08/2022,Incumbent,N,knowledge
+17-2199.05,2.C.10,Transportation,1.65,08/2022,Incumbent,N,knowledge
+17-2199.08,2.C.1.a,Administration and Management,2.77,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.1.b,Administrative,2.5,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.1.c,Economics and Accounting,2.13,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.1.d,Sales and Marketing,2.27,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.1.e,Customer and Personal Service,2.83,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.1.f,Personnel and Human Resources,2.1,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.2.a,Production and Processing,3.7,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.2.b,Food Production,1.67,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.3.a,Computers and Electronics,4.45,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.3.b,Engineering and Technology,4.79,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.3.c,Design,4.63,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.3.d,Building and Construction,2.3,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.3.e,Mechanical,4.21,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.a,Mathematics,4.2,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.b,Physics,3.93,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.c,Chemistry,2.6,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.d,Biology,1.87,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.e,Psychology,1.67,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.f,Sociology and Anthropology,1.43,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.4.g,Geography,1.4,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.5.a,Medicine and Dentistry,1.47,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.5.b,Therapy and Counseling,1.3,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.6,Education and Training,3.3,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.7.a,English Language,4.0,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.7.b,Foreign Language,1.9,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.7.c,Fine Arts,1.13,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.7.d,History and Archeology,1.23,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.7.e,Philosophy and Theology,1.37,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.8.a,Public Safety and Security,2.93,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.8.b,Law and Government,2.13,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.9.a,Telecommunications,2.83,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.9.b,Communications and Media,2.17,08/2018,Occupational Expert,,knowledge
+17-2199.08,2.C.10,Transportation,1.87,08/2018,Occupational Expert,,knowledge
+19-3011.00,2.C.1.a,Administration and Management,2.62,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.1.b,Administrative,1.96,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.1.c,Economics and Accounting,4.46,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.1.d,Sales and Marketing,1.79,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.1.e,Customer and Personal Service,2.21,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.1.f,Personnel and Human Resources,2.26,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.2.a,Production and Processing,1.79,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.2.b,Food Production,1.08,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.3.a,Computers and Electronics,3.78,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.3.b,Engineering and Technology,1.83,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.3.c,Design,1.42,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.3.d,Building and Construction,1.17,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.3.e,Mechanical,1.12,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.a,Mathematics,4.54,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.b,Physics,1.33,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.c,Chemistry,1.21,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.d,Biology,1.29,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.e,Psychology,2.13,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.f,Sociology and Anthropology,2.5,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.4.g,Geography,2.33,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.5.a,Medicine and Dentistry,1.29,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.5.b,Therapy and Counseling,1.21,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.6,Education and Training,3.12,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.7.a,English Language,4.04,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.7.b,Foreign Language,1.67,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.7.c,Fine Arts,1.08,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.7.d,History and Archeology,2.42,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.7.e,Philosophy and Theology,1.75,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.8.a,Public Safety and Security,1.29,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.8.b,Law and Government,2.67,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.9.a,Telecommunications,1.75,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.9.b,Communications and Media,2.75,08/2024,Occupational Expert,,knowledge
+19-3011.00,2.C.10,Transportation,1.5,08/2024,Occupational Expert,,knowledge
+19-3099.01,2.C.1.a,Administration and Management,3.4,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.1.b,Administrative,2.5,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.1.c,Economics and Accounting,2.9,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.1.d,Sales and Marketing,2.2,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.1.e,Customer and Personal Service,3.1,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.1.f,Personnel and Human Resources,2.5,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.2.a,Production and Processing,1.95,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.2.b,Food Production,1.1,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.3.a,Computers and Electronics,3.47,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.3.b,Engineering and Technology,3.3,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.3.c,Design,3.0,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.3.d,Building and Construction,2.1,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.3.e,Mechanical,1.3,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.a,Mathematics,3.85,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.b,Physics,1.8,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.c,Chemistry,1.6,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.d,Biology,1.5,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.e,Psychology,2.45,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.f,Sociology and Anthropology,2.74,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.4.g,Geography,3.7,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.5.a,Medicine and Dentistry,1.1,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.5.b,Therapy and Counseling,1.0,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.6,Education and Training,2.37,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.7.a,English Language,3.89,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.7.b,Foreign Language,1.35,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.7.c,Fine Arts,1.1,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.7.d,History and Archeology,2.05,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.7.e,Philosophy and Theology,1.53,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.8.a,Public Safety and Security,2.75,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.8.b,Law and Government,3.68,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.9.a,Telecommunications,1.7,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.9.b,Communications and Media,2.9,08/2023,Occupational Expert,,knowledge
+19-3099.01,2.C.10,Transportation,4.84,08/2023,Occupational Expert,,knowledge
+53-4031.00,2.C.1.a,Administration and Management,2.64,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.1.b,Administrative,2.34,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.1.c,Economics and Accounting,1.63,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.1.d,Sales and Marketing,1.9,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.1.e,Customer and Personal Service,2.94,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.1.f,Personnel and Human Resources,2.2,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.2.a,Production and Processing,2.0,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.2.b,Food Production,1.43,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.3.a,Computers and Electronics,2.79,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.3.b,Engineering and Technology,2.12,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.3.c,Design,1.58,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.3.d,Building and Construction,1.49,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.3.e,Mechanical,2.87,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.a,Mathematics,2.68,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.b,Physics,2.42,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.c,Chemistry,2.49,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.d,Biology,1.67,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.e,Psychology,2.31,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.f,Sociology and Anthropology,1.89,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.4.g,Geography,2.4,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.5.a,Medicine and Dentistry,1.85,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.5.b,Therapy and Counseling,2.06,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.6,Education and Training,3.11,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.7.a,English Language,3.46,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.7.b,Foreign Language,1.31,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.7.c,Fine Arts,1.29,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.7.d,History and Archeology,1.56,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.7.e,Philosophy and Theology,1.55,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.8.a,Public Safety and Security,3.98,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.8.b,Law and Government,3.01,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.9.a,Telecommunications,2.89,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.9.b,Communications and Media,2.28,07/2013,Incumbent,N,knowledge
+53-4031.00,2.C.10,Transportation,3.95,07/2013,Incumbent,N,knowledge

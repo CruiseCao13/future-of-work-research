@@ -1,0 +1,19 @@
+claim_id,report,claim,source_ids,locator,calculation
+C01,01,World cycle indicators and Singapore contrasts,C-W1;C-W2;C-W7,World and Singapore annual observations 2019-25,data/snapshots/comparison_wdi.csv and figures/comparison_cycle.png
+C02,01,All 25 employment ratios fell in 2020 and nine exceeded 2019 in 2025,C-W7,SL.EMP.TOTL.SP.ZS excluding WLD,Compare 2020 and 2025 with 2019 by ISO in comparison_wdi.csv
+C03,01,Older population share rose in 25 economies and labour force expanded in 23,C-W3;C-W4;C-W7,2016 to 2025 excluding WLD,tables/comparison_markets.csv count positive differences and CAGR
+C04,01,World manufacturing share declined between 2019 and 2025,C-W8,NV.IND.MANF.ZS WLD,data/snapshots/comparison_wdi.csv
+C05,03,Labour force size and sector comparisons,C-W1;C-W3;C-W8,2025 except manufacturing 2024,tables/comparison_markets.csv labour force divided by one million
+C06,03,Relative price levels and currency changes,C-W5;C-W6,Consumption PPP and annual FX,tables/comparison_markets.csv relative_price_pct and fx_pct_change
+C07,19,Eleven paired skill profiles and one missing risk profile,C-ONET,Essential and transferable skill importance and occupation definitions,tables/comparison_transitions.csv from src/comparison/analyse.py
+C08,19,Training and education proxies at the US parent level,C-BLS;C-NEM,Table 1.2 parent codes,tables/comparison_transitions.csv excluding residual groups
+C09,19,SMRT requires an engineering degree and lists maintenance experience as a bonus,ISMRTR,Job 1214970166 duties and qualifications,Direct review
+C10,19,Temus requires three to seven years and AppLovin lists three to five years,HG-temus;HG-applovin,Jobs 5211840008 and 4737370006 qualification sections,Direct review of employer feeds
+C11,19,Engineers Gate graduate internship and OKX experienced fraud analytics example,HG-engineersgate;HG-okx,Jobs 8328653 and 7575853003 qualification sections,Direct review of employer feeds
+C12,21,US occupation comparisons and coverage of 831 line items,C-BLS;C-OPEN;C-NEM,Table 1.2 detailed codes and all occupations row,data/snapshots/comparison_bls.csv and tables/comparison_groups.csv
+C13,21,115 eligible categories and sensitivity across five preferences,C-BLS;C-ONET,Table 1.2 and occupation_data title alignment,tables/comparison_inputs.csv and tables/comparison_sensitivity.csv
+C14,21,Automation context and projected growth have weak rank association,C-BLS;C-ONET,Work context 4.C.3.b.2 and Table 1.2,tables/comparison_profiles.csv complete pairs and tests/test_comparison.py
+C15,21,Fifty study titles collapse to 33 candidate profiles and 26 parent groups,C-ONET;C-NEM,occupation_data descriptions,tables/comparison_roles.csv unique onet and candidate_parent
+C16,03,Currency calculations agree within 0.0005 but population and central tendency differ,C-ILO;C-W5;C-W6,"EAR_EMTA_SEX_CUR_NB_A total sex 2021 metadata, COND edition 19 December 2026",tables/comparison_earnings_audit.csv and src/comparison/verify.R
+C17,21,"All 523 MOM labels matched SSOC 2024. ISCO links are single for 482, multiple for 38 and missing for 3",C-SSOC;C-ISCO;S-wages,SSOC 2024 Structure and SSOC2024-ISCO08 from row 6 plus MOM June 2025 occ_desc,src/comparison/singapore.py exact case-fold links and tables/comparison_ssoc.csv
+C18,21,Median gross spread ratio 1.33 across 108 ISCO groups with multiple unambiguous labels,C-SSOC;C-ISCO;S-wages,Monthly gross and basic wage medians for single destinations,tables/comparison_isco.csv and src/comparison/verify.R
