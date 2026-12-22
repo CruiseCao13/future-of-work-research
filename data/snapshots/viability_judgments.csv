@@ -1,0 +1,73 @@
+case,tender,prior,numbers,added,removed,first,basis,second,second_basis
+1,SDC000ETT25000015,SDC000ETT24000014,0,maintain,install,D,human resources versus operations,D,The applications support separate functions in operations and human resources.
+2,CPF000ETT25000009,CPF000ETT23000012,0,advise,maintain,C,certification advice versus upgrading works,C,"The certification goal overlaps, but the work shifts from advice to upgrades and upkeep."
+3,NEA000ETT25000035,NEA000ETT22000045,0,,,U,unspecified environmental sampling scope,C,The testing remit broadens beyond a specific coastal water focus.
+4,PAS000ETT25000025,PAS000ETT22000144,0,design|supply,,D,events versus clothing,D,Organizing community discussions and supplying uniforms are separate activities.
+5,MHA00003000023108,MHA00003000020431,0,,install,C,fit-out versus learning space subset,C,"The interiors work overlaps at one facility, with a shift to teaching spaces."
+6,SFA000ETT25000005,SFA000ETT21000041,0,install|supply,,D,doors versus laboratory supplies,D,Building fire protection and laboratory synthesis serve unrelated needs.
+7,HDB000ETT25000007,HDB000ETT23000084,1,,,C,different works batches,S,The same structural treatment is repeated in another batch.
+8,PUB000ETT25000146,PUB000ETT23000149,0,install,maintain,C,instrumentation service versus titrator,C,The instrument package changes from general supply and upkeep to installing a specific analyzer.
+9,MHA00003000022844,MHA00003000014767,0,audit,,D,mechanical project management versus audiovisual,D,Managing building systems work and replacing stage equipment involve distinct trades.
+10,FINHQ0ETT24000004,FINHQ0ETT23000005,1,,,D,budgeting versus document portal,D,The two applications serve budgeting and policy access respectively.
+11,NST000ETT25000051,NST000ETT24000082,1,,,C,cluster configuration and warranty,C,A computing expansion and a dedicated AI installation differ in hardware focus and warranty.
+12,ITE000ETT25000057,ITE000ETT22000041,1,,supply,D,cooling versus virtual reality,D,The teaching tools cover unrelated subjects in building systems and digital media.
+13,FOR000ETT24000072,FOR000ETT22000020,0,,maintain,S,same location and landscaping,S,Both cover care of the grounds at the same diplomatic mission.
+14,NYP000ETT25000009,NYP000ETT25000003,1,,supply,D,escalators versus placement,D,Escalator upgrades and placement services share only bidding instructions.
+15,IRA000ETT25000007,IRA000ETT21000007,0,,,C,different audit funds,S,"Both require financial audits of funds, with more specific fund names in one."
+16,HDB000ETT25000060,HDB000ETT22000028,1,,,S,same region and advisory work,S,The same specialist role and region appear with an added project number.
+17,MPA000ETT25000006,MPA000ETT24000008,0,,,C,coastline and depth differ,C,The marine investigation changes in depth and coastal protection checks are added.
+18,TPO000ETT26000006,TPO000ETT22000021,1,train,,D,controllers versus characterisation,D,Industrial controllers and chip testing instruments have distinct purposes.
+19,CAA000ETT25000019,CAA000ETT22000006,0,,,C,security coverage differs,C,"Both cover building systems, with security explicitly included in only one scope."
+20,HDB000ETT25000024,HDB000ETT24000221,1,,,C,project and unit count differ,C,The housing projects and unit counts differ.
+21,CDVHQ0ETT25000004,CDVHQ0ETT24000008,1,,train,C,works at different facilities,C,Similar alterations serve different facilities and activities.
+22,NYP000ETT24000025,NYP000ETT21000003,0,,,D,customer versus counselling software,D,Customer relations and counselling records support distinct workflows.
+23,PAS000ETT25000075,PAS000ETT22000185,1,,,S,dinner agreement and options align,S,"The dining service, recipients and renewal periods agree."
+24,PUB000ETT25000010,PUB000ETT23000080,1,,,C,sewer site differs,C,The remaining sewer works cover different districts.
+25,SSC000ETT25000005,SSC000ETT24000007,1,lease,install|supply,C,lease versus installation,C,Equipment leasing across gyms changes to supply and installation at one gym.
+26,LTA000ETT24000128,LTA000ETT20300113,0,,,S,arterial system maintenance,S,Both cover upkeep of traffic control on arterial roads.
+27,MHA00003000024880,MHA00003000018376,0,advise,,C,different project management assets,C,"Project management covers different assets, floating infrastructure and a firing range."
+28,SLA000ETT25000014,SLA000ETT21000016,0,,,C,additional island,C,The same marine maintenance extends to an additional island.
+29,PUB000ETT25000023,PUB000ETT24000071,1,,,S,same plant and replacement work,S,The equipment replacement and plant match despite a contract number.
+30,PAS000ETT25000117,PAS000ETT22000215,1,,,D,counsel versus recruitment,D,Providing legal advice is separate from hiring staff.
+31,PAS000ETT25000037,PAS000ETT22000174,0,,,C,lift works and location,C,The clubs differ and one package includes lift work.
+32,MOESCHETT25000021,MOESCHETT21000017,0,,,S,same meals and potential duration,S,"The catering site, base term and maximum extension match despite annual renewal wording."
+33,EMA000ETT25000003,EMA000ETT21000005,1,,advise,S,same pay and job review,S,"Both review pay and evaluate jobs, with documentation made explicit in one."
+34,MAS000ETT25000022,MAS000ETT23000060,0,,,C,strategic plan versus refresh,C,"The same platform is involved, but support planning and a technical upgrade differ."
+35,JTC000ETT25000026,JTC000ETT22000055,1,,,C,demolition locations differ,C,The factory removals cover different groups of sites.
+36,NEA000ETT25000009,NEA000ETT22000024,0,,,S,same safety support and sites,S,The safety services and covered facilities match.
+37,NHB000ETT25000005,NHB000ETT23000015,1,,design,D,production versus transport,D,Digital production and physical transport of art require different services.
+38,CAA000ETT25000047,CAA000ETT21000056,0,,,C,equipment versus network upgrade,C,"The same network is involved, but specified component supply differs from general upgrades."
+39,HDB000ETT25000132,HDB000ETT22000158,1,,,S,crossing maintenance consecutive terms,S,The crossing maintenance repeats for another three-year cycle.
+40,HDB000ETT25000284,HDB000ETT24000164,1,,,C,senior works added,C,A different upgrade package also includes a separate senior housing project.
+41,PUB000ETT25000168,PUB000ETT21000174,0,lease,supply,D,machine hire versus cartridges,D,Filtration supplies and machine hire serve different tasks at the plant.
+42,NPO000ETT25000018,NPO000ETT24000014,0,,,C,general versus site-specific consulting,C,A general consultancy term changes to work on two named facilities.
+43,HLTHQ0ETT24000122,HLTHQ0ETT24000038,0,,,C,care facility site differs,C,The surveying role and building type match at different sites.
+44,PMOHQ0ETT25000002,PMOHQ0ETT23000003,1,,,S,same event and venue,S,The same event catering recurs at the same venue in another year.
+45,PUB000ETT25000091,PUB000ETT24000007,1,,,C,sewer location differs,C,The sewer projects cover different areas.
+46,CCYNYCETT25000008,CCYNYCETT23000013,1,supply,,D,transport versus bedding,D,Staff transport and bedding supply have unrelated purposes.
+47,FOR000ETT25000009,FOR000ETT22000020,0,,,D,grounds versus mechanical maintenance,D,The same site requires distinct grounds and engineering trades.
+48,HDB000ETT24000266,HDB000ETT24000026,1,,,C,blocks and dwelling count differ,C,The housing developments differ in neighbourhood and size.
+49,MHA00003000024881,MHA00003000017924,0,,,C,consultancy for different assets,C,The consulting work concerns different structures with different design needs.
+50,NPB000ETT24000100,NPB000ETT22000077,1,,,S,same region and scope,S,"The same grounds services, regional branch and three-year duration align."
+51,MAS000ETT25000055,MAS000ETT23000063,0,audit|install,,D,fire versus electrical,D,Fire equipment servicing and electrical certification cover distinct systems and duties.
+52,FOR000ETT25000061,FOR000ETT22000049,0,,,S,same grounds service,S,The services and diplomatic premises match.
+53,LTA000ETT24000070,LTA000ETT23000020,1,install|supply,,D,track versus fire,D,Railway track installation and fire protection are separate construction trades.
+54,TOT000ETT25000002,TOT000ETT24000003,1,,,C,single platform versus broad social,C,The marketing remit changes from a single platform to social media generally.
+55,GVT000ETT25000001,GVT000ETT20300051,0,,,S,matching audit remit,S,The security and audit work covers the same groups of public bodies.
+56,HDB000ETT25000195,HDB000ETT24000113,1,,,C,different batches,S,The same car park improvements recur under another batch number.
+57,NAC000ETT25000004,NAC000ETT21000007,0,audit,,D,audit versus legal,D,A grant audit and legal advice are separate professional services.
+58,SSC000ETT25000025,SSC000ETT23000040,0,,,C,event portfolio differs,C,Coverage of two named events changes to a broader two-year sports calendar.
+59,MHA00003000021790,MHA00003000018164,0,,,D,registry versus sensors,D,Records software and an odor sensor network are unrelated.
+60,RPO000ETT25000023,RPO000ETT24000007,1,,,C,training scope and duration,C,The coaching expands to two teams and a longer initial term.
+61,HLTHQ0ETT25000151,HLTHQ0ETT21000059,1,,,S,same care audit settings,S,Both inspect and audit the same three care settings.
+62,MOE000ETT25000066,MOE000ETT24000089,0,,,C,different sports and terms,C,Officiating requires a different sport and the appointment terms change.
+63,PUB000ETT25000145,PUB000ETT23000140,0,,,S,same carbon tests,S,The test material and water treatment site match.
+64,NST000ETT25000068,NST000ETT22000080,0,,,C,extra site,C,The same technical services extend to another facility.
+65,CPF000ETT25000022,CPF000ETT23000014,0,,,S,same facilities and intervals,S,"The maintenance scope, frequency and four locations agree."
+66,FOR000ETT25000008,FOR000ETT24000007,1,design,,C,changed areas of focus,C,The same course count covers three focus areas in place of one.
+67,MHA00003000025286,MHA00003000007742,0,,,C,dormitory added,C,The same hall project is bundled with additional dormitory work.
+68,MHA00003000021867,MHA00003000020095,0,,design,D,radio versus optics,D,Radio communications and optical sensing are distinct operational systems.
+69,NPB000ETT24000095,NPB000ETT21000112,0,supply,,C,labour and site differ,C,The grounds work covers different branches and one specifies extra staffing.
+70,PUB000ETT25000096,PUB000ETT23000189,1,,,C,diameter versus regional coverage,U,Pipe size and geographical zone do not establish whether the rehabilitation scopes overlap.
+71,NLB000ETT25000019,NLB000ETT24000029,0,lease,supply,D,scanner versus vending,D,Library scanning equipment and retail vending machines have unrelated functions.
+72,HDB000ETT24000251,HDB000ETT24000039,1,,,C,batch and project terms,S,The same engineering and surveying disciplines support demolition in another batch.
