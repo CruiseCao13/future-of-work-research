@@ -21,7 +21,7 @@ The US authors attribute the gap mainly to reduced hiring and find less adjustme
 
 ## Singapore adoption and the path to employment
 
-IMDA reports AI use among SMEs rising from 4.2% to 14.5% in 2023–24, and among non-SMEs from 44.0% to 62.5%. A larger *relative* increase at small firms coexisted with a wider percentage-point gap. Its definition includes embedded features, far broader than deployed autonomous agents. [Firm adoption data](../tables/industry_adoption.csv).
+Singapore’s Infocomm Media Development Authority (IMDA) reports AI use among small and medium enterprises (SMEs) rising from 4.2% to 14.5% in 2023–24, and among non-SMEs from 44.0% to 62.5%. A larger *relative* increase at small firms coexisted with a wider percentage-point gap. Its definition includes embedded features, far broader than deployed autonomous agents. [Firm adoption data](../tables/industry_adoption.csv).
 
 ![Proportion of Singapore firms reporting use of AI in selected industries](../figures/industry_adoption.svg)
 

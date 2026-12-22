@@ -8,7 +8,7 @@
 
 ## Scope and method
 
-Use the same two EDB activity labels in each annual Table A. Divide incremental jobs expected on completion by nominal fixed assets in S$ billions. Ratios describe a project mix. Neither category isolates semiconductor firms, and precision engineering also serves other markets. The EDB 2022 report identifies exceptional early-year electronics projects and a subsequent demand slowdown.
+Track electronics and precision engineering in the Singapore Economic Development Board (EDB) annual Table A. Include biomedical manufacturing as a further 2025 benchmark. Divide incremental jobs expected on completion by nominal fixed assets in S$ billions. Ratios describe a project mix. Neither category isolates semiconductor firms, and precision engineering also serves other markets. The EDB 2022 report identifies exceptional early-year electronics projects and a subsequent demand slowdown.
 
 ![Singapore project commitments for electronics and precision engineering, 2022 through 2025](../figures/industry_electronics.svg)
 

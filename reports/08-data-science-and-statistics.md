@@ -8,7 +8,7 @@
 
 ## Scope and method
 
-IMDA’s Lightcast analysis uses all technology postings in each endpoint year as its denominator. Recover the rounded Python and SQL baselines by subtracting published percentage-point changes. Compare separately with IMDA and MOM employment stocks. No link exists here between a posted requirement and a worker’s eventual job or pay.
+The Infocomm Media Development Authority (IMDA) analysis of Lightcast data uses all technology postings in each endpoint year as its denominator. Recover the rounded Python and SQL baselines by subtracting published percentage-point changes. Compare separately with IMDA and Ministry of Manpower employment stocks. No link exists here between a posted requirement and a worker’s eventual job or pay.
 
 | Requirement | 2019 share | 2024 share | Percentage-point change |
 |---|---:|---:|---:|

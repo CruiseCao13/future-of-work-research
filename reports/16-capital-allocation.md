@@ -25,7 +25,7 @@ EXP-011 compares successive project portfolios secured by the Singapore Economic
 
 The 2025 cohort had **3,033 fewer expected jobs** than its predecessor. Headquarters and professional services accounted for a decline of 2,123, electronics 847 and precision engineering 597. Biomedical manufacturing added 977 and R&D added 450. All other activities together contributed a net decline of 893. Project mix can explain an important part of the divergence without invoking generative AI. These differences do not measure layoffs.
 
-Annual TBE changed in the same direction as jobs in six of nine comparisons. Removing any one cohort, and skipping comparisons across the gap, preserves the majority direction for both measures. The relationship partly reflects accounting. Wages themselves enter TBE. A small number of large projects could dominate both series. Nine overlapping comparisons cannot distinguish a stable relationship from timing or inflation effects.
+Annual TBE changed in the same direction as jobs in six of nine comparisons. Removing any one cohort, and skipping comparisons across the gap, preserves the majority direction for both measures. Wages themselves enter TBE, so some agreement could arise mechanically. A small number of large projects could dominate both series. Nine overlapping comparisons cannot distinguish a stable relationship from timing or inflation effects.
 
 ## A counterexample from realised accounts
 
