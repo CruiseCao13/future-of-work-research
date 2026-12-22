@@ -1,0 +1,27 @@
+route,ambiguous_excluded,legacy_titles,legacy_strict,legacy_posters,legacy_unknown_years,legacy_cue,archive_titles,archive_strict,archive_posters,archive_unknown_years,archive_cue,archive_2026_cue,archive_tight,archive_tight_cue,archive_confirmed_fulltime_tag,pay_reference,match,sgd_25,sgd_50,sgd_75
+Data analyst,0,10,2,2,2,0,5,1,1,1,0,0,0,0,0,statistical officer/data analyst,composite,4561,5869,7375
+Business analyst,0,5,2,1,0,0,17,12,7,9,2,1,5,1,4,ict business process consultant/business analyst,ICT subset,5588,8445,11400
+Operations analyst,0,2,1,1,0,0,2,2,1,1,1,1,2,1,2,,,,,
+Operations research analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,operations research analyst,literal,7114,9600,13398
+Supply chain analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,logistics/production planner,bridge,3300,4443,5939
+Procurement analyst,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,purchasing agent,bridge,3054,4077,5353
+Risk analyst,0,3,0,0,0,0,1,1,1,0,0,0,1,0,1,compliance officer/risk analyst (financial),financial subset,6785,9500,15000
+Credit risk analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Financial analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,financial analyst,literal,6050,8366,12786
+Energy analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Commodity analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Power market analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Reliability engineer,6,7,0,0,0,0,0,0,0,0,0,0,0,0,0,maintenance planner,bridge,3150,5341,6492
+Asset management analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,maintenance planner,physical bridge,3150,5341,6492
+Industrial data scientist,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Manufacturing analytics engineer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,manufacturing engineer,bridge,5180,6476,8833
+Infrastructure analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+AI implementation specialist,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Technical product specialist,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Commercial analyst,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,
+Project engineer,0,1,1,1,1,0,9,8,2,8,0,0,2,0,2,,,,,
+Field service engineer,0,3,1,1,1,0,10,10,5,5,1,1,2,1,2,,,,,
+Operations executive,0,8,6,3,6,0,12,10,5,7,4,2,7,2,5,,,,,
+Procurement officer,0,1,1,1,0,0,4,4,2,0,0,0,3,0,3,purchasing agent,adjacent,3054,4077,5353
+Data scientist,0,16,1,1,1,0,8,5,3,4,1,1,3,1,3,data scientist,literal,7857,10111,13727
+Quality engineer,0,1,1,1,1,0,10,9,6,3,2,2,5,2,5,quality control/assurance engineer,industrial subset,4780,6803,8600

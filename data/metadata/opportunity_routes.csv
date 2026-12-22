@@ -1,0 +1,27 @@
+route,prior_task,missing_evidence,bridge,commercial_test,pay_reference,match
+Data analyst,Fault logs,SQL joins with reconciled totals,Merchant operations,Exception register,statistical officer/data analyst,composite
+Business analyst,Incident handover,Requirements and user acceptance,Product support,Workflow acceptance tests,ict business process consultant/business analyst,ICT subset
+Operations analyst,Shift controls,Reconciliation and exception policy,Operations executive,Exception escalation design,,
+Operations research analyst,Resource scheduling,Optimisation under uncertain arrivals,Production planning,Route and staffing model,operations research analyst,literal
+Supply chain analyst,Spares planning,Inventory and lead-time variability,Material planning,Stockout review,logistics/production planner,bridge
+Procurement analyst,Vendor coordination,Sourcing controls and ERP,Procurement officer,Tender scope comparison,purchasing agent,bridge
+Risk analyst,Failure severity,Control tests and loss definitions,Controls operations,Assurance reporting,compliance officer/risk analyst (financial),financial subset
+Credit risk analyst,Threshold monitoring,Default cohorts and calibration,Loan servicing,Portfolio data controls,,
+Financial analyst,Project costs,Accounting and forecast reconciliation,Project cost control,Variance analysis,financial analyst,literal
+Energy analyst,Equipment duty cycles,Meter boundaries and occupancy,Facilities operations,Peer intensity screening,,
+Commodity analyst,Physical inventory,Freight and contract basis,Trade operations,Cargo reconciliation,,
+Power market analyst,Load variation,Settlement and market rules,Meter operations,Settlement checks,,
+Reliability engineer,Failure histories,Root cause and censored lifetime analysis,Maintenance planning,Work-order audit,maintenance planner,bridge
+Asset management analyst,Equipment inventory,Lifecycle cost and asset condition,Maintenance planning,Register reconciliation,maintenance planner,physical bridge
+Industrial data scientist,Signal interpretation,Leakage controls and deployment,Quality engineering,Process drift report,,
+Manufacturing analytics engineer,Process limits,Yield and measurement system design,Manufacturing engineering,Test data checks,manufacturing engineer,bridge
+Infrastructure analyst,Service continuity,Capacity constraints and scenario costing,Project controls,Asset renewal register,,
+AI implementation specialist,Issue handling,Evaluation cases and rollback,Product support,Acceptance harness,,
+Technical product specialist,Fault explanation,Customer diagnosis and demos,Technical support,Service knowledge base,,
+Commercial analyst,Cost tracking,Margin bridge and pricing,Cost control,Quote reconciliation,,
+Project engineer,Site coordination,Drawing review and project delivery,Project coordinator,Commissioning evidence,,
+Field service engineer,Equipment troubleshooting,Supervised domain work,Maintenance technician,Service history,,
+Operations executive,Shift coordination,Customer onboarding and escalation,Operations associate,Shift coverage tests,,
+Procurement officer,Vendor follow-up,Purchase orders and material planning,Inventory control,Delivery reconciliation,purchasing agent,adjacent
+Data scientist,Sensor analysis,Python SQL statistics and validation,Project analyst,Evaluation cases,data scientist,literal
+Quality engineer,Failure investigation,Test design and acceptance,Quality technician,Exception audit,quality control/assurance engineer,industrial subset

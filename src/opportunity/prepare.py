@@ -16,6 +16,7 @@ STOP = set(
 PATTERNS = {
     "AI terms": r"\b(?:artificial intelligence|genai|generative ai|large language models?|ai)\b",
     "Model checks": r"\b(?:ai|model|llm|artificial intelligence) (?:test|evaluat|validat|assurance|audit|verif)|\b(?:test\w*|evaluat\w*|validat\w*|audit\w*|verif\w*) (?:of )?(?:ai|llm|artificial intelligence)\b",
+    "Wider model screen": r"\b(?:validat|evaluat|audit|check|assess|test)\w*\b.{0,80}\bmodel\b|\bmodel\b.{0,80}\b(?:validat|evaluat|audit|check|assess|test)\w*\b",
     "Data checks": r"\bdata (?:quality|cleans|validat|matching|verification|reconcil)|\breconciliation\b",
     "Digitisation": r"\bdigiti[sz]ation\b|\bdocument scanning\b",
     "Data platforms": r"\bdata (?:analytics|migration|management|conversion|warehouse|platform)\b",

@@ -4,7 +4,7 @@
 
 ## The timing problem
 
-A short commercial window rewards a fast test, but the fastest route may never open the target occupation. Even a free course can consume the entire window. Count months from the decision, including education, a search and the time spent acquiring practical experience before a gain begins. [Report 40](../tables/mobility_hurdles.csv) uses a faster educational path. Here we deliberately model an employed learner with less time.
+A short commercial window rewards a fast test, but the fastest route may never open the target occupation. Even a free course can consume the entire window. Count months from the decision, including education, a search and the time spent acquiring practical experience before a gain begins. [Report 40](40-education-return-on-investment.md) uses a faster educational path. Here we deliberately model an employed learner with less time.
 
 | Clock | Definition | Work sample | Applied course | Part-time statistics MSc |
 |---|---|---:|---:|---:|

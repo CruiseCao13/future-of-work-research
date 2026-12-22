@@ -1,0 +1,18 @@
+claim_id,report,claim,source_ids,locator,calculation
+O01,27,Conditional time and expiry thresholds,MOB-LOCAL;MOB-INTL;MOB-NUS,Published schedules and explicit scenario assumptions,tables/opportunity_thresholds.csv
+O02,36,"Awards by topic, failed awards and largest buyer exclusion",O-awards,"FY2021–25, tender number, title, agency and status",tables/opportunity_awards.csv
+O03,36,"Classification, invoices and industrial support bundled with adjacent services",O-awards;MKT-C060018,"AGC000ETT22000003, IRA000ETT23000004, EMA000ETT24000019 and HSA000ETT25000001",data/snapshots/opportunity_tenders.csv and tables/markets_customers.csv
+O04,36,More hours conditional on positive hired hourly work,O-UP,"Comparison of prices and hours, first 90 days",Provider adjustment for subcategory and posting month
+O05,37,Supplier recurrence and one-row amount check,O-awards;O-MOF,Awarded to Suppliers records and MOF procurement methods,tables/opportunity_awards.csv
+O06,37,Young firm residual includes zero employment,O-MTI;MOB-BLS,"Exhibits 3A and 3B, micro row and US age ten",Subtract the five published shares from 100
+O07,37,Economic trial costs are conditional on authorisation,O-MOM,Designated employer FAQ and stated cost assumptions,tables/opportunity_funnel.csv
+O08,39,Literal strict cues and separate pay references,X-W;S-wages;HG-temus;HG-stripe;HG-janestreet,Workable case identifiers in report 39 and full ad-to-source links in data/processed,tables/opportunity_routes.csv and tables/opportunity_links.csv
+O09,43,"Savings, opportunity cost and break-even months",MOB-LOCAL;MOB-INTL,Part-time fee schedules page 1 and illustrative time budget,tables/opportunity_simulation.csv and tables/opportunity_alternative.csv
+O10,44,Worst preference loss and binary criterion sensitivity,C-BLS,Table 1.2 and original US decision cohort,tables/opportunity_weights.csv and tables/opportunity_regret.csv
+O11,45,"Retrieval links, scope judgements and timing",O-awards,"Same agency across earlier years, 30 pairs sampled with seed 628",tables/opportunity_backtest.csv and data/metadata/opportunity_review.csv
+O12,45,High energy intensity within historical cohorts,O-energy2018;O-energy2019;O-energy2020,"Annual intensity columns, building function and size",tables/opportunity_energy.csv
+O13,46,Opportunity priorities are conditional on economic scope and actual duties,MKT-C060018;MKT-C060017;MKT-M601481;MKT-DC3;O-awards;X-W;S-change,"Inter-industry purchases, procurement scopes and dated ad cases",tables/markets_customers.csv and tables/opportunity_awards.csv
+O14,47,"Explicit entry invitations, exclusions and examples",X-W;O-MOM;MKT-DC3,Screened Workable descriptions and Equinix JR-162907,tables/expansion_invitations.csv and data/processed/expansion_ads.csv
+O15,47,Low-cost prototypes are unpriced tests of adjacent activity,O-awards;O-energy2020;MKT-C060018,Tender IDs and BCA within-file comparisons,data/metadata/opportunity_services.csv and tables/opportunity_energy.csv
+O16,48,"Adversarial counterchecks on entry measures, scope and exits",HG-jumptrading;HG-flexport;MOB-BLS;O-awards;X-W,Manually reviewed records listed in critique,data/metadata/markets_review.csv and data/metadata/opportunity_review.csv
+O17,49,Incomplete salary and commercial evidence,X-W;O-awards;O-energy2020,Annual base disclosure and target definitions,tables/expansion_fields.csv and tables/opportunity_awards.csv

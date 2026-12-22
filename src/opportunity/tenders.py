@@ -23,12 +23,20 @@ def compare(data):
                 pairs = [(similarity(words, sets[p.tender]), p) for p in candidates]
                 high = max(pairs, key=lambda t: (t[0], t[1].date, t[1].tender), default=(0, None))
                 score, found = high
+                joint = [q for val, q in pairs if val == score and val > 0]
                 p = found if score > 0 else None
                 rows.append(
                     dict(
                         tender=r.tender,
                         fy=year,
                         eligible=int(valid),
+                        tied_best=len(joint),
+                        earliest_days=(
+                            pd.Timestamp(r.date) - pd.Timestamp(min(q.date for q in joint))
+                        ).days
+                        if joint
+                        else "",
+                        two_awards=int(r.won and p.won) if p else "",
                         prior=p.tender if p else "",
                         exact=int(any(q.normal == r.normal for _, q in pairs)),
                         best=round(score, 8),
@@ -103,6 +111,10 @@ def run():
                     nonexact=(hit.exact == 0).sum(),
                     vendor_pairs=len(matched),
                     same_vendor=matched.same_vendor.sum(),
+                    multiple_best=(hit.tied_best > 1).sum(),
+                    earliest_median=hit.earliest_days.median(),
+                    distinct_prior=hit.prior.nunique(),
+                    both_awarded=hit.two_awards.sum(),
                     median_days=hit.lag_days.median(),
                 )
             )
