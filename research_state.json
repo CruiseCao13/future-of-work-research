@@ -1,6 +1,6 @@
 {
-  "release": "0.2.0",
-  "dataset": "2026.12.22-2",
+  "release": "0.3.0",
+  "dataset": "2026.12.22-3",
   "cutoff": "2026-12-22",
   "repository": "https://github.com/CruiseCao13/future-of-work-research",
   "reports": [
@@ -53,12 +53,22 @@
     "46-strategic-synthesis-2027-2036.md",
     "47-actionable-pathways.md",
     "48-independent-critique.md",
-    "49-remaining-unknowns.md"
+    "49-remaining-unknowns.md",
+    "50-current-access.md",
+    "51-transition-atlas.md",
+    "52-value-capture.md",
+    "53-small-business.md",
+    "54-tender-validation.md",
+    "55-energy-validation.md",
+    "56-capital-and-time.md",
+    "57-ownership-tests.md",
+    "58-buyer-and-dependency-tests.md",
+    "59-validation-decisions.md"
   ],
-  "source_records": 206,
-  "source_hashes": 133,
+  "source_records": 308,
+  "source_hashes": 196,
   "board_sources": 85,
-  "claim_records": 148,
+  "claim_records": 191,
   "jobs": {
     "scope": "Two archived frames with different dates and location rules. Public HRP aggregates excluded.",
     "ads": 2724,
@@ -77,6 +87,29 @@
     "service_hypotheses": 19,
     "illustrative_scenarios": 1440,
     "pilot_sales": "unobserved"
+  },
+  "validation": {
+    "advert_pages": 105,
+    "poster_labels": 31,
+    "previous_ids": 46,
+    "target_groups": 103,
+    "explicit_invitations": 9,
+    "entry_classes": {
+      "1": 0,
+      "2": 45,
+      "3": 0,
+      "4": 59,
+      "5": 1
+    },
+    "numeric_salary_pages": 3,
+    "case_segments": 16,
+    "evidence_edges": 69,
+    "historical_pairs": 72,
+    "energy_records": 693,
+    "cash_horizons": 1920,
+    "buyer_problems": 14,
+    "sales_observed": null,
+    "next_experiment": "EXP-042"
   },
   "legacy_jobs": {
     "ads": 1017,
@@ -117,8 +150,8 @@
   "sg_wage_labels": 523,
   "role_proxies": 50,
   "us_detailed": 831,
-  "figure_count": 30,
-  "table_count": 80,
+  "figure_count": 33,
+  "table_count": 112,
   "checkpoints": {
     "analysis": "executed",
     "salary_association": "blocked",
@@ -128,5 +161,5 @@
     "external_peer_review": "none"
   },
   "resume": "NEXT_STEPS.md",
-  "version_control": "See updates/release-0.2.0.md for the analytical revision and the published release tag for the full package."
+  "version_control": "See updates/release-0.3.0.md for the analytical revision and the published release tag for the full package."
 }

@@ -4,7 +4,7 @@ type: software
 title: "The Future of Work: Labour Markets, Technology and Industrial Transformation (2026–2036)"
 authors:
   - name: "Future of Work Research contributors"
-version: "0.2.0"
+version: "0.3.0"
 date-released: 2026-12-22
 repository-code: "https://github.com/CruiseCao13/future-of-work-research"
 license: MIT

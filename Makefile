@@ -41,6 +41,14 @@ analyse:
 	$(P) -m src.opportunity.buildings
 	$(P) -m src.opportunity.economics
 	$(P) -m src.opportunity.routes
+	$(P) -m src.access.analyse
+	$(P) -m src.atlas.analyse
+	$(P) -m src.ownership.analyse
+	$(P) -m src.viability.energy
+	$(P) -m src.viability.scope
+	$(P) -m src.viability.rights
+	$(P) -m src.viability.demand
+	$(P) -m src.viability.capital
 
 figures:
 	$(P) -m src.hiring.analyse
@@ -52,6 +60,7 @@ figures:
 	$(P) -m src.markets.analyse
 	$(P) -m src.mobility.analyse
 	$(P) -m src.opportunity.figures
+	$(P) -m src.viability.figure
 
 reports:
 	$(P) -m src.validation.publication
@@ -70,6 +79,10 @@ verify-r:
 	$(RSCRIPT) --vanilla src/markets/verify.R
 	$(RSCRIPT) --vanilla src/mobility/verify.R
 	$(RSCRIPT) --vanilla src/opportunity/verify.R
+	$(RSCRIPT) --vanilla src/access/verify.R
+	$(RSCRIPT) --vanilla src/atlas/verify.R
+	$(RSCRIPT) --vanilla src/ownership/verify.R
+	$(RSCRIPT) --vanilla src/viability/verify.R
 
 monitor:
 	$(P) -m src.monitor
