@@ -38,3 +38,23 @@ z <- read.csv("tables/options_bridge.csv")
 stopifnot(nrow(y)==35, sum(transport)==8,sum(transport & y$grade=="E")==4,
           sum(as.logical(z$combined))==5,all(transport==as.logical(z$transport_preferred[match(y$source_id,z$source_id)])))
 cat("Transport experience wording and four specialist gaps verified.\n")
+
+b <- read.csv("tables/options_time.csv")
+check <- 4*b$weekly_free-b$study_total/26-b$language-b$relationships-b$research-b$practice+
+    pmin(b$practice,b$paid_release*2)
+stopifnot(nrow(b)==120,all(b$feasible==(check>=0)),max(abs(b$remaining-check))<1e-6)
+v <- read.csv("tables/options_regret.csv")
+x <- read.csv("tables/options_degree.csv", na.strings="")
+for (i in seq_len(nrow(v))) {
+    z <- v[i,]
+    sc <- subset(x,case=="Online credits" & years==z$years & first==25)
+    gain <- switch(z$state,"no gain"=0,"credential opens role"=1000,500)
+    g <- sc[sc$gain==gain,]
+    amt <- g$cash_npv - g$time_pv*z$hour_value/20
+    if(z$state=="early move without degree")
+       amt <- amt - 500*sum((1.03)^(-(7:(12*z$years))/12))
+    takes <- (amt>0 & z$signal=="perfect") | (amt<=0 & z$signal=="reversed")
+    pay <- switch(z$action,work=0,enrol=amt,"test then choose"=amt*takes-4*z$hour_value)
+    stopifnot(abs(pay-z$increment)<2e-5,abs(max(0,amt)-pay-z$regret)<2e-5)
+}
+cat("Verified 120 time budgets and 144 conditional regrets.\n")

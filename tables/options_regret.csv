@@ -1,0 +1,145 @@
+years,hour_value,signal,state,action,increment,regret
+5,0,none,no gain,work,0.000000,0.000000
+5,0,none,no gain,enrol,-24821.928803,24821.928803
+5,0,none,no gain,test then choose,0.000000,0.000000
+5,0,none,early move without degree,work,0.000000,0.000000
+5,0,none,early move without degree,enrol,-33485.492196,33485.492196
+5,0,none,early move without degree,test then choose,0.000000,0.000000
+5,0,none,credential opens role,work,0.000000,7610.502412
+5,0,none,credential opens role,enrol,7610.502412,0.000000
+5,0,none,credential opens role,test then choose,0.000000,7610.502412
+5,0,none,small gain,work,0.000000,0.000000
+5,0,none,small gain,enrol,-8605.713195,8605.713195
+5,0,none,small gain,test then choose,0.000000,0.000000
+5,0,perfect,no gain,work,0.000000,0.000000
+5,0,perfect,no gain,enrol,-24821.928803,24821.928803
+5,0,perfect,no gain,test then choose,0.000000,0.000000
+5,0,perfect,early move without degree,work,0.000000,0.000000
+5,0,perfect,early move without degree,enrol,-33485.492196,33485.492196
+5,0,perfect,early move without degree,test then choose,0.000000,0.000000
+5,0,perfect,credential opens role,work,0.000000,7610.502412
+5,0,perfect,credential opens role,enrol,7610.502412,0.000000
+5,0,perfect,credential opens role,test then choose,7610.502412,0.000000
+5,0,perfect,small gain,work,0.000000,0.000000
+5,0,perfect,small gain,enrol,-8605.713195,8605.713195
+5,0,perfect,small gain,test then choose,0.000000,0.000000
+5,0,reversed,no gain,work,0.000000,0.000000
+5,0,reversed,no gain,enrol,-24821.928803,24821.928803
+5,0,reversed,no gain,test then choose,-24821.928803,24821.928803
+5,0,reversed,early move without degree,work,0.000000,0.000000
+5,0,reversed,early move without degree,enrol,-33485.492196,33485.492196
+5,0,reversed,early move without degree,test then choose,-33485.492196,33485.492196
+5,0,reversed,credential opens role,work,0.000000,7610.502412
+5,0,reversed,credential opens role,enrol,7610.502412,0.000000
+5,0,reversed,credential opens role,test then choose,0.000000,7610.502412
+5,0,reversed,small gain,work,0.000000,0.000000
+5,0,reversed,small gain,enrol,-8605.713195,8605.713195
+5,0,reversed,small gain,test then choose,-8605.713195,8605.713195
+5,20,none,no gain,work,0.000000,0.000000
+5,20,none,no gain,enrol,-59735.439590,59735.439590
+5,20,none,no gain,test then choose,-80.000000,80.000000
+5,20,none,early move without degree,work,0.000000,0.000000
+5,20,none,early move without degree,enrol,-68399.002983,68399.002983
+5,20,none,early move without degree,test then choose,-80.000000,80.000000
+5,20,none,credential opens role,work,0.000000,0.000000
+5,20,none,credential opens role,enrol,-27303.008375,27303.008375
+5,20,none,credential opens role,test then choose,-80.000000,80.000000
+5,20,none,small gain,work,0.000000,0.000000
+5,20,none,small gain,enrol,-43519.223983,43519.223983
+5,20,none,small gain,test then choose,-80.000000,80.000000
+5,20,perfect,no gain,work,0.000000,0.000000
+5,20,perfect,no gain,enrol,-59735.439590,59735.439590
+5,20,perfect,no gain,test then choose,-80.000000,80.000000
+5,20,perfect,early move without degree,work,0.000000,0.000000
+5,20,perfect,early move without degree,enrol,-68399.002983,68399.002983
+5,20,perfect,early move without degree,test then choose,-80.000000,80.000000
+5,20,perfect,credential opens role,work,0.000000,0.000000
+5,20,perfect,credential opens role,enrol,-27303.008375,27303.008375
+5,20,perfect,credential opens role,test then choose,-80.000000,80.000000
+5,20,perfect,small gain,work,0.000000,0.000000
+5,20,perfect,small gain,enrol,-43519.223983,43519.223983
+5,20,perfect,small gain,test then choose,-80.000000,80.000000
+5,20,reversed,no gain,work,0.000000,0.000000
+5,20,reversed,no gain,enrol,-59735.439590,59735.439590
+5,20,reversed,no gain,test then choose,-59815.439590,59815.439590
+5,20,reversed,early move without degree,work,0.000000,0.000000
+5,20,reversed,early move without degree,enrol,-68399.002983,68399.002983
+5,20,reversed,early move without degree,test then choose,-68479.002983,68479.002983
+5,20,reversed,credential opens role,work,0.000000,0.000000
+5,20,reversed,credential opens role,enrol,-27303.008375,27303.008375
+5,20,reversed,credential opens role,test then choose,-27383.008375,27383.008375
+5,20,reversed,small gain,work,0.000000,0.000000
+5,20,reversed,small gain,enrol,-43519.223983,43519.223983
+5,20,reversed,small gain,test then choose,-43599.223983,43599.223983
+10,0,none,no gain,work,0.000000,0.000000
+10,0,none,no gain,enrol,-24821.928803,24821.928803
+10,0,none,no gain,test then choose,0.000000,0.000000
+10,0,none,early move without degree,work,0.000000,0.000000
+10,0,none,early move without degree,enrol,-33485.492196,33485.492196
+10,0,none,early move without degree,test then choose,0.000000,0.000000
+10,0,none,credential opens role,work,0.000000,55664.803210
+10,0,none,credential opens role,enrol,55664.803210,0.000000
+10,0,none,credential opens role,test then choose,0.000000,55664.803210
+10,0,none,small gain,work,0.000000,15421.437204
+10,0,none,small gain,enrol,15421.437204,0.000000
+10,0,none,small gain,test then choose,0.000000,15421.437204
+10,0,perfect,no gain,work,0.000000,0.000000
+10,0,perfect,no gain,enrol,-24821.928803,24821.928803
+10,0,perfect,no gain,test then choose,0.000000,0.000000
+10,0,perfect,early move without degree,work,0.000000,0.000000
+10,0,perfect,early move without degree,enrol,-33485.492196,33485.492196
+10,0,perfect,early move without degree,test then choose,0.000000,0.000000
+10,0,perfect,credential opens role,work,0.000000,55664.803210
+10,0,perfect,credential opens role,enrol,55664.803210,0.000000
+10,0,perfect,credential opens role,test then choose,55664.803210,0.000000
+10,0,perfect,small gain,work,0.000000,15421.437204
+10,0,perfect,small gain,enrol,15421.437204,0.000000
+10,0,perfect,small gain,test then choose,15421.437204,0.000000
+10,0,reversed,no gain,work,0.000000,0.000000
+10,0,reversed,no gain,enrol,-24821.928803,24821.928803
+10,0,reversed,no gain,test then choose,-24821.928803,24821.928803
+10,0,reversed,early move without degree,work,0.000000,0.000000
+10,0,reversed,early move without degree,enrol,-33485.492196,33485.492196
+10,0,reversed,early move without degree,test then choose,-33485.492196,33485.492196
+10,0,reversed,credential opens role,work,0.000000,55664.803210
+10,0,reversed,credential opens role,enrol,55664.803210,0.000000
+10,0,reversed,credential opens role,test then choose,0.000000,55664.803210
+10,0,reversed,small gain,work,0.000000,15421.437204
+10,0,reversed,small gain,enrol,15421.437204,0.000000
+10,0,reversed,small gain,test then choose,0.000000,15421.437204
+10,20,none,no gain,work,0.000000,0.000000
+10,20,none,no gain,enrol,-59735.439590,59735.439590
+10,20,none,no gain,test then choose,-80.000000,80.000000
+10,20,none,early move without degree,work,0.000000,0.000000
+10,20,none,early move without degree,enrol,-68399.002983,68399.002983
+10,20,none,early move without degree,test then choose,-80.000000,80.000000
+10,20,none,credential opens role,work,0.000000,20751.292423
+10,20,none,credential opens role,enrol,20751.292423,0.000000
+10,20,none,credential opens role,test then choose,-80.000000,20831.292423
+10,20,none,small gain,work,0.000000,0.000000
+10,20,none,small gain,enrol,-19492.073584,19492.073584
+10,20,none,small gain,test then choose,-80.000000,80.000000
+10,20,perfect,no gain,work,0.000000,0.000000
+10,20,perfect,no gain,enrol,-59735.439590,59735.439590
+10,20,perfect,no gain,test then choose,-80.000000,80.000000
+10,20,perfect,early move without degree,work,0.000000,0.000000
+10,20,perfect,early move without degree,enrol,-68399.002983,68399.002983
+10,20,perfect,early move without degree,test then choose,-80.000000,80.000000
+10,20,perfect,credential opens role,work,0.000000,20751.292423
+10,20,perfect,credential opens role,enrol,20751.292423,0.000000
+10,20,perfect,credential opens role,test then choose,20671.292423,80.000000
+10,20,perfect,small gain,work,0.000000,0.000000
+10,20,perfect,small gain,enrol,-19492.073584,19492.073584
+10,20,perfect,small gain,test then choose,-80.000000,80.000000
+10,20,reversed,no gain,work,0.000000,0.000000
+10,20,reversed,no gain,enrol,-59735.439590,59735.439590
+10,20,reversed,no gain,test then choose,-59815.439590,59815.439590
+10,20,reversed,early move without degree,work,0.000000,0.000000
+10,20,reversed,early move without degree,enrol,-68399.002983,68399.002983
+10,20,reversed,early move without degree,test then choose,-68479.002983,68479.002983
+10,20,reversed,credential opens role,work,0.000000,20751.292423
+10,20,reversed,credential opens role,enrol,20751.292423,0.000000
+10,20,reversed,credential opens role,test then choose,-80.000000,20831.292423
+10,20,reversed,small gain,work,0.000000,0.000000
+10,20,reversed,small gain,enrol,-19492.073584,19492.073584
+10,20,reversed,small gain,test then choose,-19572.073584,19572.073584
