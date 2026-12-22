@@ -1,0 +1,11 @@
+field,case,median_abs,max_abs,retained,count
+wage,omit,11.0,39.0,5,10
+wage,emphasise,32.0,84.0,3,10
+openings,omit,14.0,42.0,8,10
+openings,emphasise,17.0,80.0,4,10
+growth,omit,14.0,44.0,5,10
+growth,emphasise,15.0,70.0,6,10
+below_bachelor,omit,30.0,43.0,2,10
+below_bachelor,emphasise,13.0,53.0,8,10
+no_experience,omit,6.0,71.0,8,10
+no_experience,emphasise,0.0,46.0,10,10

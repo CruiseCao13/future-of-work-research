@@ -1,0 +1,16 @@
+path,years,baseline,required_over_stay
+Applied course,1,1700,
+Applied course,3,13700,1111.11
+Applied course,5,25700,761.90
+Applied course,10,55700,607.84
+Applied course,20,115700,549.55
+MSc supported,1,1700,
+MSc supported,3,13700,
+MSc supported,5,25700,11243.67
+MSc supported,10,55700,1476.70
+MSc supported,20,115700,846.57
+MSc list,1,1700,
+MSc list,3,13700,
+MSc list,5,25700,16203.33
+MSc list,10,55700,1927.58
+MSc list,20,115700,1006.56
