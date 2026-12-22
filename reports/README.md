@@ -1,6 +1,6 @@
 # Research reports
 
-Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)
+Release 0.4.0 · 22 December 2026 · [Claim index](../references/claims.csv)
 
 - [00 · Where does employment growth translate into opportunity?](00-executive-summary.md)
 - [01 · Did the labour market regain its pre-pandemic footing?](01-global-macroeconomics.md)

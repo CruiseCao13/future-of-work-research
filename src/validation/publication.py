@@ -23,7 +23,7 @@ def summary():
     lines = [
         "# Research reports",
         "",
-        "Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)",
+        "Release 0.4.0 · 22 December 2026 · [Claim index](../references/claims.csv)",
         "",
     ]
     for doc in reports:
@@ -37,9 +37,10 @@ def summary():
     assert archive.currency.eq("SGD").sum() == 51
     decisions = pd.read_csv("data/snapshots/opportunity_tenders.csv")
     current = pd.read_csv("tables/access_cases.csv")
+    gate = pd.read_csv("tables/gates_samples.csv").set_index("sample").loc["Focused"]
     state = {
-        "release": "0.3.0",
-        "dataset": "2026.12.22-3",
+        "release": "0.4.0",
+        "dataset": "2026.12.22-4",
         "cutoff": "2026-12-22",
         "repository": "https://github.com/CruiseCao13/future-of-work-research",
         "reports": [r.name for r in reports],
@@ -88,7 +89,45 @@ def summary():
             "cash_horizons": len(pd.read_csv("tables/viability_cash.csv")),
             "buyer_problems": len(pd.read_csv("tables/viability_problems.csv")),
             "sales_observed": None,
-            "next_experiment": "EXP-042",
+        },
+        "decision_tests": {
+            "executed": [f"EXP-{i:03}" for i in range(42, 48)],
+            "advert_pages": len(pd.read_csv("tables/gates_cases.csv")),
+            "focused": {
+                k: int(gate[k])
+                for k in (
+                    "ads",
+                    "groups",
+                    "employers",
+                    "P",
+                    "E",
+                    "T",
+                    "I",
+                    "U",
+                    "pay",
+                    "verified_technical",
+                )
+            },
+            "degree_cases": len(pd.read_csv("tables/options_degree.csv")),
+            "stock_parts": len(pd.read_csv("data/snapshots/stock_panel.csv.gz")),
+            "policy_cases": len(pd.read_csv("tables/stock_results.csv")),
+            "rights_mechanisms": len(pd.read_csv("data/metadata/rights_routes.csv")),
+            "access_cases": len(pd.read_csv("data/snapshots/rights_buyers.csv")),
+            "time_budgets": len(pd.read_csv("tables/options_time.csv")),
+            "next_experiment": None,
+            "research_mode": "Pause broad research. Maintain source checks and corrections.",
+            "next_action": "One private decision exercise, then stop for evidence.",
+            "external_outcomes": {
+                k: None
+                for k in [
+                    "role",
+                    "business_problem",
+                    "recognition",
+                    "capability",
+                    "income",
+                    "owned_asset",
+                ]
+            },
         },
         "legacy_jobs": {
             "ads": n_ads,
@@ -114,7 +153,7 @@ def summary():
             "external_peer_review": "none",
         },
         "resume": "NEXT_STEPS.md",
-        "version_control": "See updates/release-0.3.0.md for the analytical revision and the published release tag for the full package.",
+        "version_control": "See updates/release-0.4.0.md for the analytical revision and the published release tag for the full package.",
     }
     Path("research_state.json").write_text(json.dumps(state, indent=2) + "\n")
     print(

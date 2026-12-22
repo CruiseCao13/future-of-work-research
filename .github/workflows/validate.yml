@@ -21,8 +21,8 @@ jobs:
       - run: make reproduce
       - name: Check numerical and documentation drift
         run: |
-          git diff --exit-code -- tables data/processed data/snapshots references research_state.json reports
-          test -z "$(git ls-files --others --exclude-standard -- tables data/processed data/snapshots references reports figures)"
+          git diff --exit-code -- tables data/processed data/snapshots references research_state.json reports docs
+          test -z "$(git ls-files --others --exclude-standard -- tables data/processed data/snapshots references reports figures docs)"
       - name: Verify independently with base R
         run: |
           if ! command -v Rscript >/dev/null; then

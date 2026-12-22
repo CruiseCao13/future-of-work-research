@@ -107,6 +107,97 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **X-P06** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/7c572d116f6efdbcd54fbe4dc2c5066b1c20a593/data/job-listings.json). 2026-06-19.
 - **X-P09** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/e293034979858a01d43038838003a2719fd023c6/data/job-listings.json). 2026-09-22.
 - **X-P12** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/33ce1d1c38e8ae573145cd442ecbfdb58d17d452/data/job-listings.json). 2026-12-22.
+- **GT-S01** · SIA Engineering. [Assistant Manager / Senior Executive, Supply Chain (Inventory Analytics & Optimisation)](https://careers.singaporeair.com/siaec/job/Assistant-Manager-Senior-Executive%2C-Supply-Chain-%28Inventory-Analytics-%26-Optimisation%29/62166744/). 2026-12-22.
+- **GT-S02** · SIA Engineering. [Technical Services Engineer - Centre of Command (COC)](https://careers.singaporeair.com/siaec/job/Technical-Services-Engineer-Centre-of-Command-%28COC%29/61313944/). 2026-12-22.
+- **GT-S03** · Singapore Airlines. [Associate Material Management (Freight, Tender & Facilities)](https://careers.singaporeair.com/sia/job/Associate-Material-Management-%28Freight%2C-Tender-%26amp%3B-Facilities%29/57957144/). 2026-12-22.
+- **GT-S04** · Singapore Airlines. [Senior Executive/Assistant Manager Procurement (Procurement Excellence)](https://careers.singaporeair.com/sia/job/Senior-ExecutiveAssistant-Manager-Procurement-%28Procurement-Excellence%29/60268444/). 2026-12-22.
+- **GT-S05** · Singapore Airlines. [Procurement - Associate/Senior Associate Procurement Services and Technology](https://careers.singaporeair.com/sia/job/Procurement-AssociateSenior-Associate-Procurement-Services-and-Technology/52625544/). 2026-12-22.
+- **GT-S06** · Singapore Airlines. [Engineering - Technical Services Engineer](https://careers.singaporeair.com/sia/job/Engineering-Technical-Services-Engineer/60535544/). 2026-12-22.
+- **GT-S07** · Singapore Airlines. [Executive / Snr Executive / Asst Manager Airport Operations (Development, Procedures & Performance)](https://careers.singaporeair.com/sia/job/Executive-Snr-Executive-Asst-Manager-Airport-Operations-%28Development%2C-Procedures-%26-Performance%29/61339344). 2026-12-22.
+- **GT-S08** · Singapore Airlines. [Cargo - Associate Cargo Space Management](https://careers.singaporeair.com/sia/job/Cargo-Associate-Cargo-Space-Management/62171244/). 2026-12-22.
+- **GT-S09** · Singapore Airlines. [Cargo - Revenue Planning Analyst](https://careers.singaporeair.com/sia/job/Cargo-Revenue-Planning-Analyst/61932444/). 2026-12-22.
+- **GT-S10** · Singapore Airlines. [Safety & Security - IT and Systems Support Analyst (Safety, Security, and Quality Development )](https://careers.singaporeair.com/sia/job/Safety-%26-Security-IT-and-Systems-Support-Analyst-%28Safety%2C-Security%2C-and-Quality-Development-%29/62514544/). 2026-12-22.
+- **GT-S11** · Singapore Airlines. [Engineering - Planning Assistant / Production Planner (Airbus Fleet)](https://careers.singaporeair.com/sia/job/Engineering-Planning-Assistant-Production-Planner-%28Airbus-Fleet%29/62204844/). 2026-12-22.
+- **GT-S12** · Singapore Airlines. [Engineering - Material Management Associate (Purchasing)](https://careers.singaporeair.com/sia/job/Engineering-Material-Management-Associate-%28Purchasing%29/60534744/). 2026-12-22.
+- **GT-S13** · Singapore Airlines. [Base Maintenance Controller](https://careers.singaporeair.com/sia/job/Base-Maintenance-Controller/60535044/). 2026-12-22.
+- **GT-S14** · Singapore Airlines. [Cargo - Duty Manager (Hub Ops and ULD Management)](https://careers.singaporeair.com/sia/job/Cargo-Duty-Manager-%28Hub-Ops-and-ULD-Management%29/61181844/). 2026-12-22.
+- **GT-S15** · Singapore Airlines. [Accounting / Finance - Product Owner (Finance Systems) (Contract)](https://careers.singaporeair.com/sia/job/Accounting-Finance-Product-Owner-%28Finance-Systems%29-%28Contract%29/51148344/). 2026-12-22.
+- **GT-S16** · Singapore Airlines. [Senior Executive / Executive Cabin Crew Rostering](https://careers.singaporeair.com/sia/job/Senior-Executive-Executive-Cabin-Crew-Rostering/61052944/). 2026-12-22.
+- **GT-S17** · Singapore Airlines. [Engineering - Associate (Parts Fabrication)](https://careers.singaporeair.com/sia/job/Engineering-Associate-%28Parts-Fabrication%29/62556444/). 2026-12-22.
+- **GT-S18** · Singapore Airlines. [Senior Executive / Assistant Manager Flight Operations Engineering](https://careers.singaporeair.com/sia/job/Senior-Executive-Assistant-Manager-Flight-Operations-Engineering/60948844/). 2026-12-22.
+- **GT-S19** · Singapore Airlines. [Information Technology - End User Computing (EUC) Engineer](https://careers.singaporeair.com/sia/job/Information-Technology-End-User-Computing-%28EUC%29-Engineer/46149144/). 2026-12-22.
+- **GT-S20** · Singtel Group. [Business System Analyst](https://groupcareers.singtel.com/job/EG-Business-System-Analyst-Sing/584482710). 2026-12-22.
+- **GT-S21** · NCS. [Business Analyst, Digital Experience](https://groupcareers.singtel.com/job/Business-Analyst%2C-Digital-Experience-Sing/1213529166/). 2026-12-22.
+- **GT-S22** · NCS. [IT Service Engineers](https://groupcareers.singtel.com/job/IT-Service-Engineers-Sing/947507810/). 2026-12-22.
+- **GT-S23** · NCS. [IT Service Desk Engineer](https://groupcareers.singtel.com/job/IT-Service-Desk-Engineer-Sing/945428710/). 2026-12-22.
+- **GT-S24** · NCS. [Senior IT Support Executive](https://groupcareers.singtel.com/job/Senior-IT-Support-Executive-Sing/944606810/). 2026-12-22.
+- **GT-S25** · NCS. [Ops Support Executive, EUC & Svc Desk](https://groupcareers.singtel.com/job/Ops-Support-Executive%2C-EUC-%26-Svc-Desk-Sing/1212675366/). 2026-12-22.
+- **GT-S26** · ServiceNow. [Staff AI Agent Engineer – Moveworks | Customer Deployment](https://careers.servicenow.com/jobs/jbr0001695/staff-ai-agent-engineer-moveworks-customer-deployment/). 2026-12-22.
+- **GT-S27** · ServiceNow. [Partner Technical Specialist](https://careers.servicenow.com/jobs/jbr0002491/partner-technical-specialist/). 2026-12-22.
+- **GT-S28** · Wise. [KYC Operations Analyst - Platform](https://wise.jobs/job/kyc-operations-analyst-platform-in-singapore-jid-4535). 2026-12-22.
+- **GT-S29** · Changi Airport Group. [Senior Associate / Assistant Manager (Airport Ops Tech)](https://jobs.changiairport.com/cag/job/Senior-Associate-Assistant-Manager-%28Airport-Ops-Tech%29/1369126066/). 2026-12-22.
+- **GT-S30** · Changi Airport Group. [Senior Manager, Baggage Development](https://jobs.changiairport.com/cag/job/Senior-Manager%2C-Baggage-Development/1369016066/). 2026-12-22.
+- **GT-S31** · Changi Airport Group. [Machine Learning Engineer](https://jobs.changiairport.com/cag/job/Machine-Learning-Engineer/1366179166/). 2026-12-22.
+- **GT-S32** · Changi Airport Group. [Manager, Airside Automation Programme](https://jobs.changiairport.com/cag/job/Manager%2C-Airside-Automation-Programme/1365910466/). 2026-12-22.
+- **GT-S33** · Changi Airport Group. [Manager, Ground Operations](https://jobs.changiairport.com/cag/job/Manager%2C-Ground-Operations/1367288566/). 2026-12-22.
+- **GT-S34** · Changi Airport Group. [Assistant Manager, Planning (Seletar Airport)](https://jobs.changiairport.com/cag/job/Assistant-Manager%2C-Planning-%28Seletar-Airport%29/1361498666/). 2026-12-22.
+- **GT-S35** · Changi Airport Group. [Manager, Business Continuity Planning](https://jobs.changiairport.com/cag/job/Manager%2C-Business-Continuity-Planning/1360124366/). 2026-12-22.
+- **GT-S36** · Changi Airport Group. [Senior Associate / Assistant Manager (Integrated Facilities Management Operations)](https://jobs.changiairport.com/cag/job/Senior-Associate-Assistant-Manager-%28Integrated-Facilities-Management-Operations%29/1367984366/). 2026-12-22.
+- **GT-S37** · Changi Airport Group. [Duty Terminal Manager](https://jobs.changiairport.com/cag/job/Duty-Terminal-Manager/1360928566/). 2026-12-22.
+- **GT-S38** · Changi Airport Group. [Assistant Manager / Manager (Digital Solutions, Customer Experience)](https://jobs.changiairport.com/cag/job/Assistant-Manager-Manager-%28Digital-Solutions%2C-Customer-Experience%29/1367075266/). 2026-12-22.
+- **GT-S39** · Singtel Group. [Senior Category Manager - Indirect, Group Procurement](https://groupcareers.singtel.com/job/Senior-Category-Manager-Indirect%2C-Group-Procurement-Sing/1369208166/). 2026-12-22.
+- **GT-S40** · Singtel Group. [Category Manager, Data Centre](https://groupcareers.singtel.com/job/Category-Manager%2C-Data-Centre-Sing/1368838166/). 2026-12-22.
+- **GT-R01** · SMRT. [Senior/Executive Engineer, Condition Monitoring](https://careers.smrt.com.sg/job/Singapore-SeniorExecutive-Engineer%2C-Condition-Monitoring/1329681566). 2026-12-22.
+- **GT-R02** · SMRT. [Executive/Senior Engineer, Track Infrastructure Maintenance](https://careers.smrt.com.sg/job/Singapore-ExecutiveSenior-Engineer%2C-Track-Infrastructure-Maintenance/1064258866). 2026-12-22.
+- **GT-R03** · SMRT. [Senior / Executive, Maintenance Planning & Support](https://careers.smrt.com.sg/job/Singapore-Senior-Executive%2C-Maintenance-Planning-%26-Support/1360938366). 2026-12-22.
+- **GT-R04** · SMRT. [Executive / Senior Engineer, Engineering Performance & Support](https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Engineer%2C-Engineering-Performance-%26-Support/1358423966/). 2026-12-22.
+- **GT-R05** · SMRT. [Executive / Senior Engineer, Condition Monitoring](https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Engineer%2C-Condition-Monitoring/1214970166/). 2026-12-22.
+- **GT-R06** · SMRT. [Senior/Engineer, Ops Analysis & Technology](https://careers.smrt.com.sg/job/Singapore-SeniorEngineer%2C-Ops-Analysis-%26-Technology/777981310/). 2026-12-22.
+- **GT-R07** · SMRT. [Executive / Senior Engineer, Signals & Comms Maintenance](https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Engineer%2C-Signals-%26-Comms-Maintenance/1213930366/). 2026-12-22.
+- **GT-R08** · SMRT. [Senior / Executive , Building, Facilities & Permanent Way Asset Management](https://careers.smrt.com.sg/job/Singapore-Senior-Executive-%252C-Building%252C-Facilities-%26-Permanent-Way-Asset-Management/1064226766/). 2026-12-22.
+- **GT-R09** · SMRT. [Executive/Senior Engineer, Rolling Stock Engineering](https://careers.smrt.com.sg/job/Singapore-ExecutiveSenior-Engineer%2C-Rolling-Stock-Engineering/1064226666/). 2026-12-22.
+- **GT-R10** · SMRT. [Executive, System Integration & Support](https://careers.smrt.com.sg/job/Singapore-Executive%2C-System-Integration-%26-Support/1210298801). 2026-12-22.
+- **GT-R11** · SMRT. [Executive/Senior Engineer, Power](https://careers.smrt.com.sg/job/Singapore-ExecutiveSenior-Engineer%2C-Power/1212307566/). 2026-12-22.
+- **GT-R12** · SMRT. [Train Service Controller, TEL](https://careers.smrt.com.sg/job/Singapore-Train-Service-Controller%2C-TEL/1064260666). 2026-12-22.
+- **GT-R13** · SMRT. [Train Service Controller (Trains), NSEWL](https://careers.smrt.com.sg/job/Singapore-Train-Service-Controller-%28Trains%29%2C-NSEWL/1063674166/). 2026-12-22.
+- **GT-R14** · SMRT. [Train Service Controller (CCL)](https://careers.smrt.com.sg/job/Singapore-Train-Service-Controller-%28CCL%29/1212040066/). 2026-12-22.
+- **GT-R15** · SMRT. [Operations Specialist (Thomson-East Coast Line)](https://careers.smrt.com.sg/job/Singapore-Operations-Specialist-%28Thomson-East-Coast-Line%29/1370716666/). 2026-12-22.
+- **GT-R16** · SMRT. [Material Planner (Train) Executive](https://careers.smrt.com.sg/job/Singapore-Material-Planner-%28Train%29-Executive/1364622166). 2026-12-22.
+- **GT-R17** · SMRT. [Associate, Operations Control Centre](https://careers.smrt.com.sg/job/Singapore-Associate%2C-Operations-Control-Centre-1/1355653466/). 2026-12-22.
+- **GT-R18** · SMRT. [Warehouse Operations Executive](https://careers.smrt.com.sg/job/Singapore-Warehouse-Operations-Executive/1364622266). 2026-12-22.
+- **GT-R19** · SMRT. [Manager, Budget Management & Control](https://careers.smrt.com.sg/job/Singapore-Manager%2C-Budget-Management-%26-Control/1366134366/). 2026-12-22.
+- **GT-R20** · Hitachi Rail. [Bid Project Engineer](https://careers.hitachi.com/bid-project-engineer/job/R0147820). 2026-12-22.
+- **GT-R21** · Hitachi Rail. [Signalling Design Engineer Intern](https://careers.hitachi.com/signalling-design-engineer-intern/job/R0147863). 2026-12-22.
+- **GT-R22** · Hitachi Rail. [IT/OT Systems Engineer](https://careers.hitachi.com/it-ot-systems-engineer/job/R0139382). 2026-12-22.
+- **GT-R23** · Hitachi Rail. [Solution Architect](https://careers.hitachi.com/solution-architect/job/R1013112). 2026-12-22.
+- **GT-R24** · Hitachi Rail. [Software Engineer](https://careers.hitachi.com/software-engineer/job/R1012313). 2026-12-22.
+- **GT-R25** · SMRT. [Engineer/Senior Engineer, TEL EMF](https://careers.smrt.com.sg/job/Singapore-EngineerSenior-Engineer%2C-TEL-EMF/1371618266/). 2026-12-22.
+- **GT-R26** · SMRT. [Executive , Procurement Projects & Digitalization](https://careers.smrt.com.sg/job/Singapore-Executive-%2C-Procurement-Projects-%26-Digitalization/1371016766/). 2026-12-22.
+- **GT-R27** · SMRT. [Adminstrator, Contract Management (3 Months Contract)](https://careers.smrt.com.sg/job/Singapore-Specialist%2C-Contract-Management-%283-Months-Contract%29/1371016866/). 2026-12-22.
+- **GT-R28** · SMRT. [Executive/Senior Executive, Safety (CCL)](https://careers.smrt.com.sg/job/Singapore-ExecutiveSenior-Executive%2C-Safety-%28CCL%29/1214255966). 2026-12-22.
+- **GT-R29** · SMRT. [Manager, Workforce Productivity & Governance](https://careers.smrt.com.sg/job/Singapore-Manager%2C-Workforce-Productivity-%26-Governance/1362904966/). 2026-12-22.
+- **GT-R30** · SMRT. [Technical Officer, Fare System](https://careers.smrt.com.sg/job/Singapore-Technical-Officer%2C-Fare-System/1064391866/). 2026-12-22.
+- **GT-R31** · SMRT. [Assistant Engineer (Sig FS)](https://careers.smrt.com.sg/job/Singapore-Assistant-Engineer-%28Sig-FS%29/1328964466/). 2026-12-22.
+- **GT-R32** · SMRT. [Assistant Engineer, Premise & Facilities Maintenance](https://careers.smrt.com.sg/job/Singapore-Assistant-Engineer%2C-Premise-%26-Facilities-Maintenance/1211725466/). 2026-12-22.
+- **GT-R33** · SMRT. [Manager, Strategic Planning](https://careers.smrt.com.sg/job/Singapore-Manager%2C-Strategic-Planning/1211261901/). 2026-12-22.
+- **GT-R34** · SMRT. [Service Controller, Bus Operations Control Centre](https://careers.smrt.com.sg/job/Singapore-Service-Controller%2C-Bus-Operations-Control-Centre/1063688566/). 2026-12-22.
+- **GT-R35** · SMRT. [Deputy Manager/ Manager, Bus Workshop](https://careers.smrt.com.sg/job/Singapore-Deputy-Manager-Manager%2C-Bus-Workshop/588271910/). 2026-12-22.
+- **GT-R36** · SMRT. [Executive / Senior Executive, Service Excellence & Improvement](https://careers.smrt.com.sg/job/Singapore-Executive-Senior-Executive%2C-Service-Transformation/1361067066). 2026-12-22.
+- **GT-I1** · Singapore Airlines. [Ground Professionals by listing date, page 1](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/). 2026-12-22.
+- **GT-I2** · Singapore Airlines. [Ground Professionals by listing date, page 2](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/10/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-I3** · Singapore Airlines. [Ground Professionals by listing date, page 3](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/20/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-I4** · Singapore Airlines. [Ground Professionals by listing date, page 4](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/30/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-I5** · Singapore Airlines. [Ground Professionals by listing date, page 5](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/40/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-I7** · Singapore Airlines. [Ground Professionals by listing date, page 7](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/60/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-I8** · Singapore Airlines. [Ground Professionals by listing date, page 8](https://careers.singaporeair.com/sia/go/Ground-Professionals/689144/70/?q=&sortColumn=referencedate&sortDirection=desc). 2026-12-22.
+- **GT-CAG** · Changi Airport Group. [Airport Management vacancies](https://jobs.changiairport.com/cag/go/Airport-Management/7936910). 2026-12-22.
+- **GT-X1566** · Wise. [Expired vacancy 1566](https://wise.jobs/job/kyc-operations-associate-analyst-in-singapore-jid-1566). 2026-12-22.
+- **GT-X4030** · Wise. [Expired vacancy 4030](https://wise.jobs/job/payment-operations-card-fraud-prevention-analyst-in-singapore-jid-4030). 2026-12-22.
+- **GT-X231** · Wise. [Expired vacancy 231](https://wise.jobs/job/product-analyst-payment-operations-in-singapore-jid-231). 2026-12-22.
+- **GT-X535** · Wise. [Expired vacancy 535](https://wise.jobs/job/card-payments-compliance-specialist-singapore-in-singapore-jid-535). 2026-12-22.
+- **GT-X2892** · Wise. [Expired vacancy 2892](https://wise.jobs/job/kyc-operations-associate-analyst-regional-in-singapore-jid-2892). 2026-12-22.
+- **GT-DV** · DV Trading. [Junior Trader or Trading Assistant](https://job-boards.greenhouse.io/dvtrading/jobs/4686253005). 2026-12-22.
+- **GT-SP** · Ministry of Manpower. [Key facts on S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts). 2026-12-22.
 - **HG-okx** · OKX. [OKX public job postings](https://boards-api.greenhouse.io/v1/boards/okx/jobs?content=true). 2026-12-22.
 - **HG-stripe** · Stripe. [Stripe public job postings](https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true). 2026-12-22.
 - **HG-adyen** · Adyen. [Adyen public job postings](https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true). 2026-12-22.
@@ -276,6 +367,9 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **O-MOM** · Ministry of Manpower. [Can a work pass holder work in multiple jobs?](https://www.mom.gov.sg/faq/work-pass-general/can-a-work-pass-holder-work-in-multiple-jobs). Current at retrieval.
 - **O-MTI** · Ministry of Trade and Industry. [Employment dynamics of firms in Singapore: Young firms versus older firms](https://www.mti.gov.sg/-/media/MTI/Legislation/Public-Consultations/2018/Employment-Dynamics-of-Firms-in-Singapore-Young-Firms-vs-Older-Firms/ba1_2q18.pdf?la=en). 2011 to 2016.
 - **O-UP** · OpenAI and Upwork. [The Rebundling of Freelance Work in the AI Age](https://cdn.openai.com/pdf/openai-upwork-full-report.pdf). Price comparisons through April 2026.
+- **OPT-FEE** · University of Leeds. [Data Science (Statistics) (online) MSc](https://courses.leeds.ac.uk/d053/data-science-statistics-online-msc). 2026/27 tuition and 2027 entry listing.
+- **OPT-CREDIT** · University of Leeds. [Academic Regulations for Taught Programmes](https://secretariat.leeds.ac.uk/home/academic-regulations-and-taught-student-policies-and-procedures/academic-regulations/). 2026/27 onwards.
+- **OPT-PLAN** · University of Leeds. [MSc Data Science (Statistics) online programme catalogue](https://catalogue.leeds.ac.uk/Programme/202627?code=MSC-DSS-OD). 2026/27.
 - **OWN-CSE** · CSE Global Limited. [Annual report 2025](https://links.sgx.com/FileOpen/CSE_FY2025%20Annual%20Report.ashx?App=Announcement&FileID=882939). FY2024 and FY2025.
 - **OWN-CA** · Statistics Canada. [The Entry into and Exit out of Self-employment and Business Ownership in Canada](https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2018407-eng.htm). 2002–2013.
 - **OWN-CSP** · US Census Bureau Center for Economic Studies. [Startup Dynamics: Transitioning from Nonemployer Firms to Employer Firms, Survival, and Job Creation](https://www2.census.gov/ces/wp/2025/CES-WP-25-26.pdf). 2011 and 2012 starts through 2018 and 2019.
@@ -287,6 +381,34 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **OWN-UK2020** · Office for National Statistics. [Business demography, UK, 2025](https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/businessdemographyexceltables2025.xlsx). 2020–2025.
 - **OWN-ONS** · Office for National Statistics. [Business demography, UK, revision history and notices](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable). 2025.
 - **OWN-IPOS** · Intellectual Property Office of Singapore. [Ownership and Commercialisation](https://www.ipos.gov.sg/about-ip/copyright/ownership-and-commercialisation/). Current at retrieval.
+- **RAIL-NRFF** · Land Transport Authority. [New Rail Financing Framework](https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/public_transport_system/rail/new_rail_financing_framework.html). Current framework.
+- **RAIL-FLEET** · Land Transport Authority. [LTA buys 40 new trains](https://www.lta.gov.sg/content/ltagov/en/newsroom/2020/9/news-releases/LTA_buys_40_new_trains.html). NSEWL replacement programme.
+- **RAIL-TRIAL** · Land Transport Authority. [First batch of new North-South and East-West Line trains](https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/6/news-releases/first-batch-of-new-north-south-and-east-west-lines--trains-to-be.html). 2023 operations.
+- **RAIL-CRL** · Land Transport Authority. [LTA awards two contracts for Cross Island Line systems](https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/4/news-releases/lta_awards_2_contracts_for_CRL_systems.html). CRL systems procurement.
+- **RAIL-SGRA** · Land Transport Authority. [LTA and rail operators sign collaboration agreement on training and career pathways](https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/lta-and-rail-operators-sign-collaboration-agreement-to-jointly-s.html). Current training and proposed certifications.
+- **RAIL-TRACK** · SBS Transit. [SBS Transit launches new career development framework for rail engineers](https://www.sbstransit.com.sg/news/sbs-transit-launches-new-career-development-framework-for-rail-engineers). 2015 publication.
+- **RT-EP** · Ministry of Manpower. [Can an Employment Pass holder be a shareholder of a Singapore-registered company?](https://www.mom.gov.sg/faq/employment-pass/can-an-ep-holder-be-a-shareholder-of-a-singapore-registered-company). Current at retrieval.
+- **RT-CO** · NTUC FairPrice. [How do I become a FairPrice Member?](https://help.fairprice.com.sg/hc/en-us/articles/4412265338649-How-do-I-become-a-FairPrice-Member). Current at retrieval.
+- **RT-EXIT** · NTUC FairPrice. [How do I proceed with the withdrawal of shares in FairPrice?](https://help.fairprice.com.sg/hc/en-us/articles/4402560884761-How-do-I-proceed-with-the-withdrawal-of-shares-in-FairPrice). Current at retrieval.
+- **RT-REB** · NTUC FairPrice. [What are the benefits of being a FairPrice member?](https://help.fairprice.com.sg/hc/en-us/articles/18212427049625-What-are-the-benefits-of-being-a-FairPrice-member). Current at retrieval.
+- **RT-F23** · NTUC FairPrice. [Financial report 2023](https://www.fairpricegroup.com.sg/wp-content/uploads/2024/04/FPG-Financial-Report-2023.pdf#page=67). 2022–23.
+- **RT-F25** · NTUC FairPrice. [Financial report 2025](https://www.fairpricegroup.com.sg/wp-content/uploads/2026/04/FPG-Financial-Report-2025.pdf#page=61). 2024–25.
+- **RT-SEA** · Sea Limited. [Annual report on Form 20-F](https://www.sec.gov/Archives/edgar/data/1703399/000114036126015366/ef20067274_20f.htm). 2023–25.
+- **RT-GE** · Industrial Arbitration Court. [GE Repair Solutions Singapore Employees’ Agreement of 2023](https://assets.egazette.gov.sg/2025/Other%20Supplements/Industrial%20Relations%20Supplement/039.pdf#page=7). 2023–25.
+- **RT-NTU** · Nanyang Technological University. [Intellectual Property Policy](https://www.ntu.edu.sg/docs/nielibraries/oaas/here4f4e3c21-dba8-41c5-aa6d-4aba927c9c9c.pdf#page=7). January 2026 review.
+- **RT-ACRA** · Accounting and Corporate Regulatory Authority. [Step 2: Choosing a business structure](https://www.acra.gov.sg/register/business/choosing-business-structure/). Current at retrieval.
+- **RT-EOT** · HM Revenue & Customs. [HS277 Employee Ownership Trusts and Capital Gains Tax (2026)](https://www.gov.uk/government/publications/employee-ownership-trusts-and-capital-gains-tax-self-assessment-helpsheet-hs277/hs277-employee-ownership-trusts-and-capital-gains-tax-2026--2). 2025–26.
+- **RT-SF** · IESE Business School. [International Search Funds 2026: Selected Observations](https://www.iese.edu/media/research/pdfs/ST-0689-E?trk=article-ssr-frontend-pulse_little-text-block#page=16). 1992–2025.
+- **RT-MBO** · Business Development Bank of Canada. [Management buyout of telecoms engineering firm Varcon made possible by $2 million financing from BDC Capital](https://www.bdc.ca/en/about/mediaroom/news-releases/management-buyout-telecoms-engineering-firm-varcon-financing-bdc-capital). 2019.
+- **RT-VENDOR** · Business Development Bank of Canada. [Everything you need to know about vendor financing](https://www.bdc.ca/en/articles-tools/start-buy-business/buy-business/how-vendor-financing-can-help-your-acquisition). 2022.
+- **RT-APP** · Shopify. [Revenue share for Shopify App Store developers](https://shopify.dev/docs/apps/launch/distribution/revenue-share). Current at retrieval.
+- **RT-EQUIP** · United Rentals. [Annual report on Form 10-K](https://www.sec.gov/Archives/edgar/data/1047166/000106770126000007/uri-20251231.htm). 2023–25.
+- **RT-CNC** · CNC West Magazine. [Synchro Design – Leveraging Haas and Fusion 360 for an innovative and efficient advantage](https://www.cnc-west.com/synchro-design-leveraging-haas-and-fusion-360-for-an-innovative-and-efficient-advantage/). Company history to 2025.
+- **RT-LAB** · JTC Corporation. [Starting up in Singapore's largest living lab](https://www.jtc.gov.sg/about-jtc/news-and-stories/feature-stories/starting-up-in-singapores-largest-living-lab). 2011–18.
+- **RT-PL** · Plausible Analytics. [How we built a $1M ARR open source SaaS](https://plausible.io/blog/open-source-saas). 2018–22.
+- **RT-IMDA** · Infocomm Media Development Authority. [Architecting Singapore’s Digital Future](https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-annual-report-2024.pdf#page=21). FY2023/24.
+- **RT-DUES** · National Trades Union Congress. [Be a member](https://www.ntuc.org.sg/uportal/help-centre/be-a-member). Current at retrieval.
+- **RT-LEAVE** · NTUC FairPrice. [I joined FairPrice membership when I was a union member, but I have since withdrawn. Can I continue to be a FairPrice member?](https://help.fairprice.com.sg/hc/en-us/articles/360021858471-I-joined-FairPrice-membership-when-I-was-a-union-member-but-I-have-since-withdrawn-Can-I-continue-to-be-a-FairPrice-member). FAQ dated June 2021.
 - **S-vacancies** · Ministry of Manpower. [Number of Job Vacancy by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view). 1998-01-01 to 2026-06-30.
 - **S-rates** · Ministry of Manpower. [Job Vacancy Rate by Industry - Quarterly](https://data.gov.sg/datasets/d_fe705c7af162331d36cc31193f8f50c9/view). 1998-01-01 to 2026-06-30.
 - **S-wages** · Ministry of Manpower. [Resident Occupational Wages, June 2025](https://data.gov.sg/datasets/d_9917e751f7498502f70052a940a3f312/view). 2025-06-01 to 2025-06-30.
@@ -303,6 +425,14 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **S-SP** · Ministry of Manpower. [Eligibility for S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility). 2026–28.
 - **S-SOL** · Ministry of Manpower. [COMPASS C5 Skills bonus – Shortage Occupation List](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol). 2026–27.
 - **S-quota** · Ministry of Manpower. [S Pass quota and levy requirements](https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements). 2025–26.
+- **STK-1** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 1](https://zenodo.org/records/19492687/files/2024_full_anonymus_v2_final.csv?download=1). Masked year 1 of 6.
+- **STK-2** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 2](https://zenodo.org/records/19492687/files/2025_full_anonymus_v2_final.csv?download=1). Masked year 2 of 6.
+- **STK-3** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 3](https://zenodo.org/records/19492687/files/2026_full_anonymus_v2_final.csv?download=1). Masked year 3 of 6.
+- **STK-4** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 4](https://zenodo.org/records/19492687/files/2027_full_anonymus_v2_final.csv?download=1). Masked year 4 of 6.
+- **STK-5** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 5](https://zenodo.org/records/19492687/files/2028_full_anonymus_v2_final.csv?download=1). Masked year 5 of 6.
+- **STK-6** · Francesca Stefano, Francesco Zanichelli and Dietmar Jannach via Zenodo. [B2B-Parts-Rec, shifted file 6](https://zenodo.org/records/19492687/files/2029_full_anonymus_v2_final.csv?download=1). Masked year 6 of 6.
+- **STK-D** · B2B-Parts-Rec authors. [B2B-Parts-Rec data description](https://github.com/Infraste03/B2B-Parts-Rec). Six masked years.
+- **STK-M** · Corey Ducharme, Bruno Agard and Martin Trépanier via CIRRELT. [Assessing Data Collection Strategies for VMI under Intermittent Demand](https://www.cirrelt.ca/documentstravail/cirrelt-2024-02.pdf). 2024.
 - **V-BCA** · Building and Construction Authority. [Building Energy Benchmarking Report and Building Energy Performance Data](https://go.gov.sg/bca-bebr-data). 2022–2025.
 - **V-DEF** · Building and Construction Authority. [Building Energy Benchmarking Report](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/building-energy-benchmarking-report/). Current at retrieval.
 - **V-TEMP** · National Environment Agency. [Surface Air Temperature - Monthly Mean](https://data.gov.sg/datasets/d_755290a24afe70c8f9e8bcbf9f251573/view). 1982-01 to 2026-11.

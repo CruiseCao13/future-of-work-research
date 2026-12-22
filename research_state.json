@@ -1,6 +1,6 @@
 {
-  "release": "0.3.0",
-  "dataset": "2026.12.22-3",
+  "release": "0.4.0",
+  "dataset": "2026.12.22-4",
   "cutoff": "2026-12-22",
   "repository": "https://github.com/CruiseCao13/future-of-work-research",
   "reports": [
@@ -65,10 +65,10 @@
     "58-buyer-and-dependency-tests.md",
     "59-validation-decisions.md"
   ],
-  "source_records": 308,
-  "source_hashes": 196,
+  "source_records": 438,
+  "source_hashes": 203,
   "board_sources": 85,
-  "claim_records": 191,
+  "claim_records": 231,
   "jobs": {
     "scope": "Two archived frames with different dates and location rules. Public HRP aggregates excluded.",
     "ads": 2724,
@@ -108,8 +108,47 @@
     "energy_records": 693,
     "cash_horizons": 1920,
     "buyer_problems": 14,
-    "sales_observed": null,
-    "next_experiment": "EXP-042"
+    "sales_observed": null
+  },
+  "decision_tests": {
+    "executed": [
+      "EXP-042",
+      "EXP-043",
+      "EXP-044",
+      "EXP-045",
+      "EXP-046",
+      "EXP-047"
+    ],
+    "advert_pages": 180,
+    "focused": {
+      "ads": 161,
+      "groups": 159,
+      "employers": 37,
+      "P": 4,
+      "E": 98,
+      "T": 7,
+      "I": 1,
+      "U": 51,
+      "pay": 4,
+      "verified_technical": 0
+    },
+    "degree_cases": 1248,
+    "stock_parts": 2694,
+    "policy_cases": 64,
+    "rights_mechanisms": 19,
+    "access_cases": 9,
+    "time_budgets": 120,
+    "next_experiment": null,
+    "research_mode": "Pause broad research. Maintain source checks and corrections.",
+    "next_action": "One private decision exercise, then stop for evidence.",
+    "external_outcomes": {
+      "role": null,
+      "business_problem": null,
+      "recognition": null,
+      "capability": null,
+      "income": null,
+      "owned_asset": null
+    }
   },
   "legacy_jobs": {
     "ads": 1017,
@@ -150,8 +189,8 @@
   "sg_wage_labels": 523,
   "role_proxies": 50,
   "us_detailed": 831,
-  "figure_count": 33,
-  "table_count": 112,
+  "figure_count": 34,
+  "table_count": 132,
   "checkpoints": {
     "analysis": "executed",
     "salary_association": "blocked",
@@ -161,5 +200,5 @@
     "external_peer_review": "none"
   },
   "resume": "NEXT_STEPS.md",
-  "version_control": "See updates/release-0.3.0.md for the analytical revision and the published release tag for the full package."
+  "version_control": "See updates/release-0.4.0.md for the analytical revision and the published release tag for the full package."
 }
