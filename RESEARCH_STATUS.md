@@ -1,6 +1,15 @@
 # Research coverage register
 
-## Current release · 0.3.0 · Dataset 2026.12.22-3
+## Current release · 0.4.0 · Dataset 2026.12.22-4
+
+[Evidence](updates/release-0.4.0.md) · [Corrections](updates/review-0.4.0.md) · [Decision memo](reports/59-validation-decisions.md) · [Stop rule](NEXT_STEPS.md)
+
+- **Executed.** EXP-042–047. 60 numbered reports retained. 438 source records, 231 claim records, 132 analytical tables and 34 figures. Source records can overlap.
+- **Internally verified.** Clean prior tag, all 62 earlier input hashes unchanged, 73 frozen inputs now. 101 Python tests and 16 base R scripts. Current evidence includes seven new raw-source hashes in addition to 196 earlier digests.
+- **Unresolved.** Actual interviews, live business adoption, improvement in English, outside recognition, higher disposable income and transferable ownership are unobserved. Detailed skills evidence and pay remain incomplete.
+- **Paused.** No further broad research sprint. No scheduled monitoring event observed. Prior manual run is distinct. No external peer review.
+
+## Archived validation release · 0.3.0 · Dataset 2026.12.22-3
 
 22 December 2026 · [Release record](updates/release-0.3.0.md) · [Machine state](research_state.json) · [Independent internal corrections](updates/review-0.3.0.md)
 

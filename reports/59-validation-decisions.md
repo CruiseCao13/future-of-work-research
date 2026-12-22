@@ -1,4 +1,45 @@
-# 59 · What to do before buying a qualification or leaving a job
+# 59 · One decision before the next commitment
+
+22 December 2026 · Phase IV decision memorandum · [Release evidence](../updates/release-0.4.0.md)
+
+**Keep employment. Test whether an operating exception can be translated into a sound decision and a short English specification.** Inventory is a convenient test case. Withdraw the earlier priority for inventory planning as a destination. The evidence does not identify a superior career, an offer or an individually owned business.
+
+## What might be underused?
+
+The reference case combines an engineering education, a year in physical operations, earnings and a possible savings buffer. Confirm available hours and lawful access separately. International work, bilingual fluency, AI tools and concurrent statistical study are optional resources. Initial industry ownership and commercial introductions are absent. No personal record informs the screen.
+
+| Potential advantage | What the evidence shows | What remains unearned |
+|---|---|---|
+| Operational context + engineering + written requirements | [An integration job](12-transportation-and-infrastructure.md) accepts engineering and prefers industry experience. It links operations to vendor decisions. | Prove that a second person can act on the specification. No authority to sign or sell. |
+| Technical analysis + public transport | A specific [procurement systems listing](50-current-access.md) values transport exposure, yet requires ERP familiarity. Direct inventory analytics can require three years. | A spreadsheet is insufficient proof of enterprise system use. No pay premium demonstrated. |
+| Language + customer communication | Transport service roles can prefer bilingualism or require named languages plus experience. | There is no evidence of a general bilingual procurement premium. Regional work experience and AI access alone do not remove a gate. |
+| Stable pay + limited savings | [Concurrent search](56-capital-and-time.md) protects the option to move early. A course can consume 17.3 notional hours per week. | The course must change the opportunity set or incremental earnings after costs. Availability outside work is unknown. |
+
+**Check access before choosing the industry.** Four of [161 in-scope ads](../tables/gates_samples.csv) clear only the stated formal screen. Test public transport systems support and airport performance or cargo planning against one another. The fourth is a trading assistant opening. No complete technical fit is verified. Excluding Singapore Airlines from the recent-date slice leaves no formal passes in 65 cases. No pay figure is available for any of the four. The transport result is particularly sensitive to one operator. Nothing here establishes a comparative wage advantage.
+
+## Spend the next four hours once
+
+The time limits below are proposed loss limits, conditional on spare capacity and an existing computer. They require no new cash. Do not take time from protected rest, employment or committed study. Each step can be stopped immediately. Skip it if an existing result already answers the question.
+
+| Decision | Evidence and strongest objection | Time, cost of delay and earliest signal | Continue or stop |
+|---|---|---|---|
+| **EXECUTE** one [reconciliation exercise](../docs/decision-lab.html) | [Replaying industrial requests](../experiments/stock.md) revealed that hidden urgent demand can reduce observed error while worsening service. A simulated exercise may transfer poorly. | 25 minutes in place of general reading. Lock a choice, then reveal the outcome. | Correct both quantities, name one lead-time constraint and one missing field. Allow one correction. Stop model development if no action changes. |
+| **EXECUTE** a decision brief | The integration role links requirements to implementation. A reader may need operational experience that no brief proves. | 95 minutes in place of more code. Use one page with a control total, trigger, exception owner, override and acceptance test. | A second operator should reproduce the logic without a verbal explanation. No authorised review means this remains untested. |
+| **EXPLORE** one role pair | [Role texts](../tables/gates_cases.csv) distinguish tenures from preferences. Listings may expire. | 60 minutes in place of more job counts. Recheck one operations and one cross-industry specification. | Identify one reachable task and one unresolved gate for each. Drop the route on a binding exclusion. No application or contact. |
+| **EXPLORE** one English handover | Judgement and communication remain unresolved even after a formal pass. A polished answer may hide a numerical error. | 60 minutes in place of generic study. Write 120 words and explain the same decision in two minutes. | Check quantity, timing and caveat against the calculation. If no authorised assessment, record self-check only. |
+
+## What is worth owning?
+
+- **MONITOR** an actual employment or licensing agreement only when one exists. Spend up to 30 minutes of the role review. Check vesting, title, permission to reuse, termination and payout. [Employee awards can lapse](57-ownership-tests.md). A cooperative can confer rights with very small distributions. A licence share need not confer title. A separately created tool with clear rights is a potential asset. Demand and transferable income remain unobserved.
+- **DEFER** an irreversible fee, inventory purchase or business acquisition. Use at most 15 minutes of the same review to compare the best no-study path with the next bill. Waiting can lose an intake. Reopen on a documented gate, affordable calendar and defensible incremental benefit. [Search-fund financing](57-ownership-tests.md) requires investor access. No purchase or guarantee is warranted.
+- **REJECT** a direct sales launch or another forecast build on these facts. Spend no additional hours. A [first customer](../experiments/rights.md) may come through a host site, subcontract or prior relationship, yet the business keeps that access. Reopen only on lawful customer access, measurable failure of the present process, repeat demand and a surplus after replacing labour. Procurement awards and an audit loss do not meet this test.
+
+**Stop here.** Freeze horizontal research. [Review a private outcome](../experiments/decision.md) after the exercise or in 30 days, whichever comes first. Record one of six events only on evidence of a new opportunity, an independently resolved problem, external recognition, a demonstrated English or technical improvement, higher net income, or a right actually acquired. Silence is unknown. More reports do not count. Keep monitoring and material corrections separate.
+
+---
+
+## Archived Phase III memorandum · superseded for current decisions
+
 
 22 December 2026 · Singapore first · Decision synthesis of EXP-033–041
 

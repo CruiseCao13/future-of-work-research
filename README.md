@@ -2,11 +2,22 @@
 
 *An Empirical and Scenario-Based Study of Employment, Skills Demand, Technological Disruption and Structural Economic Change.*
 
-**[v0.3.0 · 22 December 2026](updates/release-0.3.0.md)** · [Decisions and 90-day trial](reports/59-validation-decisions.md) · [Report index](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
+**[v0.4.0 · 22 December 2026](updates/release-0.4.0.md)** · [Decision memorandum](reports/59-validation-decisions.md) · [Report index](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
 
 Which kinds of work are expanding, how accessible are the new jobs, and who captures the gains from technology? This Singapore-led study compares employment changes, vacancies, wages, graduate outcomes and employer advertisements with investment commitments and international evidence. Five scenarios test where today's signals could break down.
 
-## Can a worker reach ownership income?
+## The next decision
+
+[Read the four-hour test](reports/59-validation-decisions.md) · [Download the offline exercise](docs/decision-lab.html) · [Review the corrections](updates/review-0.4.0.md)
+
+- [Entry](reports/50-current-access.md) · Four of 161 focused Singapore postings pass a narrow credential and experience screen. No full technical match was verified. The earlier algorithm could not produce positive classifications.
+- [Time](reports/56-capital-and-time.md) · An online fee schedule changes the cash hurdle. A public credit definition implies 1,800 notional hours. A pay rise attainable without the course cancels in the comparison.
+- [Operations](experiments/stock.md) · Weekly review's simulated cost advantage reverses after excluding 27 high-value parts. Check emergency records before improving a forecast.
+- [Ownership](reports/57-ownership-tests.md) · Trace rights and realised payment separately. [Supplier repeats](experiments/rights.md) depend on the observation window.
+
+Open a downloaded copy of the exercise in a browser. It sends no data. Keep journal entries outside the repository. Broad expansion is paused pending observable outcomes. Source monitoring and necessary corrections remain in scope.
+
+## Earlier ownership evidence
 
 [Current entry tests](reports/50-current-access.md) · [Real transitions and setbacks](reports/51-transition-atlas.md) · [Operating economics](reports/52-value-capture.md) · [Small firms](reports/53-small-business.md) · [Ownership tests](reports/57-ownership-tests.md)
 
@@ -66,6 +77,8 @@ Individual targets include `clean-data`, `analyse`, `figures`, `reports`, `valid
 
 ## Citation and reuse
 
-Cite *Future of Work Research contributors (2026), The Future of Work*, v0.3.0, dataset 2026.12.22-3, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
+Cite *Future of Work Research contributors (2026), The Future of Work*, v0.4.0, dataset 2026.12.22-4, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
 
 Original software is MIT licensed. Original research prose and visual designs use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party terms remain separate. Contains information from eight MOM, MOE and SingStat datasets accessed 22 December 2026 via [data.gov.sg](https://data.gov.sg/) under the [Singapore Open Data Licence 1.0](https://data.gov.sg/open-data-licence). See [dataset titles](data/metadata/sg_sources.csv), [O*NET and international attribution](methodology/classification.md) and [licensing scope](LICENSE). This independent study has not undergone external peer review.
+
+Industrial request derivatives adapt [B2B-Parts-Rec v1](https://doi.org/10.5281/zenodo.19492687) under CC BY 4.0. [Attribution and aggregation](experiments/stock.md).

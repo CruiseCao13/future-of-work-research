@@ -1,5 +1,11 @@
 # Research changes
 
+## 0.4.0 · 22 December 2026 · Dataset 2026.12.22-4
+
+- Corrected unreachable positive states in the new role audit while preserving the earlier cohort and code. Separated formal gates, skills and permissions.
+- Repriced overlapping study against an equally successful move. Added a historical inventory exercise, tested concentration reversals and traced repeat procurement awards.
+- Compared rights to operating income and assets. Paused horizontal research under the [decision rule](NEXT_STEPS.md). [Release note](updates/release-0.4.0.md).
+
 ## 0.3.0 · 22 December 2026 · Dataset 2026.12.22-3
 
 - Separated the dated employer screen from cached advertisements. Rechecked graduate waivers, specialist requirements and shared application links.

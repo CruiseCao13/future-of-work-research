@@ -1,5 +1,15 @@
 # Resume the study
 
+## Current instruction · pause after v0.4.0
+
+Do not start a new broad study. Preserve the existing monitoring workflow and validate material revisions. A schedule definition is not evidence of execution. No scheduled run was found at release.
+
+1. Download [one exercise](docs/decision-lab.html), open it offline and log the initial decision before revealing the outcome. Keep any saved copy and [journal](docs/decision-journal.csv) outside the project. Use only public or authorised examples.
+2. Review the [decision memo](reports/59-validation-decisions.md) after the exercise or within 30 days. Do not add research hours to compensate for a lack of results. No outreach, applications, purchase or enrolment are part of this workflow.
+3. Only reopen a specific test after a new task assessment, opportunity, feedback, demonstrated improvement, change in net pay, documented right or decision-changing source revision. Record date, denominator, effort, evidence, counterfactual and the decision changed. If nothing changed, close the review.
+
+Reproduce with Python 3.13 and base R using `make setup`, `make reproduce` and `make verify-r`. Verify the tag and [73-input manifest](data/metadata/frozen_inputs.json). Earlier plans below are archived and do not authorise more collection.
+
 ## Resume from v0.3.0
 
 Read [the release](updates/release-0.3.0.md), [decisions](reports/59-validation-decisions.md), [open problems](RESEARCH_BACKLOG.md) and [corrections](updates/review-0.3.0.md). Verify the published tag, branches, reviews and actual workflow events. Clone the release and run the three commands below. Compare 62 frozen inputs, 76 tests and 12 R scripts. Do not refresh the ledger during replication.
