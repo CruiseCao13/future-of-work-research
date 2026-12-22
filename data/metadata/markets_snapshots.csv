@@ -1,0 +1,6 @@
+path,version,source_ids,sha256
+data/snapshots/markets_accounts.csv,2026-12-22,MKT-17833;MKT-C060017,12cd432596757e3109740d848dba36a31be6408a75d1f4aed49963ccb6021fac
+data/snapshots/markets_annual.csv,2026-12-22,MKT-M015731;MKT-M015771;MKT-M015811;MKT-M016011,9047d130d00be70f4009e5df65451101af14ee832d8e8d0ac58459245bd12350
+data/snapshots/markets_domestic.csv,2026-12-22,MKT-C060018,2db53e0a02f923b1a2d2a09808ae2d7ba5acde1c3a6874ab53f50760437a69da
+data/snapshots/markets_operator.csv,2026-12-22,MKT-EQ,0130e94438f532bd3546dcd9128bd18bad29d408636dfa64ab44151fd8ad2003
+data/snapshots/markets_services.csv,2026-12-22,MKT-M601481,a92f6eba0e3fc61dee95764177aba620d3b719e90bebfc2a7032e4b1302d5417

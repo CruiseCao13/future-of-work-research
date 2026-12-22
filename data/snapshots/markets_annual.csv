@@ -1,0 +1,231 @@
+sector,year,value_added_m,compensation_m,productivity_growth_pct,nominal_va_worker
+Accommodation,2016,3787.3,1682.3,0.7,102865.4462
+Accommodation,2017,3942.6,1730.7,4.9,108429.3611
+Accommodation,2018,4223.6,1844.9,5.2,115673.8696
+Accommodation,2019,4252.1,1884.7,-0.6,117231.397
+Accommodation,2020,2274.4,1647.0,-9.7,75443.6594
+Accommodation,2021,2098.6,1433.9,9.0,82482.4117
+Accommodation,2022,3607.7,1651.7,-3.5,131985.8052
+Accommodation,2023,5052.4,1943.8,0.1,160684.4131
+Accommodation,2024,5460.7,2125.5,-0.2,164990.7847
+Accommodation,2025,5642.5,2277.2,1.3,167403.4297
+Accommodation & Food Services,2016,9253.4,5344.7,1.1,37187.4887
+Accommodation & Food Services,2017,9534.8,5552.6,0.2,37538.1393
+Accommodation & Food Services,2018,9958.2,5806.3,1.9,38768.8283
+Accommodation & Food Services,2019,10127.7,6039.8,-2.2,38676.3055
+Accommodation & Food Services,2020,7256.6,5754.8,-15.0,29527.3011
+Accommodation & Food Services,2021,7571.8,5964.4,4.8,31194.5882
+Accommodation & Food Services,2022,10304.7,6711.0,9.4,40990.4015
+Accommodation & Food Services,2023,12514.4,7558.1,2.5,46845.4979
+Accommodation & Food Services,2024,13076.2,8010.4,0.4,48472.0204
+Accommodation & Food Services,2025,13274.3,8345.7,0.6,49127.1377
+Administrative & Support Services,2016,24033.4,7170.8,13.3,105146.7822
+Administrative & Support Services,2017,25627.7,7751.7,0.7,107741.8839
+Administrative & Support Services,2018,26913.1,8267.6,0.4,110060.0742
+Administrative & Support Services,2019,21786.1,8611.0,-20.3,87195.6711
+Administrative & Support Services,2020,17775.2,8658.2,-17.4,72458.3802
+Administrative & Support Services,2021,16723.6,9240.8,-6.0,70223.2636
+Administrative & Support Services,2022,18610.8,10000.1,6.5,77406.3137
+Administrative & Support Services,2023,16778.7,10252.4,-8.0,69256.7735
+Administrative & Support Services,2024,17620.6,11019.7,-0.3,71135.7104
+Administrative & Support Services,2025,18449.9,11769.7,-0.9,72766.0313
+"Arts, Entertainment & Recreation",2016,5257.0,2279.8,-4.5,94074.9092
+"Arts, Entertainment & Recreation",2017,5970.1,2288.2,14.2,107691.6139
+"Arts, Entertainment & Recreation",2018,6043.6,2325.5,0.2,108670.4787
+"Arts, Entertainment & Recreation",2019,6174.7,2319.2,1.8,108291.9729
+"Arts, Entertainment & Recreation",2020,3060.2,2100.5,-38.7,66205.136
+"Arts, Entertainment & Recreation",2021,3323.2,2031.2,26.1,85813.1488
+"Arts, Entertainment & Recreation",2022,4728.5,2391.5,19.4,109709.9768
+"Arts, Entertainment & Recreation",2023,6193.0,2794.2,2.8,117567.7728
+"Arts, Entertainment & Recreation",2024,6704.2,3063.3,0.6,123143.8963
+"Arts, Entertainment & Recreation",2025,7615.4,3313.1,8.1,133756.0376
+Construction,2016,19757.7,12881.6,-1.5,39630.5664
+Construction,2017,17932.1,12158.9,1.7,38618.1366
+Construction,2018,17780.1,11912.7,4.9,39998.0653
+Construction,2019,17984.2,12159.6,-0.4,40112.145
+Construction,2020,11004.9,11213.7,-39.2,25610.3606
+Construction,2021,16987.6,12732.4,52.8,42726.964
+Construction,2022,21154.5,14883.6,-1.4,46328.1525
+Construction,2023,25483.2,16801.1,-0.7,49517.0363
+Construction,2024,27940.0,18223.0,2.3,52698.1888
+Construction,2025,29985.5,19693.0,1.5,54559.7627
+Education,2016,14002.5,10798.2,-1.6,130464.5572
+Education,2017,14541.2,11491.9,-1.8,133002.8355
+Education,2018,15209.4,12087.6,0.5,137158.7804
+Education,2019,14934.1,11731.8,-3.8,130039.271
+Education,2020,14348.1,11661.0,-2.7,126093.9107
+Education,2021,15329.7,12444.9,0.7,131014.1187
+Education,2022,15704.4,12935.1,0.8,132569.0939
+Education,2023,16614.1,13544.3,1.6,138264.1767
+Education,2024,17980.3,14366.2,3.5,147113.0166
+Education,2025,18382.1,14784.6,1.4,150102.0708
+Finance & Insurance,2016,51944.6,24114.6,0.0,285090.3383
+Finance & Insurance,2017,56852.7,25353.3,4.1,302949.4202
+Finance & Insurance,2018,62866.9,26741.5,3.1,327544.3642
+Finance & Insurance,2019,67880.6,28360.2,3.4,340855.0425
+Finance & Insurance,2020,68867.1,29494.1,4.9,338426.5721
+Finance & Insurance,2021,74956.5,31636.4,7.0,358964.7196
+Finance & Insurance,2022,82245.0,35001.7,-4.3,376757.3535
+Finance & Insurance,2023,91935.8,37700.1,-1.9,406019.4672
+Finance & Insurance,2024,99312.8,40478.4,3.8,424005.9772
+Finance & Insurance,2025,104176.0,42738.2,2.1,435514.7532
+Food & Beverage Services,2016,5466.1,3662.4,0.8,25782.0312
+Food & Beverage Services,2017,5592.2,3821.9,-1.3,25694.3711
+Food & Beverage Services,2018,5734.6,3961.4,-0.1,26025.1965
+Food & Beverage Services,2019,5875.6,4155.1,-1.9,26045.8271
+Food & Beverage Services,2020,4982.2,4107.8,-13.0,23107.2482
+Food & Beverage Services,2021,5473.2,4530.5,7.9,25188.9215
+Food & Beverage Services,2022,6697.0,5059.3,13.4,29889.4488
+Food & Beverage Services,2023,7462.0,5614.3,0.3,31658.8884
+Food & Beverage Services,2024,7615.5,5884.9,-1.5,32177.4439
+Food & Beverage Services,2025,7631.8,6068.5,-0.8,32270.1768
+Health & Social Services,2016,11357.5,9185.3,4.4,75929.7762
+Health & Social Services,2017,12046.0,9871.6,0.3,77307.1493
+Health & Social Services,2018,12684.2,10488.8,-1.6,78214.4883
+Health & Social Services,2019,13546.8,11179.4,0.2,80752.9984
+Health & Social Services,2020,13018.4,12054.4,-5.7,75149.6539
+Health & Social Services,2021,14370.9,13531.4,3.5,78501.6251
+Health & Social Services,2022,15656.0,14718.6,1.0,82360.1204
+Health & Social Services,2023,17682.2,15863.4,-0.4,89532.3932
+Health & Social Services,2024,19205.9,17532.2,-3.2,91433.5906
+Health & Social Services,2025,20722.4,18966.8,0.2,94224.8494
+Information & Communications,2016,18210.4,10848.7,4.8,134580.8206
+Information & Communications,2017,18864.8,11685.0,1.0,137059.9903
+Information & Communications,2018,20015.5,12823.8,1.7,139094.0868
+Information & Communications,2019,22761.5,14471.9,7.6,150345.1237
+Information & Communications,2020,26341.9,17149.2,11.1,168841.0163
+Information & Communications,2021,30732.8,20262.7,8.2,184333.3893
+Information & Communications,2022,32181.8,23433.2,-5.6,177075.0684
+Information & Communications,2023,36579.8,24995.2,9.1,195571.0245
+Information & Communications,2024,42839.0,25906.8,17.8,236220.1685
+Information & Communications,2025,47050.1,26412.5,8.6,265650.1781
+Manufacturing,2016,76973.5,24588.5,7.0,151180.6956
+Manufacturing,2017,87981.7,24873.8,13.9,178318.9939
+Manufacturing,2018,105098.4,25467.7,8.4,215720.9829
+Manufacturing,2019,99246.7,26457.4,-1.0,204547.5999
+Manufacturing,2020,95263.9,26149.9,10.9,202563.7318
+Manufacturing,2021,122149.2,26960.5,19.9,274842.7772
+Manufacturing,2022,139656.1,29048.3,-2.8,297293.0801
+Manufacturing,2023,114847.6,30232.8,-7.9,235182.9592
+Manufacturing,2024,124455.3,31205.9,4.5,256729.0258
+Manufacturing,2025,137611.7,32450.7,7.8,281516.418
+Other Goods Industries,2016,138.9,68.3,,
+Other Goods Industries,2017,146.0,70.5,,
+Other Goods Industries,2018,153.2,73.7,,
+Other Goods Industries,2019,165.4,76.7,,
+Other Goods Industries,2020,158.3,76.5,,
+Other Goods Industries,2021,178.8,84.1,,
+Other Goods Industries,2022,182.1,87.4,,
+Other Goods Industries,2023,198.3,88.4,,
+Other Goods Industries,2024,201.5,91.5,,
+Other Goods Industries,2025,194.4,99.0,,
+Other Services - Others,2016,5832.7,4640.7,0.4,17013.1404
+Other Services - Others,2017,6120.8,5077.4,-0.2,17373.5825
+Other Services - Others,2018,6396.7,5407.1,0.4,17729.7043
+Other Services - Others,2019,6910.9,5743.7,3.4,18727.2038
+Other Services - Others,2020,5890.4,5615.5,-15.4,16299.334
+Other Services - Others,2021,6142.2,5839.1,3.3,17220.7674
+Other Services - Others,2022,6802.3,6325.3,3.3,18250.2824
+Other Services - Others,2023,7636.7,6867.1,2.2,19115.6446
+Other Services - Others,2024,8283.8,7494.5,1.7,19823.0622
+Other Services - Others,2025,8634.5,8059.1,-1.2,19869.1117
+Other Services Industries,2016,47897.8,37991.3,0.2,60580.1288
+Other Services Industries,2017,50762.9,40459.0,0.6,62719.4158
+Other Services Industries,2018,52981.5,42478.9,-0.2,64104.0688
+Other Services Industries,2019,54705.6,43534.2,0.2,64627.5436
+Other Services Industries,2020,49346.9,43780.4,-7.5,58947.0805
+Other Services Industries,2021,53509.1,47597.8,4.3,63518.7687
+Other Services Industries,2022,58126.2,50915.6,1.7,66779.6392
+Other Services Industries,2023,64012.2,54144.2,-0.1,69824.9908
+Other Services Industries,2024,68774.9,58380.3,-0.9,72098.7232
+Other Services Industries,2025,72962.0,61931.9,0.0,74016.2129
+Professional Services,2016,25391.9,18361.3,2.9,108277.3296
+Professional Services,2017,26605.9,19103.1,6.0,113723.7553
+Professional Services,2018,27470.6,20394.7,-1.0,113953.7392
+Professional Services,2019,30005.7,21369.6,2.7,119525.0975
+Professional Services,2020,28268.1,22002.7,-8.9,111049.5219
+Professional Services,2021,30735.8,24328.3,4.8,120318.3352
+Professional Services,2022,35244.5,28009.0,4.2,129696.9585
+Professional Services,2023,37102.8,29604.7,-3.1,131277.8635
+Professional Services,2024,39397.6,31326.5,2.3,138426.6189
+Professional Services,2025,41806.5,33022.5,1.7,146413.5996
+Public Administration & Defence,2016,11448.1,11087.3,1.4,84781.2724
+Public Administration & Defence,2017,12084.8,11729.9,-0.7,88551.4977
+Public Administration & Defence,2018,12647.6,12169.9,1.0,92300.0577
+Public Administration & Defence,2019,13139.1,12560.1,2.2,95330.3779
+Public Administration & Defence,2020,13029.8,12349.0,0.7,91433.9848
+Public Administration & Defence,2021,14343.1,13751.2,0.1,97611.2862
+Public Administration & Defence,2022,15235.0,14545.1,1.7,104320.0197
+Public Administration & Defence,2023,15886.2,15075.2,0.1,108128.2331
+Public Administration & Defence,2024,16600.7,15924.1,-2.2,111193.9449
+Public Administration & Defence,2025,17607.6,16808.3,-2.1,115942.4489
+Real Estate,2016,17392.1,3130.3,6.0,213924.9692
+Real Estate,2017,15606.8,3174.4,-7.3,192802.6981
+Real Estate,2018,16137.5,3313.2,0.2,200391.1586
+Real Estate,2019,16648.9,3448.9,-0.5,204579.693
+Real Estate,2020,13378.6,3381.8,-7.4,173709.7005
+Real Estate,2021,16167.2,3435.3,33.0,222003.735
+Real Estate,2022,18346.5,3711.9,7.0,241052.4241
+Real Estate,2023,19252.5,3822.8,3.0,247888.3939
+Real Estate,2024,20571.1,4051.2,0.8,254504.6271
+Real Estate,2025,22208.6,4207.9,6.8,279311.2989
+"Real Estate, Professional Services And Administrative & Support Services",2016,66817.4,28662.4,5.4,122740.8161
+"Real Estate, Professional Services And Administrative & Support Services",2017,67840.4,30029.2,0.3,122730.2989
+"Real Estate, Professional Services And Administrative & Support Services",2018,70521.2,31975.5,-0.5,124567.3689
+"Real Estate, Professional Services And Administrative & Support Services",2019,68440.7,33429.5,-6.9,117540.3676
+"Real Estate, Professional Services And Administrative & Support Services",2020,59421.9,34042.7,-11.5,103004.4012
+"Real Estate, Professional Services And Administrative & Support Services",2021,63626.6,37004.4,7.6,112329.7442
+"Real Estate, Professional Services And Administrative & Support Services",2022,72201.8,41721.0,6.1,122732.4805
+"Real Estate, Professional Services And Administrative & Support Services",2023,73134.0,43679.9,-2.6,121371.9441
+"Real Estate, Professional Services And Administrative & Support Services",2024,77589.3,46397.4,1.5,126543.976
+"Real Estate, Professional Services And Administrative & Support Services",2025,82465.0,49000.1,1.8,133308.8695
+Retail Trade,2016,7659.1,4538.8,4.3,46370.1695
+Retail Trade,2017,7844.9,4605.0,1.4,47797.742
+Retail Trade,2018,7958.7,4739.1,1.1,48768.9348
+Retail Trade,2019,7537.7,4876.9,-2.7,46541.0786
+Retail Trade,2020,6032.2,4482.4,-15.9,38678.6101
+Retail Trade,2021,7064.7,4770.6,13.5,45896.4314
+Retail Trade,2022,7896.3,5170.4,6.8,50831.7133
+Retail Trade,2023,8491.6,5650.0,0.7,53688.237
+Retail Trade,2024,8806.8,6024.0,-0.1,55752.2964
+Retail Trade,2025,9001.7,6361.8,3.0,57922.2701
+Transportation & Storage,2016,28169.9,12714.3,1.1,115475.966
+Transportation & Storage,2017,32322.5,13100.3,3.0,130222.3923
+Transportation & Storage,2018,31226.7,13732.7,-3.3,122029.8248
+Transportation & Storage,2019,31669.6,13995.1,-2.3,121969.8749
+Transportation & Storage,2020,30079.3,12977.5,-17.0,116684.1231
+Transportation & Storage,2021,53674.4,13217.3,12.4,213368.7395
+Transportation & Storage,2022,83044.2,15147.1,5.7,325634.1585
+Transportation & Storage,2023,54213.4,16270.9,-0.6,203226.8343
+Transportation & Storage,2024,77696.8,17109.6,6.9,292253.643
+Transportation & Storage,2025,60117.1,17619.1,2.1,223534.3331
+Utilities,2016,5676.4,1495.1,,
+Utilities,2017,5560.7,1541.1,,
+Utilities,2018,5883.5,1597.4,,
+Utilities,2019,5904.9,1601.9,,
+Utilities,2020,6259.8,1635.5,,
+Utilities,2021,6360.4,1754.2,,
+Utilities,2022,8205.5,1884.9,,
+Utilities,2023,11629.8,2003.2,,
+Utilities,2024,11807.5,2086.2,,
+Utilities,2025,11400.8,2164.4,,
+Wholesale & Retail Trade,2016,74132.0,26828.6,0.8,151662.4522
+Wholesale & Retail Trade,2017,82027.3,27602.0,2.1,168117.6678
+Wholesale & Retail Trade,2018,88985.4,28591.7,2.2,182048.3182
+Wholesale & Retail Trade,2019,90567.7,29363.6,1.4,186165.2117
+Wholesale & Retail Trade,2020,89547.9,28740.8,2.3,192137.7245
+Wholesale & Retail Trade,2021,113548.5,29817.0,13.8,252741.6881
+Wholesale & Retail Trade,2022,149377.3,31671.3,3.5,330559.004
+Wholesale & Retail Trade,2023,141725.7,34027.9,-1.3,309143.7159
+Wholesale & Retail Trade,2024,152208.2,36203.0,5.2,331943.1147
+Wholesale & Retail Trade,2025,155482.7,37580.1,7.4,344056.0199
+Wholesale Trade,2016,66472.9,22289.8,-0.1,205402.2736
+Wholesale Trade,2017,74182.4,22997.0,2.0,229106.5197
+Wholesale Trade,2018,81026.7,23852.6,2.0,248845.8585
+Wholesale Trade,2019,83030.0,24486.7,1.7,255844.552
+Wholesale Trade,2020,83515.7,24258.4,4.2,269315.133
+Wholesale Trade,2021,106483.8,25046.4,15.0,360546.4888
+Wholesale Trade,2022,141481.0,26500.9,3.4,477088.258
+Wholesale Trade,2023,133234.1,28377.9,-1.3,443698.0695
+Wholesale Trade,2024,143401.4,30179.0,5.5,477090.2437
+Wholesale Trade,2025,146481.0,31218.3,7.6,494032.0606
