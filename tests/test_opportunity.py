@@ -118,4 +118,4 @@ def test_release_totals_require_numeric_pay():
     )
     assert x["jobs"]["sgd_numeric"] == count == 73
     assert x["jobs"]["ads"] == combined.ad_id.nunique() == 2724
-    assert len(x["reports"]) == 50
+    assert len(x["reports"]) == 60

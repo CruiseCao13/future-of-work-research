@@ -1,0 +1,96 @@
+grouping,use,band,start,end,n,flagged,high,both,always
+type,Hotel,All,2022,2023,84,21,21,20,20
+type,Hotel,All,2022,2025,84,21,21,17,16
+type,Hotel,All,2023,2024,84,21,21,18,18
+type,Hotel,All,2023,2025,84,21,21,18,17
+type,Hotel,All,2024,2025,84,21,21,19,19
+type,Mixed Development,All,2022,2023,254,64,64,57,57
+type,Mixed Development,All,2022,2025,254,64,64,55,48
+type,Mixed Development,All,2023,2024,254,64,64,60,60
+type,Mixed Development,All,2023,2025,254,64,64,57,54
+type,Mixed Development,All,2024,2025,254,64,64,58,58
+type,Office,All,2022,2023,238,60,60,51,51
+type,Office,All,2022,2025,238,60,60,42,38
+type,Office,All,2023,2024,238,60,60,52,52
+type,Office,All,2023,2025,238,60,60,46,44
+type,Office,All,2024,2025,238,60,60,51,51
+type,Retail,All,2022,2023,117,30,30,28,28
+type,Retail,All,2022,2025,117,30,30,24,23
+type,Retail,All,2023,2024,117,30,30,27,27
+type,Retail,All,2023,2025,117,30,30,24,24
+type,Retail,All,2024,2025,117,30,30,27,27
+size,Hotel,15k or more,2022,2023,47,12,12,10,10
+size,Hotel,15k or more,2022,2025,47,12,12,7,7
+size,Hotel,15k or more,2023,2024,47,12,12,10,10
+size,Hotel,15k or more,2023,2025,47,12,12,9,9
+size,Hotel,15k or more,2024,2025,47,12,12,11,11
+size,Hotel,Below 15k,2022,2023,37,10,10,9,9
+size,Hotel,Below 15k,2022,2025,37,10,10,5,4
+size,Hotel,Below 15k,2023,2024,37,10,10,7,7
+size,Hotel,Below 15k,2023,2025,37,10,10,6,5
+size,Hotel,Below 15k,2024,2025,37,10,10,8,8
+size,Mixed Development,15k or more,2022,2023,182,46,46,43,43
+size,Mixed Development,15k or more,2022,2025,182,46,46,40,35
+size,Mixed Development,15k or more,2023,2024,182,46,46,41,41
+size,Mixed Development,15k or more,2023,2025,182,46,46,40,37
+size,Mixed Development,15k or more,2024,2025,182,46,46,42,42
+size,Mixed Development,Below 15k,2022,2023,72,18,18,16,16
+size,Mixed Development,Below 15k,2022,2025,72,18,18,15,14
+size,Mixed Development,Below 15k,2023,2024,72,18,18,17,17
+size,Mixed Development,Below 15k,2023,2025,72,18,18,17,16
+size,Mixed Development,Below 15k,2024,2025,72,18,18,17,17
+size,Office,15k or more,2022,2023,150,38,38,31,31
+size,Office,15k or more,2022,2025,150,38,38,28,25
+size,Office,15k or more,2023,2024,150,38,38,33,33
+size,Office,15k or more,2023,2025,150,38,38,29,28
+size,Office,15k or more,2024,2025,150,38,38,33,33
+size,Office,Below 15k,2022,2023,88,22,22,21,21
+size,Office,Below 15k,2022,2025,88,22,22,16,15
+size,Office,Below 15k,2023,2024,88,22,22,20,20
+size,Office,Below 15k,2023,2025,88,22,22,17,16
+size,Office,Below 15k,2024,2025,88,22,22,17,17
+size,Retail,15k or more,2022,2023,56,14,14,14,14
+size,Retail,15k or more,2022,2025,56,14,14,11,10
+size,Retail,15k or more,2023,2024,56,14,14,13,13
+size,Retail,15k or more,2023,2025,56,14,14,11,10
+size,Retail,15k or more,2024,2025,56,14,14,11,11
+size,Retail,Below 15k,2022,2023,61,16,16,15,15
+size,Retail,Below 15k,2022,2025,61,16,16,14,13
+size,Retail,Below 15k,2023,2024,61,16,16,15,15
+size,Retail,Below 15k,2023,2025,61,16,16,14,14
+size,Retail,Below 15k,2024,2025,61,16,16,15,15
+ac,Hotel,75% or more,2022,2023,65,17,17,16,16
+ac,Hotel,75% or more,2022,2025,65,17,17,13,12
+ac,Hotel,75% or more,2023,2024,65,17,17,14,14
+ac,Hotel,75% or more,2023,2025,65,17,17,14,13
+ac,Hotel,75% or more,2024,2025,65,17,17,15,15
+ac,Mixed Development,75% or more,2022,2023,149,38,38,33,33
+ac,Mixed Development,75% or more,2022,2025,149,38,38,31,28
+ac,Mixed Development,75% or more,2023,2024,149,38,38,35,35
+ac,Mixed Development,75% or more,2023,2025,149,38,38,33,31
+ac,Mixed Development,75% or more,2024,2025,149,38,38,34,34
+ac,Mixed Development,Below 75%,2022,2023,97,25,25,22,22
+ac,Mixed Development,Below 75%,2022,2025,97,25,25,20,20
+ac,Mixed Development,Below 75%,2023,2024,97,25,25,24,24
+ac,Mixed Development,Below 75%,2023,2025,97,25,25,23,22
+ac,Mixed Development,Below 75%,2024,2025,97,25,25,23,23
+ac,Office,75% or more,2022,2023,138,35,35,27,27
+ac,Office,75% or more,2022,2025,138,35,35,22,18
+ac,Office,75% or more,2023,2024,138,35,35,29,29
+ac,Office,75% or more,2023,2025,138,35,35,24,23
+ac,Office,75% or more,2024,2025,138,35,35,29,29
+ac,Office,Below 75%,2022,2023,91,23,23,19,19
+ac,Office,Below 75%,2022,2025,91,23,23,18,15
+ac,Office,Below 75%,2023,2024,91,23,23,21,21
+ac,Office,Below 75%,2023,2025,91,23,23,20,18
+ac,Office,Below 75%,2024,2025,91,23,23,20,20
+ac,Retail,75% or more,2022,2023,63,16,16,15,15
+ac,Retail,75% or more,2022,2025,63,16,16,12,10
+ac,Retail,75% or more,2023,2024,63,16,16,14,14
+ac,Retail,75% or more,2023,2025,63,16,16,12,11
+ac,Retail,75% or more,2024,2025,63,16,16,13,13
+ac,Retail,Below 75%,2022,2023,52,13,13,13,13
+ac,Retail,Below 75%,2022,2025,52,13,13,11,11
+ac,Retail,Below 75%,2023,2024,52,13,13,11,11
+ac,Retail,Below 75%,2023,2025,52,13,13,11,11
+ac,Retail,Below 75%,2024,2025,52,13,13,12,12

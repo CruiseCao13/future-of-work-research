@@ -1,6 +1,21 @@
 # Research coverage register
 
-## Current release · 0.2.0 · Dataset 2026.12.22-2
+## Current release · 0.3.0 · Dataset 2026.12.22-3
+
+22 December 2026 · [Release record](updates/release-0.3.0.md) · [Machine state](research_state.json) · [Independent internal corrections](updates/review-0.3.0.md)
+
+| Status | Evidence |
+|---|---|
+| Executed | [033](experiments/access.md) current hiring, [034](experiments/atlas.md) observed transitions and [035–036](experiments/ownership.md) control, startup survival and exits |
+| Executed | [037–041](experiments/validation.md) scope judgements, later energy test, cash stress, buyer chains and ownership checks |
+| Reproduced | Public v0.2.0 clone, 59 tests and eight R scripts. All 40 historical release inputs remain unchanged. |
+| Internally checked | 76 tests, 12 base R scripts, 62 frozen inputs and 196 populated source or extract digests. The later energy refit requires an authorised copy of the matching workbook. |
+| Published evidence set | 60 report editions, 308 source records, 191 claims, 112 tables and 33 figures. The 105 dated ads overlap 46 original observations. One separate physical operator case. |
+| Unresolved | Five paths have at least 15 current observations. Direct physical commodity and energy coverage is thin. No 5,000-ad claim. Entry requirements remain partial and actual offers absent. |
+| Rejected or withheld | Automatic tender reuse, abandoning salary for a speculative service, claims of validated revenue, occupational salary premiums and guaranteed educational returns |
+| Workflow | Prior manual monitoring succeeded. No scheduled event observed. No continuous operation claimed. |
+
+## Archived discovery release · 0.2.0 · Dataset 2026.12.22-2
 
 22 December 2026 · [Release notes](updates/release-0.2.0.md) · [Machine-readable status](research_state.json)
 

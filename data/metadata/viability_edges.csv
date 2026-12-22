@@ -1,0 +1,14 @@
+chain,depth,from_node,to_node,evidence,source,necessary_condition,substitute_or_bottleneck,irreversible_exposure,feedback,transferable_skill
+Compute,1,Enterprise adoption,Local compute load,Indirect,IIMDA,Workloads run locally,Efficient models or foreign cloud,None for public research,Inspect reported usage,Capacity modelling
+Compute,2,Local compute load,Additional facility,Planned,V-GREEN,Capacity allocated and financed,Spare space or permit denial,Construction capital,Commissioning evidence,Project assessment
+Compute,3,Additional facility,Grid reinforcement,Planned,IEMA,Peak load exceeds local headroom,Efficiency and storage,Connection and grid cost,Actual energisation,Power balance
+Compute,4,Grid reinforcement,Installed equipment,Indirect,IEMA,Funded procurement becomes commissioned plant,Deferral or imported package,Equipment and installation,Accepted commissioning record,Asset registers
+Compute,5,Installed equipment,Local maintenance contract,Adjacent,O-awards,Site requires continuing service,OEM warranty and owner team,Accreditation tools and shifts,Service orders,Fault triage
+Compute,6,Local maintenance contract,Independent diagnostic revenue,Missing,O-awards,Separable budget and safe access,Incumbent bundle and liability,Insurance and selling time,Repeat paid scope,Exception reporting
+Procurement,1,Inventory risk,Observed urgent freight cost,Observed,V-AGO,Standard transport becomes infeasible,Emergency orders could be deliberate,Already incurred in one case,Four freight records,Cost reconciliation
+Procurement,2,Observed urgent freight cost,Reordering intervention,Missing,V-AGO,Warning changes order timing,Minimum order and shelf life,Analyst hours,Approved historical replay,Stock control
+Procurement,3,Reordering intervention,External service budget,Adjacent,O-awards,Independent supplier beats ERP,Warehouse provider bundles service,Integration and onboarding,Proof of approved budget,Requirements testing
+Procurement,4,External service budget,Transferable contract,Missing,OWN-CSE,Assignable agreement and renewals,Customer tied to seller,Sales effort and receivables,Independent operator test,Account economics
+Assurance,1,More generated output,Material mistakes,Indirect,V-AIP,Errors have a cost,Developer controls,Limited public test,Blind error sample,Evaluation
+Assurance,2,Material mistakes,External testing,Planned,V-AIP,Buyer prefers a separate verifier,Vendor benchmark or free tools,Professional accountability,Separate purchase order,Audit trail
+Assurance,3,External testing,Recurring margin,Missing,V-AIP,Regression testing repeated profitably,Replicable prompts and internal hires,Liability and client acquisition,Second order with delegation,Test design

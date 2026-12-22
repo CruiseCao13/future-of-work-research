@@ -1,0 +1,5 @@
+business_group,share_pct,mean_business_kusd,median_business_kusd,median_nonbusiness_net_kusd,median_income_kusd,uncertain_pct,source
+Nonemployer,52.2,142.7,0,194,73.5,44.5,V-SCF
+Two to five,25.4,959.4,141,575.9,135.1,37.9,V-SCF
+More than five,22.4,3834.7,400,1250.7,216.9,34.5,V-SCF
+All others,,,,155.7,64.9,33.9,V-SCF

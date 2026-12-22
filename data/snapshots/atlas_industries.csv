@@ -1,0 +1,8 @@
+origin,destination,changed_industry,share_switchers_pct,loss_pct,similar_pct,gain_pct,median_real_change_pct
+Higher,Higher,0,,16.2,21.0,62.8,10.5
+Higher,Higher,1,37.8,18.1,22.0,59.9,9.8
+Lower,Higher,1,21.7,15.9,16.3,67.8,13.4
+Lower,Lower,0,,26.6,19.4,54.0,7.2
+Higher,Lower,1,22.0,22.7,23.2,54.1,6.8
+Lower,Lower,1,16.2,24.9,19.4,55.8,7.8
+Other,Other,1,2.4,,,,

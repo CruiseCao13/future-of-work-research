@@ -19,11 +19,11 @@ def summary():
     markers = pd.read_csv("tables/sg_sensitivity.csv")
     assert markers.loc[markers["sample"] == "ignore footnote markers", "cells"].item() == 99
     reports = sorted(Path("reports").glob("[0-9][0-9]-*.md"))
-    assert [r.name[:2] for r in reports] == [f"{n:02}" for n in range(50)]
+    assert [r.name[:2] for r in reports] == [f"{n:02}" for n in range(60)]
     lines = [
         "# Research reports",
         "",
-        "Release 0.2.0 · 22 December 2026 · [Claim index](../references/claims.csv)",
+        "Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)",
         "",
     ]
     for doc in reports:
@@ -36,9 +36,10 @@ def summary():
     assert len(archive) == 1707 and archive.sg_only.sum() == 1509
     assert archive.currency.eq("SGD").sum() == 51
     decisions = pd.read_csv("data/snapshots/opportunity_tenders.csv")
+    current = pd.read_csv("tables/access_cases.csv")
     state = {
-        "release": "0.2.0",
-        "dataset": "2026.12.22-2",
+        "release": "0.3.0",
+        "dataset": "2026.12.22-3",
         "cutoff": "2026-12-22",
         "repository": "https://github.com/CruiseCao13/future-of-work-research",
         "reports": [r.name for r in reports],
@@ -70,6 +71,25 @@ def summary():
             "illustrative_scenarios": len(pd.read_csv("tables/opportunity_simulation.csv")),
             "pilot_sales": "unobserved",
         },
+        "validation": {
+            "advert_pages": len(current),
+            "poster_labels": current.employer.nunique(),
+            "previous_ids": int(current.previous_cluster.notna().sum()),
+            "target_groups": current.target_group.nunique(),
+            "explicit_invitations": int(current.invitation.sum()),
+            "entry_classes": {
+                str(i): int(current.class_unknown_rights.eq(i).sum()) for i in range(1, 6)
+            },
+            "numeric_salary_pages": int(current.salary_max.notna().sum()),
+            "case_segments": len(pd.read_csv("data/snapshots/atlas_cases.csv")),
+            "evidence_edges": len(pd.read_csv("tables/atlas_network.csv")),
+            "historical_pairs": len(pd.read_csv("tables/viability_pairs.csv")),
+            "energy_records": int(pd.read_csv("data/snapshots/viability_energy_loss.csv").n.sum()),
+            "cash_horizons": len(pd.read_csv("tables/viability_cash.csv")),
+            "buyer_problems": len(pd.read_csv("tables/viability_problems.csv")),
+            "sales_observed": None,
+            "next_experiment": "EXP-042",
+        },
         "legacy_jobs": {
             "ads": n_ads,
             "employers": ads.employer.nunique(),
@@ -94,7 +114,7 @@ def summary():
             "external_peer_review": "none",
         },
         "resume": "NEXT_STEPS.md",
-        "version_control": "See updates/release-0.2.0.md for the analytical revision and the published release tag for the full package.",
+        "version_control": "See updates/release-0.3.0.md for the analytical revision and the published release tag for the full package.",
     }
     Path("research_state.json").write_text(json.dumps(state, indent=2) + "\n")
     print(

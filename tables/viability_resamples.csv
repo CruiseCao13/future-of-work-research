@@ -1,0 +1,7 @@
+rule,metric,defined,p025,p975
+three_words,precision,4000,0.104757,0.238885
+three_words,recall,4000,1.000000,1.000000
+similarity,precision,4000,0.250000,0.666667
+similarity,recall,4000,0.525671,0.911336
+no_warning,precision,4000,0.213929,0.785714
+no_warning,recall,4000,0.160245,0.635549

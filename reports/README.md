@@ -1,6 +1,6 @@
 # Research reports
 
-Release 0.2.0 · 22 December 2026 · [Claim index](../references/claims.csv)
+Release 0.3.0 · 22 December 2026 · [Claim index](../references/claims.csv)
 
 - [00 · Where does employment growth translate into opportunity?](00-executive-summary.md)
 - [01 · Did the labour market regain its pre-pandemic footing?](01-global-macroeconomics.md)
@@ -52,3 +52,13 @@ Release 0.2.0 · 22 December 2026 · [Claim index](../references/claims.csv)
 - [47 · Five routes to test while keeping an income](47-actionable-pathways.md)
 - [48 · Independent critique and falsification](48-independent-critique.md)
 - [49 · What would change the opportunity set?](49-remaining-unknowns.md)
+- [50 · Which Singapore openings survive an entry screen?](50-current-access.md)
+- [51 · Which transitions actually happened?](51-transition-atlas.md)
+- [52 · When does a profitable contract create an asset?](52-value-capture.md)
+- [53 · From paid work to a business that can run without its founder](53-small-business.md)
+- [54 · A useful precedent can be a dangerous template](54-tender-validation.md)
+- [55 · The meter is hard to beat](55-energy-validation.md)
+- [56 · Can a worker finance a transition that eventually pays?](56-capital-and-time.md)
+- [57 · When does a job create an asset?](57-ownership-tests.md)
+- [58 · A costly exception is only the first link](58-buyer-and-dependency-tests.md)
+- [59 · What to do before buying a qualification or leaving a job](59-validation-decisions.md)

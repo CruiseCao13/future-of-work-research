@@ -1,5 +1,13 @@
 # Research backlog
 
+## Phase III decisions still at risk
+
+1. Measure incremental **eligible** leads per search hour on new employers, including SMEs, physical commodity operations and power markets. Keep expired and undated pages and linked duplicates separate. Test whether nine invitations translate into feasible access.
+2. Find linked offer and retention outcomes, including rejected applicants. Reconcile the MOM Chart 43 population before comparing productivity transitions. Require cash recovery under the actual payment calendar.
+3. Test if a second operator can deliver and acquire a repeat order at positive residual. No contact or paid work is authorised. Seek public disclosure of customer loss, owner absence and failed delegation.
+4. Seek prospective procurement specifications with full-scope review and measured human time. Validate building flags against occupancy and actions. Archive growth alone cannot answer either question.
+5. Preserve both historical frames. Extend toward 5,000 advertisements only where new employer coverage or a real date contrast adds information.
+
 ## Phase II decision priorities
 
 1. Recover an approved complete employer snapshot and add local SMEs, equipment providers and public operators. Track dates, failures, recruitment intermediaries and attrition. Never attach a later file tail to the interrupted Workable vintage.

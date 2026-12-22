@@ -1,5 +1,2195 @@
 [
   {
+    "id": "AC-PSA-493772",
+    "title": "PSA Singapore job 493772",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493772/deputy-manager-manager-senior-manager-qs-me",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493828",
+    "title": "PSA Singapore job 493828",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493828/container-equipment-specialist-quay-crane-joining-bonus-of-2000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493826",
+    "title": "PSA Singapore job 493826",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493826/quality-assurance-and-quality-control-assistant-manager-manager",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493824",
+    "title": "PSA Singapore job 493824",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493824/civil-engineer-integrated-facilities-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493823",
+    "title": "PSA Singapore job 493823",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493823/assistant-port-ecosystem-executive-warehouse-operation",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493822",
+    "title": "PSA Singapore job 493822",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493822/engineer-smart-system-solutions-smart-engineering",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493825",
+    "title": "PSA Singapore job 493825",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493825/transport-logistics-specialist",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493821",
+    "title": "PSA Singapore job 493821",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493821/temporary-billing-operations-administrative-assistant-6month-contract",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HG-dvtrading",
+    "title": "dvtrading public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "DV Trading"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/dvtrading/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HG-drweng",
+    "title": "drweng public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "DRW"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/drweng/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HG-baringa",
+    "title": "baringa public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Greenhouse"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/baringa/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HG-xtxmarketstechnologies",
+    "title": "xtxmarketstechnologies public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "XTX Markets"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/xtxmarketstechnologies/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HG-picoquantitativetrading",
+    "title": "picoquantitativetrading public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Greenhouse"
+      }
+    ],
+    "URL": "https://boards-api.greenhouse.io/v1/boards/picoquantitativetrading/jobs?content=true",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-HL-kpler",
+    "title": "kpler public vacancies recheck",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Kpler"
+      }
+    ],
+    "URL": "https://api.lever.co/v0/postings/kpler?mode=json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493672",
+    "title": "PSA Singapore job 493672",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493672/principal-electrical-engineer",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493557",
+    "title": "PSA Singapore job 493557",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493557/asst-port-exec-trucking-warehouse-ops-joining-bonus-of-5000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493657",
+    "title": "PSA Singapore job 493657",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493657/senior-civil-engineer-planning-design",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493611",
+    "title": "PSA Singapore job 493611",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493611/lashing-specialist-joining-bonus-of-8000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493596",
+    "title": "PSA Singapore job 493596",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493596/container-handling-specialist-prime-mover-driver-joining-bonus-of-2000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-492849",
+    "title": "PSA Singapore job 492849",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/492849/operations-executive",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493540",
+    "title": "PSA Singapore job 493540",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493540/lead-highvoltage-engineer",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493086",
+    "title": "PSA Singapore job 493086",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493086/service-engineer-equipment-engineering",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493748",
+    "title": "PSA Singapore job 493748",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493748/operations-assistant-port-ecosystem-warehouse-admin",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493814",
+    "title": "PSA Singapore job 493814",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493814/service-engineer-quality-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493783",
+    "title": "PSA Singapore job 493783",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493783/port-ecosystem-assistant-container-freight-station-warehouse-assistant",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493803",
+    "title": "PSA Singapore job 493803",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493803/operations-supervisor-automobile-terminal",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493809",
+    "title": "PSA Singapore job 493809",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493809/senior-mechanical-engineer-me-services",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493597",
+    "title": "PSA Singapore job 493597",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493597/container-equipment-specialist-yard-crane-joining-bonus-of-2000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493565",
+    "title": "PSA Singapore job 493565",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493565/deputy-manager-manager-port-ecosystem-commercial",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493739",
+    "title": "PSA Singapore job 493739",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493739/operations-supervisor-gate-operations",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493785",
+    "title": "PSA Singapore job 493785",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493785/procurement-assistant-assistant-procurement-executive",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493797",
+    "title": "PSA Singapore job 493797",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493797/senior-procurement-executiveassistant-manager-technology-procurement",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493791",
+    "title": "PSA Singapore job 493791",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493791/service-engineer-scada",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493788",
+    "title": "PSA Singapore job 493788",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493788/seniorexecutive-electrical-engineer-power-infrastructure",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-492992",
+    "title": "PSA Singapore job 492992",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/492992/technical-specialist-assistant-service-engineer-electrical-network-joining-bonus-of-6000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493573",
+    "title": "PSA Singapore job 493573",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493573/technical-specialist-assistant-service-engineer-equipment-engineeringservice-recovery-joining-bonus-of-6000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-492921",
+    "title": "PSA Singapore job 492921",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/492921/technical-specialist-assistant-service-engineer-equipment-engineering-joining-bonus-of-6000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493405",
+    "title": "PSA Singapore job 493405",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493405/inventory-planner",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493779",
+    "title": "PSA Singapore job 493779",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493779/civil-engineering-manager",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493750",
+    "title": "PSA Singapore job 493750",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493750/engineer-autonomous-vehicles-robotics",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493751",
+    "title": "PSA Singapore job 493751",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493751/engineer-fleet-management-system-integration",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493746",
+    "title": "PSA Singapore job 493746",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493746/executive-service-engineer-me-services",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493737",
+    "title": "PSA Singapore job 493737",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493737/port-ecosystem-assistant-warehouse-assistant",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-492843",
+    "title": "PSA Singapore job 492843",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/492843/trainee-lashing-supervisor-joining-bonus-of-8000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493733",
+    "title": "PSA Singapore job 493733",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493733/operations-supervisor-yard-planning",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493098",
+    "title": "PSA Singapore job 493098",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493098/inventory-management-assistant",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-492908",
+    "title": "PSA Singapore job 492908",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/492908/service-engineer-integrated-facilities-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493242",
+    "title": "PSA Singapore job 493242",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493242/service-engineer-infrastructure-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493422",
+    "title": "PSA Singapore job 493422",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493422/senior-service-engineer-construction-project-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493705",
+    "title": "PSA Singapore job 493705",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493705/senior-electrical-engineer-electrical-engineer-me-services",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493685",
+    "title": "PSA Singapore job 493685",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493685/assistant-executive-executive-lcl-planning-joining-bonus-of-5000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PSA-493678",
+    "title": "PSA Singapore job 493678",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PSA Singapore"
+      }
+    ],
+    "URL": "https://careers.pageuppeople.com/710/cw/en/job/493678/asst-port-exec-customer-service-joining-bonus-of-5000-for-singaporeans-and-prs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14829",
+    "title": "PacificLight job 14829",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14829",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14828",
+    "title": "PacificLight job 14828",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14828",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14827",
+    "title": "PacificLight job 14827",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14827",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14740",
+    "title": "PacificLight job 14740",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14740",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14739",
+    "title": "PacificLight job 14739",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14739",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14538",
+    "title": "PacificLight job 14538",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14538",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-12039",
+    "title": "PacificLight job 12039",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/12039",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL-14870",
+    "title": "PacificLight job 14870",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/our-team/job-details/14870",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-PL",
+    "title": "Job listing",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "PacificLight"
+      }
+    ],
+    "URL": "https://pacificlight.com.sg/careers/join-us",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-SE",
+    "title": "Power and gas role eligibility",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Senoko Energy"
+      }
+    ],
+    "URL": "https://www.senokoenergy.com/join-senoko/career-opportunities/trader---trading-n-portfolio-management",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AC-XM",
+    "title": "Singapore opening 1453288500",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "ExxonMobil"
+      }
+    ],
+    "URL": "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Operator-98633/1453288500/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-STATUS",
+    "title": "Employed residents who changed employment status",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0909-written-answer-to-pq-on-employed-residents-who-changed-employment-status",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-SELF",
+    "title": "Retrenched workers transitioning to self-employment",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1104-written-answer-to-pq-on-retrenched-workers-transitioning-to-self-employment",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-RESET",
+    "title": "PMET re-employment outcomes",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1007-written-answer-to-pq-on-pmet-re-employment-outcomes",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-DEF",
+    "title": "Re-entry into employment",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://stats.mom.gov.sg/statistics/re-entry-into-employment/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-24",
+    "title": "Labour Force in Singapore 2024",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2024/mrsd_2024Labourforce_survey_findings.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-25",
+    "title": "Labour Force in Singapore 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2025/mrsd_2025LabourForce_survey_findings.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-26",
+    "title": "Labour Force in Singapore Advance Release 2026",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-UK",
+    "title": "Going solo: How starting solo self-employment affects incomes and well-being",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Institute for Fiscal Studies (Cribb and Xu)"
+      }
+    ],
+    "URL": "https://www.econstor.eu/bitstream/10419/223299/1/1725962845.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1920/wp.ifs.2020.2320"
+  },
+  {
+    "id": "AT-US",
+    "title": "Worker Displacement: 2023–2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Bureau of Labor Statistics"
+      }
+    ],
+    "URL": "https://www.bls.gov/news.release/archives/disp_08272026.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-AU",
+    "title": "Data on Occupation Mobility: Unpacking Worker Movements",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Jobs and Skills Australia"
+      }
+    ],
+    "URL": "https://www.jobsandskills.gov.au/download/19478/data-occupation-mobility-unpacking-workers-movements/2223/data-occupation-mobility-unpacking-workers-movements/pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-MED",
+    "title": "Jobs Situation Report 25th Edition",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/press-releases/2021/0924-jobs-situation-report-25th-edition",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          9,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-EQP",
+    "title": "Jobs in Singapore: How I became a team leader at one of the world’s largest semiconductor equipment manufacturers",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/en/business-insights/insights/jobs-in-singapore-how-i-became-a-team-leader-at-one-of-the-worlds-largest-semiconductor-equipment-manufacturers.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-SCM",
+    "title": "Supply chain management offers good career prospects",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Economic Development Board"
+      }
+    ],
+    "URL": "https://www.edb.gov.sg/en/business-insights/insights/dont-let-stereotypes-hold-you-back-supply-chain-management-offers-good-career-prospects.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-TECH",
+    "title": "Three Singaporeans who made a mid-career switch into tech",
+    "type": "report",
+    "author": [
+      {
+        "literal": "The Straits Times"
+      }
+    ],
+    "URL": "https://www.straitstimes.com/singapore/jobs/mid-career-switch-tech-ai-roles-edb",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-ADMIN",
+    "title": "Stories: Junior data engineering programme",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Generation Singapore"
+      }
+    ],
+    "URL": "https://singapore.generation.org/voices/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-LOG",
+    "title": "Jobs Situation Report 11th Edition",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/newsroom/press-releases/2020/1026-jobs-situation-report-11th-edition-27-october-2020",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-BAR",
+    "title": "COVID-19: Switching careers a challenge for some job seekers despite opportunities",
+    "type": "report",
+    "author": [
+      {
+        "literal": "CNA"
+      }
+    ],
+    "URL": "https://www.channelnewsasia.com/singapore/covid-19-jobs-unemployment-career-switch-challenges-728686",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-CNA",
+    "title": "The long road back after retrenchment for workers in their 50s",
+    "type": "report",
+    "author": [
+      {
+        "literal": "CNA"
+      }
+    ],
+    "URL": "https://www.channelnewsasia.com/singapore/retrenched-workers-50s-older-work-find-jobs-6477801",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AT-GATE",
+    "title": "CCP for Supply Chain and Logistics Professionals (PnT) (Invite-only) – SLA",
+    "type": "report",
+    "author": [
+      {
+        "literal": "MyCareersFuture"
+      }
+    ],
+    "URL": "https://conversion.mycareersfuture.gov.sg/Portal/ProgramDetails.aspx?ProgID=P00003675",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          28
+        ]
+      ]
+    }
+  },
+  {
     "id": "C-BLS",
     "title": "Table 1.2 Occupational projections and worker characteristics",
     "type": "report",
@@ -4285,6 +6475,290 @@
     }
   },
   {
+    "id": "OWN-CSE",
+    "title": "Annual report 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "CSE Global Limited"
+      }
+    ],
+    "URL": "https://links.sgx.com/FileOpen/CSE_FY2025%20Annual%20Report.ashx?App=Announcement&FileID=882939",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-CA",
+    "title": "The Entry into and Exit out of Self-employment and Business Ownership in Canada",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Statistics Canada"
+      }
+    ],
+    "URL": "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2018407-eng.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-CSP",
+    "title": "Startup Dynamics: Transitioning from Nonemployer Firms to Employer Firms, Survival, and Job Creation",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Census Bureau Center for Economic Studies"
+      }
+    ],
+    "URL": "https://www2.census.gov/ces/wp/2025/CES-WP-25-26.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-EXIT",
+    "title": "Capitalists in the Twenty-First Century",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Quarterly Journal of Economics"
+      }
+    ],
+    "URL": "https://ericzwick.com/capitalists/capitalists.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1093/qje/qjz020"
+  },
+  {
+    "id": "OWN-JTC",
+    "title": "Innovation fuelled by curiosity",
+    "type": "report",
+    "author": [
+      {
+        "literal": "JTC Corporation"
+      }
+    ],
+    "URL": "https://www.jtc.gov.sg/about-jtc/news-and-stories/feature-stories/innovation-fuelled-by-curiosity",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-GB",
+    "title": "Goldbell Group",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Enterprise Singapore"
+      }
+    ],
+    "URL": "https://www.enterprisesg.gov.sg/resources/inspiring-stories/goldbell-group",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          2,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-UK2014",
+    "title": "Business demography, UK, 2019",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Office for National Statistics"
+      }
+    ],
+    "URL": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v11/businessdemographyexceltables2019.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-UK2019",
+    "title": "Business demography, UK, 2024",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Office for National Statistics"
+      }
+    ],
+    "URL": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v19/businessdemographyexceltables2024.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-UK2020",
+    "title": "Business demography, UK, 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Office for National Statistics"
+      }
+    ],
+    "URL": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/businessdemographyexceltables2025.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-ONS",
+    "title": "Business demography, UK, revision history and notices",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Office for National Statistics"
+      }
+    ],
+    "URL": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "OWN-IPOS",
+    "title": "Ownership and Commercialisation",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Intellectual Property Office of Singapore"
+      }
+    ],
+    "URL": "https://www.ipos.gov.sg/about-ip/copyright/ownership-and-commercialisation/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          8
+        ]
+      ]
+    }
+  },
+  {
     "id": "S-vacancies",
     "title": "Number of Job Vacancy by Industry and Occupation - Quarterly",
     "type": "dataset",
@@ -4630,6 +7104,204 @@
       }
     ],
     "URL": "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-BCA",
+    "title": "Building Energy Benchmarking Report and Building Energy Performance Data",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Building and Construction Authority"
+      }
+    ],
+    "URL": "https://go.gov.sg/bca-bebr-data",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-DEF",
+    "title": "Building Energy Benchmarking Report",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Building and Construction Authority"
+      }
+    ],
+    "URL": "https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/building-energy-benchmarking-report/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-TEMP",
+    "title": "Surface Air Temperature - Monthly Mean",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Environment Agency"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_755290a24afe70c8f9e8bcbf9f251573/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-HOTEL",
+    "title": "Hotel Statistics Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics and Singapore Tourism Board"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_a728577abbe4ff3f3409b9129be28a53/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-SCF",
+    "title": "Changes in US Family Finances from 2019 to 2022",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Federal Reserve Board"
+      }
+    ],
+    "URL": "https://www.federalreserve.gov/publications/october-2023-changes-in-us-family-finances-from-2019-to-2022.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-DBS",
+    "title": "DBS Annual Report 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "DBS Group Holdings"
+      }
+    ],
+    "URL": "https://links.sgx.com/FileOpen/DBS%20Annual%20Report%202025.ashx?App=Announcement&FileID=877753",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-AGO",
+    "title": "Report of the Auditor-General FY2024/25",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Auditor-General's Office"
+      }
+    ],
+    "URL": "https://www.ago.gov.sg/files/ARs/ar_fy2024_25.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-AIP",
+    "title": "Annex A - Global AI Assurance Pilot",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Infocomm Media Development Authority and AI Verify Foundation"
+      }
+    ],
+    "URL": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2025/02/singapore-ai-safety-initiatives-global-ai-summit-france/annex-a-global-ai-assurance-pilot.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V-GREEN",
+    "title": "Practical Green Software Guide for Enterprises",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Infocomm Media Development Authority"
+      }
+    ],
+    "URL": "https://www.imda.gov.sg/-/media/imda/files/infocomm-media-landscape/emerging-technologies-and-research/green-computing/imda-practical-green-software-guide-for-enterprises.pdf",
     "accessed": {
       "date-parts": [
         [

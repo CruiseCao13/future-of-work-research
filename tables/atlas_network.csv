@@ -1,0 +1,70 @@
+source_id,market,period,origin,destination,evidence,numerator,denominator,share_pct,precision,population,bridge,status
+AT-LOG,SG,2020,Aviation ground services,Seconded logistics assistants,group,21,,,,One receiving firm,,reported
+AT-MED,SG,2021,Trainees and attachments,Full-time conversion,group,8,18,44.4444,calculated,One manufacturing employer at report date,,reported
+AT-SELF,SG,2023-25,Retrenched residents,Self-employment within six months,cohort,,,3,approximate,Retrenched residents,,reported
+AT-SELF,SG,2023-25,Early self-employment,Full-time employment by month twelve,cohort,,,10,approximate,Residents entering self-employment within six months of retrenchment,,reported
+AT-RESET,SG,2023-25,Re-employed displaced PMETs,New industry,cohort,,,67.4,rounded,Re-employed retrenched resident PMETs,,reported
+AT-RESET,SG,2023-25,New industry,Lower pay,cohort,,,60.2,rounded,Re-employed retrenched resident PMETs who switched industry,,reported
+S-release,SG,2026 Q3,Retrenched 2026 Q1,Recorded employment at six months,cohort,,,58.1,rounded,Covered retrenched residents,,reported
+S-release,SG,2026 Q3,Retrenched 2025 Q3,Recorded employment at twelve months,cohort,,,73.5,rounded,Covered retrenched residents,,reported
+AT-UK,GB,2009-19,Solo self-employment entrant,Mainly self-employed at wave +3,panel,,,62,approximate,UKHLS tracked entrants,,reported
+AT-UK,GB,2009-19,Employer entrant,Mainly self-employed at wave +3,panel,,,62,approximate,UKHLS tracked entrants,,reported
+AT-AU,AU,2020-21,Storeperson,Warehouse administrator,ranked flow,,,,,Reported high volume sideways flows,,reported
+AT-AU,AU,2020-21,Project or programme administrator,Office manager,ranked flow,,,,,Reported high volume sideways flows,,reported
+AT-AU,AU,2020-21,General clerk,Office manager,ranked flow,,,,,Reported high volume upward flows,,reported
+AT-24,SG,2024,Higher productivity group,Higher productivity group,survey,,,37.8,rounded,Industry switchers among full-time resident employees aged 25-64,,reported
+AT-24,SG,2024,Lower productivity group,Higher productivity group,survey,,,21.7,rounded,Industry switchers among full-time resident employees aged 25-64,,reported
+AT-24,SG,2024,Higher productivity group,Lower productivity group,survey,,,22.0,rounded,Industry switchers among full-time resident employees aged 25-64,,reported
+AT-24,SG,2024,Lower productivity group,Lower productivity group,survey,,,16.2,rounded,Industry switchers among full-time resident employees aged 25-64,,reported
+AT-US,US,2023-25 to January 2026,Management business and financial operations,Employed,survey,,,65.4,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Management business and financial operations,Unemployed,survey,,,20.9,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Management business and financial operations,Outside labour force,survey,,,13.7,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Professional and related,Employed,survey,,,65.1,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Professional and related,Unemployed,survey,,,20.4,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Professional and related,Outside labour force,survey,,,14.5,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Service,Employed,survey,,,65.2,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Service,Unemployed,survey,,,14.0,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Service,Outside labour force,survey,,,20.8,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Sales and related,Employed,survey,,,77.3,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Sales and related,Unemployed,survey,,,9.0,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Sales and related,Outside labour force,survey,,,13.7,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Office and administrative support,Employed,survey,,,63.9,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Office and administrative support,Unemployed,survey,,,29.5,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Office and administrative support,Outside labour force,survey,,,6.7,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Construction and extraction,Employed,survey,,,59.6,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Construction and extraction,Unemployed,survey,,,27.1,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Construction and extraction,Outside labour force,survey,,,13.3,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Installation maintenance and repair,Employed,survey,,,78.5,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Installation maintenance and repair,Outside labour force,survey,,,21.5,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Production,Employed,survey,,,65.2,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Production,Unemployed,survey,,,13.0,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Production,Outside labour force,survey,,,21.9,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Transport and material moving,Employed,survey,,,65.4,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Transport and material moving,Unemployed,survey,,,12.7,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-US,US,2023-25 to January 2026,Transport and material moving,Outside labour force,survey,,,22.0,rounded,Displaced workers aged 20+ with at least three years in prior job by origin,,reported
+AT-MED,SG,By cutoff,Engineering support,Preventive maintenance,account,,,,,Selected published account,,observed
+AT-EQP,SG,By cutoff,Part-time technician,Operations management,account,,,,,Selected published account,Full-time manufacturing work,observed
+AT-TECH,SG,By cutoff,Rail engineering,Data analysis,account,,,,,Selected published account,Two internships,observed
+AT-TECH,SG,By cutoff,Data analysis,AI implementation management,account,,,,,Selected published account,Full-time studies,observed
+AT-TECH,SG,By cutoff,Performing arts management,Software development,account,,,,,Selected published account,Place-and-train,observed
+AT-TECH,SG,By cutoff,Clinical practice,Technical account management,account,,,,,Selected published account,Internship,observed
+AT-TECH,SG,By cutoff,Technical account management,AI adoption training,account,,,,,Selected published account,,observed
+AT-SCM,SG,By cutoff,Equipment engineering,Category management,account,,,,,Selected published account,Sourcing and programme tasks,observed
+AT-SCM,SG,By cutoff,Project and procurement engineering,Regional logistics management,account,,,,,Selected published account,Logistics officer,observed
+AT-SCM,SG,By cutoff,Tour guiding,Master data management,account,,,,,Selected published account,Operations executive,observed
+AT-ADMIN,SG,By cutoff,Administration,Business analysis,account,,,,,Selected published account,Apprenticeship,observed
+AT-LOG,SG,By cutoff,Passenger transport,Warehouse operations,account,,,,,Selected published account,,observed
+AT-CNA,SG,By cutoff,Merchandising,Manufacturing business and data analysis,account,,,,,Selected published account,,observed
+AT-CNA,SG,By cutoff,Logistics supervision,Logistics work,account,,,,,Selected published account,Creative production management,returned
+AT-CNA,SG,By cutoff,Corporate management,Automation consultancy,account,,,,,Selected published account,Temporary driving,unpaid_at_interview
+AT-BAR,SG,By cutoff,Business development,Temporary screening work,account,,,,,Selected published account,,interim
+AT-STATUS,SG,2021,Employee,Own-account worker or employer,survey,12500,,0.6,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2021,Own-account worker or employer,Employee,survey,6400,,0.3,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2022,Employee,Own-account worker or employer,survey,12000,,0.5,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2022,Own-account worker or employer,Employee,survey,8100,,0.4,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2023,Employee,Own-account worker or employer,survey,9700,,0.4,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2023,Own-account worker or employer,Employee,survey,4200,,0.2,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2024,Employee,Own-account worker or employer,survey,9600,,0.4,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2024,Own-account worker or employer,Employee,survey,4500,,0.2,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2025,Employee,Own-account worker or employer,survey,9900,,0.4,rounded,All employed residents excluding full-time National Servicemen,,reported
+AT-STATUS,SG,2025,Own-account worker or employer,Employee,survey,3900,,0.2,rounded,All employed residents excluding full-time National Servicemen,,reported

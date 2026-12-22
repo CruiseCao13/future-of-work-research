@@ -1,0 +1,13 @@
+claim_id,report,claim,source_ids,locator,calculation
+AT01,51,Employee to own-account or employer flows declined between 2021 and 2025,AT-STATUS,Tables 1–3 and notes,atlas_status.csv and tables/atlas_contrasts.csv. Change in annual aggregate counts
+AT02,51,Post-displacement self-employment can coincide with a sharp pay decline and a return to employment,AT-SELF,Answer of 4 November 2026,Reported approximate median decline and nested outcomes in atlas_links.csv
+AT03,51,About 40.6% of re-employed retrenched resident PMETs both changed industry and earned less,AT-RESET,Answer paragraphs 1–3,0.674 times 0.602 in tables/atlas_contrasts.csv
+AT04,51,Quarterly re-entry rates concern different cohorts,S-release;AT-DEF,Paragraph 3 and definition of quarterly rates,atlas_links.csv comparison only
+AT05,51,Real gains and losses coexist among industry changers,AT-24,Box article charts A2 and A5 and footnote 42,atlas_industries.csv and tables/atlas_contrasts.csv. Compare destination groups within origin
+AT06,51,The income threshold changes across publications and occupational shares require a denominator audit,AT-25;AT-26,Charts 41–43 and advance release paragraph 6 footnote 5,atlas_movers.csv and atlas_pmet_profile.csv feed tables/atlas_bounds.csv and tables/atlas_coverage.csv
+AT07,51,Accounts show several routes into supply chain and data operations,AT-SCM;AT-LOG;AT-ADMIN;AT-GATE,EDB interview sections on sourcing and master data. MOM paragraphs 5 and 13–14. Generation directory Jr Data Engineering administration profile. P00003675 eligibility,Selected routes in atlas_cases.csv and atlas_links.csv
+AT08,51,Factory and technology careers include work-first and interrupted routes,AT-EQP;AT-MED;AT-TECH,EDB question 2. MOM paragraphs 9 and 10. Three sponsored profiles,atlas_cases.csv and atlas_network.csv. Eight conversions divided by 15 plus three trainees
+AT09,51,Incomplete transitions and pay reductions occur even after training and relevant work,AT-CNA;AT-BAR,Opening profiles and career conversion section in 2026. Opening and manufacturing accounts in 2020,atlas_cases.csv. Qualitative counterexamples
+AT10,51,Non-employment remains visible in displacement data by occupation,AT-US,Table 5 and notes 1–2,atlas_displacement.csv. Preserve dashes as unavailable
+AT11,51,Transitions from stores and clerical work are visible in linked occupation records,AT-AU,Figures 4 and 5 and adjacent discussion,atlas_links.csv. Directional evidence only
+AT12,51,Solo work and employer status need distinct interpretation,AT-UK;AT-25,Table 1 and Figure 6 discussion in IFS W20/23. MOM paragraphs 2.34–2.36,Reported survey shares and counts in separate populations

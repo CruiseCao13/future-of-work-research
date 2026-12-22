@@ -1,0 +1,16 @@
+claim_id,report,claim,source_ids,locator,calculation
+V01,54,Threshold loses close matches and admits changes,O-awards,FY2025 target decisions excluding prior review,EXP-037 tables/viability_pairs.csv and tables/viability_performance.csv
+V02,54,Independent readings agree on 66 of 72 pairs,O-awards,72 pairs from earlier years at the same buyer,Trace of tables/viability_agreement.csv
+V03,55,Last value beats two comparators in four uses,V-BCA;V-DEF,Dataset columns D E G I K Q and S,EXP-038 tables/viability_energy_errors.csv and raw workbook check
+V04,55,Persistence is sensitive to duration and peer grouping,V-BCA,Commercial complete cases 2022–25,tables/viability_energy.csv
+V05,55,Occupancy and temperature differ across years,V-HOTEL;V-TEMP,Average occupancy and 48 monthly temperatures 2022–25,data/snapshots/viability_energy_context.csv
+V06,56,Financial feasibility can fail before eventual recovery,MOB-NUS;MOB-LOCAL;MOB-INTL,Statistics part-time candidature and regular fees,EXP-039 tables/viability_cash.csv and tables/viability_hurdles.csv
+V07,56,Regret changes with assumed increments,MOB-LOCAL;O-MOM;AT-SELF,Hypothetical shocks plus actual restriction and displaced-worker context,tables/viability_switch.csv and tables/viability_regret.csv
+V08,57,Matching equity can vest or lapse,V-DBS,Group financial statements Note 38.2,Reconcile opening balance and flows in data/snapshots/viability_equity.csv
+V09,57,Median nonemployer equity is zero in 2022,V-SCF,Box 4 Table A and footnote 3,Compare mean and median in data/snapshots/viability_scf.csv
+V10,57,Replacing owner labour can exhaust operating cash,S-wages,Illustrative alternatives to occupational wage prices in EXP-036,tables/viability_owner.csv uses hypothetical rates only
+V11,58,Inventory trigger and payment controls failed in specific orders,V-AGO,Part II paragraphs 27–36 and 39–42,302600 divided by four affected orders and 2930000 of orders
+V12,58,Thirteen adjacent purchase IDs resolve to awards,O-awards;V-AGO;V-AIP,Procurement decisions merged by tender ID,tables/viability_problems.csv
+V13,58,No complete chain from adoption to accessible recurring revenue,V-GREEN;IIMDA;IEMA;O-awards;V-AIP;V-AGO;OWN-CSE,Capacity plans and observed awards and pilot definitions,Inspect every link in data/metadata/viability_edges.csv
+V14,59,Potential routes have different evidence for job and customer access,AT-STATUS;AT-SELF;AT-EQP;V-AGO;V-DBS;V-SCF;AC-PSA-493405;O-MOM,Work status tables and audited cases and cited job IDs,Compare reports 50 to 58 and thresholds in data/metadata/viability_decisions.csv
+V15,51,Job mover profile contrast does not support simple extrapolation from 2024,AT-24;AT-25,2024 Chart A5 and 2025 Chart 43,Lower origin cross-products in tables/viability_reversal.csv

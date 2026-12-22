@@ -4,6 +4,88 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 
 [Source details](sources.csv) · [Claim locators](claims.csv) · [CSL-JSON](bibliography.json)
 
+- **AC-PSA-493772** · PSA Singapore. [PSA Singapore job 493772](https://careers.pageuppeople.com/710/cw/en/job/493772/deputy-manager-manager-senior-manager-qs-me). 2026-12-22.
+- **AC-PSA-493828** · PSA Singapore. [PSA Singapore job 493828](https://careers.pageuppeople.com/710/cw/en/job/493828/container-equipment-specialist-quay-crane-joining-bonus-of-2000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493826** · PSA Singapore. [PSA Singapore job 493826](https://careers.pageuppeople.com/710/cw/en/job/493826/quality-assurance-and-quality-control-assistant-manager-manager). 2026-12-22.
+- **AC-PSA-493824** · PSA Singapore. [PSA Singapore job 493824](https://careers.pageuppeople.com/710/cw/en/job/493824/civil-engineer-integrated-facilities-management). 2026-12-22.
+- **AC-PSA-493823** · PSA Singapore. [PSA Singapore job 493823](https://careers.pageuppeople.com/710/cw/en/job/493823/assistant-port-ecosystem-executive-warehouse-operation). 2026-12-22.
+- **AC-PSA-493822** · PSA Singapore. [PSA Singapore job 493822](https://careers.pageuppeople.com/710/cw/en/job/493822/engineer-smart-system-solutions-smart-engineering). 2026-12-22.
+- **AC-PSA-493825** · PSA Singapore. [PSA Singapore job 493825](https://careers.pageuppeople.com/710/cw/en/job/493825/transport-logistics-specialist). 2026-12-22.
+- **AC-PSA-493821** · PSA Singapore. [PSA Singapore job 493821](https://careers.pageuppeople.com/710/cw/en/job/493821/temporary-billing-operations-administrative-assistant-6month-contract). 2026-12-22.
+- **AC-HG-dvtrading** · DV Trading. [dvtrading public vacancies recheck](https://boards-api.greenhouse.io/v1/boards/dvtrading/jobs?content=true). 2026-12-22.
+- **AC-HG-drweng** · DRW. [drweng public vacancies recheck](https://boards-api.greenhouse.io/v1/boards/drweng/jobs?content=true). 2026-12-22.
+- **AC-HG-baringa** · Greenhouse. [baringa public vacancies recheck](https://boards-api.greenhouse.io/v1/boards/baringa/jobs?content=true). 2026-12-22.
+- **AC-HG-xtxmarketstechnologies** · XTX Markets. [xtxmarketstechnologies public vacancies recheck](https://boards-api.greenhouse.io/v1/boards/xtxmarketstechnologies/jobs?content=true). 2026-12-22.
+- **AC-HG-picoquantitativetrading** · Greenhouse. [picoquantitativetrading public vacancies recheck](https://boards-api.greenhouse.io/v1/boards/picoquantitativetrading/jobs?content=true). 2026-12-22.
+- **AC-HL-kpler** · Kpler. [kpler public vacancies recheck](https://api.lever.co/v0/postings/kpler?mode=json). 2026-12-22.
+- **AC-PSA-493672** · PSA Singapore. [PSA Singapore job 493672](https://careers.pageuppeople.com/710/cw/en/job/493672/principal-electrical-engineer). 2026-12-22.
+- **AC-PSA-493557** · PSA Singapore. [PSA Singapore job 493557](https://careers.pageuppeople.com/710/cw/en/job/493557/asst-port-exec-trucking-warehouse-ops-joining-bonus-of-5000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493657** · PSA Singapore. [PSA Singapore job 493657](https://careers.pageuppeople.com/710/cw/en/job/493657/senior-civil-engineer-planning-design). 2026-12-22.
+- **AC-PSA-493611** · PSA Singapore. [PSA Singapore job 493611](https://careers.pageuppeople.com/710/cw/en/job/493611/lashing-specialist-joining-bonus-of-8000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493596** · PSA Singapore. [PSA Singapore job 493596](https://careers.pageuppeople.com/710/cw/en/job/493596/container-handling-specialist-prime-mover-driver-joining-bonus-of-2000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-492849** · PSA Singapore. [PSA Singapore job 492849](https://careers.pageuppeople.com/710/cw/en/job/492849/operations-executive). 2026-12-22.
+- **AC-PSA-493540** · PSA Singapore. [PSA Singapore job 493540](https://careers.pageuppeople.com/710/cw/en/job/493540/lead-highvoltage-engineer). 2026-12-22.
+- **AC-PSA-493086** · PSA Singapore. [PSA Singapore job 493086](https://careers.pageuppeople.com/710/cw/en/job/493086/service-engineer-equipment-engineering). 2026-12-22.
+- **AC-PSA-493748** · PSA Singapore. [PSA Singapore job 493748](https://careers.pageuppeople.com/710/cw/en/job/493748/operations-assistant-port-ecosystem-warehouse-admin). 2026-12-22.
+- **AC-PSA-493814** · PSA Singapore. [PSA Singapore job 493814](https://careers.pageuppeople.com/710/cw/en/job/493814/service-engineer-quality-management). 2026-12-22.
+- **AC-PSA-493783** · PSA Singapore. [PSA Singapore job 493783](https://careers.pageuppeople.com/710/cw/en/job/493783/port-ecosystem-assistant-container-freight-station-warehouse-assistant). 2026-12-22.
+- **AC-PSA-493803** · PSA Singapore. [PSA Singapore job 493803](https://careers.pageuppeople.com/710/cw/en/job/493803/operations-supervisor-automobile-terminal). 2026-12-22.
+- **AC-PSA-493809** · PSA Singapore. [PSA Singapore job 493809](https://careers.pageuppeople.com/710/cw/en/job/493809/senior-mechanical-engineer-me-services). 2026-12-22.
+- **AC-PSA-493597** · PSA Singapore. [PSA Singapore job 493597](https://careers.pageuppeople.com/710/cw/en/job/493597/container-equipment-specialist-yard-crane-joining-bonus-of-2000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493565** · PSA Singapore. [PSA Singapore job 493565](https://careers.pageuppeople.com/710/cw/en/job/493565/deputy-manager-manager-port-ecosystem-commercial). 2026-12-22.
+- **AC-PSA-493739** · PSA Singapore. [PSA Singapore job 493739](https://careers.pageuppeople.com/710/cw/en/job/493739/operations-supervisor-gate-operations). 2026-12-22.
+- **AC-PSA-493785** · PSA Singapore. [PSA Singapore job 493785](https://careers.pageuppeople.com/710/cw/en/job/493785/procurement-assistant-assistant-procurement-executive). 2026-12-22.
+- **AC-PSA-493797** · PSA Singapore. [PSA Singapore job 493797](https://careers.pageuppeople.com/710/cw/en/job/493797/senior-procurement-executiveassistant-manager-technology-procurement). 2026-12-22.
+- **AC-PSA-493791** · PSA Singapore. [PSA Singapore job 493791](https://careers.pageuppeople.com/710/cw/en/job/493791/service-engineer-scada). 2026-12-22.
+- **AC-PSA-493788** · PSA Singapore. [PSA Singapore job 493788](https://careers.pageuppeople.com/710/cw/en/job/493788/seniorexecutive-electrical-engineer-power-infrastructure). 2026-12-22.
+- **AC-PSA-492992** · PSA Singapore. [PSA Singapore job 492992](https://careers.pageuppeople.com/710/cw/en/job/492992/technical-specialist-assistant-service-engineer-electrical-network-joining-bonus-of-6000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493573** · PSA Singapore. [PSA Singapore job 493573](https://careers.pageuppeople.com/710/cw/en/job/493573/technical-specialist-assistant-service-engineer-equipment-engineeringservice-recovery-joining-bonus-of-6000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-492921** · PSA Singapore. [PSA Singapore job 492921](https://careers.pageuppeople.com/710/cw/en/job/492921/technical-specialist-assistant-service-engineer-equipment-engineering-joining-bonus-of-6000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493405** · PSA Singapore. [PSA Singapore job 493405](https://careers.pageuppeople.com/710/cw/en/job/493405/inventory-planner). 2026-12-22.
+- **AC-PSA-493779** · PSA Singapore. [PSA Singapore job 493779](https://careers.pageuppeople.com/710/cw/en/job/493779/civil-engineering-manager). 2026-12-22.
+- **AC-PSA-493750** · PSA Singapore. [PSA Singapore job 493750](https://careers.pageuppeople.com/710/cw/en/job/493750/engineer-autonomous-vehicles-robotics). 2026-12-22.
+- **AC-PSA-493751** · PSA Singapore. [PSA Singapore job 493751](https://careers.pageuppeople.com/710/cw/en/job/493751/engineer-fleet-management-system-integration). 2026-12-22.
+- **AC-PSA-493746** · PSA Singapore. [PSA Singapore job 493746](https://careers.pageuppeople.com/710/cw/en/job/493746/executive-service-engineer-me-services). 2026-12-22.
+- **AC-PSA-493737** · PSA Singapore. [PSA Singapore job 493737](https://careers.pageuppeople.com/710/cw/en/job/493737/port-ecosystem-assistant-warehouse-assistant). 2026-12-22.
+- **AC-PSA-492843** · PSA Singapore. [PSA Singapore job 492843](https://careers.pageuppeople.com/710/cw/en/job/492843/trainee-lashing-supervisor-joining-bonus-of-8000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493733** · PSA Singapore. [PSA Singapore job 493733](https://careers.pageuppeople.com/710/cw/en/job/493733/operations-supervisor-yard-planning). 2026-12-22.
+- **AC-PSA-493098** · PSA Singapore. [PSA Singapore job 493098](https://careers.pageuppeople.com/710/cw/en/job/493098/inventory-management-assistant). 2026-12-22.
+- **AC-PSA-492908** · PSA Singapore. [PSA Singapore job 492908](https://careers.pageuppeople.com/710/cw/en/job/492908/service-engineer-integrated-facilities-management). 2026-12-22.
+- **AC-PSA-493242** · PSA Singapore. [PSA Singapore job 493242](https://careers.pageuppeople.com/710/cw/en/job/493242/service-engineer-infrastructure-management). 2026-12-22.
+- **AC-PSA-493422** · PSA Singapore. [PSA Singapore job 493422](https://careers.pageuppeople.com/710/cw/en/job/493422/senior-service-engineer-construction-project-management). 2026-12-22.
+- **AC-PSA-493705** · PSA Singapore. [PSA Singapore job 493705](https://careers.pageuppeople.com/710/cw/en/job/493705/senior-electrical-engineer-electrical-engineer-me-services). 2026-12-22.
+- **AC-PSA-493685** · PSA Singapore. [PSA Singapore job 493685](https://careers.pageuppeople.com/710/cw/en/job/493685/assistant-executive-executive-lcl-planning-joining-bonus-of-5000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PSA-493678** · PSA Singapore. [PSA Singapore job 493678](https://careers.pageuppeople.com/710/cw/en/job/493678/asst-port-exec-customer-service-joining-bonus-of-5000-for-singaporeans-and-prs). 2026-12-22.
+- **AC-PL-14829** · PacificLight. [PacificLight job 14829](https://pacificlight.com.sg/our-team/job-details/14829). 2026-12-22.
+- **AC-PL-14828** · PacificLight. [PacificLight job 14828](https://pacificlight.com.sg/our-team/job-details/14828). 2026-12-22.
+- **AC-PL-14827** · PacificLight. [PacificLight job 14827](https://pacificlight.com.sg/our-team/job-details/14827). 2026-12-22.
+- **AC-PL-14740** · PacificLight. [PacificLight job 14740](https://pacificlight.com.sg/our-team/job-details/14740). 2026-12-22.
+- **AC-PL-14739** · PacificLight. [PacificLight job 14739](https://pacificlight.com.sg/our-team/job-details/14739). 2026-12-22.
+- **AC-PL-14538** · PacificLight. [PacificLight job 14538](https://pacificlight.com.sg/our-team/job-details/14538). 2026-12-22.
+- **AC-PL-12039** · PacificLight. [PacificLight job 12039](https://pacificlight.com.sg/our-team/job-details/12039). 2026-12-22.
+- **AC-PL-14870** · PacificLight. [PacificLight job 14870](https://pacificlight.com.sg/our-team/job-details/14870). 2026-12-22.
+- **AC-PL** · PacificLight. [Job listing](https://pacificlight.com.sg/careers/join-us). 2026-12-22.
+- **AC-SE** · Senoko Energy. [Power and gas role eligibility](https://www.senokoenergy.com/join-senoko/career-opportunities/trader---trading-n-portfolio-management). 2026-12-22.
+- **AC-XM** · ExxonMobil. [Singapore opening 1453288500](https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Operator-98633/1453288500/). 2026-12-22.
+- **AT-STATUS** · Singapore Ministry of Manpower. [Employed residents who changed employment status](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0909-written-answer-to-pq-on-employed-residents-who-changed-employment-status). 2021–25.
+- **AT-SELF** · Singapore Ministry of Manpower. [Retrenched workers transitioning to self-employment](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1104-written-answer-to-pq-on-retrenched-workers-transitioning-to-self-employment). 2023–25.
+- **AT-RESET** · Singapore Ministry of Manpower. [PMET re-employment outcomes](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1007-written-answer-to-pq-on-pmet-re-employment-outcomes). 2023–25.
+- **AT-DEF** · Singapore Ministry of Manpower. [Re-entry into employment](https://stats.mom.gov.sg/statistics/re-entry-into-employment/). 2026.
+- **AT-24** · Singapore Ministry of Manpower. [Labour Force in Singapore 2024](https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2024/mrsd_2024Labourforce_survey_findings.pdf). 2024.
+- **AT-25** · Singapore Ministry of Manpower. [Labour Force in Singapore 2025](https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2025/mrsd_2025LabourForce_survey_findings.pdf). 2024–25.
+- **AT-26** · Singapore Ministry of Manpower. [Labour Force in Singapore Advance Release 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026). 2026.
+- **AT-UK** · Institute for Fiscal Studies (Cribb and Xu). [Going solo: How starting solo self-employment affects incomes and well-being](https://www.econstor.eu/bitstream/10419/223299/1/1725962845.pdf). UKHLS 2009–19.
+- **AT-US** · US Bureau of Labor Statistics. [Worker Displacement: 2023–2025](https://www.bls.gov/news.release/archives/disp_08272026.htm). 2023–25 and January 2026.
+- **AT-AU** · Jobs and Skills Australia. [Data on Occupation Mobility: Unpacking Worker Movements](https://www.jobsandskills.gov.au/download/19478/data-occupation-mobility-unpacking-workers-movements/2223/data-occupation-mobility-unpacking-workers-movements/pdf). 2020–21.
+- **AT-MED** · Singapore Ministry of Manpower. [Jobs Situation Report 25th Edition](https://www.mom.gov.sg/newsroom/press-releases/2021/0924-jobs-situation-report-25th-edition). By September 2021.
+- **AT-EQP** · Singapore Economic Development Board. [Jobs in Singapore: How I became a team leader at one of the world’s largest semiconductor equipment manufacturers](https://www.edb.gov.sg/en/business-insights/insights/jobs-in-singapore-how-i-became-a-team-leader-at-one-of-the-worlds-largest-semiconductor-equipment-manufacturers.html). 2015–22.
+- **AT-SCM** · Singapore Economic Development Board. [Supply chain management offers good career prospects](https://www.edb.gov.sg/en/business-insights/insights/dont-let-stereotypes-hold-you-back-supply-chain-management-offers-good-career-prospects.html). Through 2023.
+- **AT-TECH** · The Straits Times. [Three Singaporeans who made a mid-career switch into tech](https://www.straitstimes.com/singapore/jobs/mid-career-switch-tech-ai-roles-edb). By December 2026.
+- **AT-ADMIN** · Generation Singapore. [Stories: Junior data engineering programme](https://singapore.generation.org/voices/). After 2020.
+- **AT-LOG** · Singapore Ministry of Manpower. [Jobs Situation Report 11th Edition](https://www.mom.gov.sg/newsroom/press-releases/2020/1026-jobs-situation-report-11th-edition-27-october-2020). 2020.
+- **AT-BAR** · CNA. [COVID-19: Switching careers a challenge for some job seekers despite opportunities](https://www.channelnewsasia.com/singapore/covid-19-jobs-unemployment-career-switch-challenges-728686). 2020.
+- **AT-CNA** · CNA. [The long road back after retrenchment for workers in their 50s](https://www.channelnewsasia.com/singapore/retrenched-workers-50s-older-work-find-jobs-6477801). 2024–26.
+- **AT-GATE** · MyCareersFuture. [CCP for Supply Chain and Logistics Professionals (PnT) (Invite-only) – SLA](https://conversion.mycareersfuture.gov.sg/Portal/ProgramDetails.aspx?ProgID=P00003675). As at 28 July 2026.
 - **C-BLS** · US Bureau of Labor Statistics. [Table 1.2 Occupational projections and worker characteristics](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.Htm). 2025 baseline and 2025-35 projections.
 - **C-OPEN** · US Bureau of Labor Statistics. [Employment Projections concepts](https://www.bls.gov/emp/factsheets/concepts.htm). 2025 baseline and 2025-35 projections.
 - **C-NEM** · US Bureau of Labor Statistics. [Occupational Employment Projections Data](https://www.bls.gov/emp/data/occupational-data.htm). 2025 baseline and 2025-35 projections.
@@ -194,6 +276,17 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **O-MOM** · Ministry of Manpower. [Can a work pass holder work in multiple jobs?](https://www.mom.gov.sg/faq/work-pass-general/can-a-work-pass-holder-work-in-multiple-jobs). Current at retrieval.
 - **O-MTI** · Ministry of Trade and Industry. [Employment dynamics of firms in Singapore: Young firms versus older firms](https://www.mti.gov.sg/-/media/MTI/Legislation/Public-Consultations/2018/Employment-Dynamics-of-Firms-in-Singapore-Young-Firms-vs-Older-Firms/ba1_2q18.pdf?la=en). 2011 to 2016.
 - **O-UP** · OpenAI and Upwork. [The Rebundling of Freelance Work in the AI Age](https://cdn.openai.com/pdf/openai-upwork-full-report.pdf). Price comparisons through April 2026.
+- **OWN-CSE** · CSE Global Limited. [Annual report 2025](https://links.sgx.com/FileOpen/CSE_FY2025%20Annual%20Report.ashx?App=Announcement&FileID=882939). FY2024 and FY2025.
+- **OWN-CA** · Statistics Canada. [The Entry into and Exit out of Self-employment and Business Ownership in Canada](https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2018407-eng.htm). 2002–2013.
+- **OWN-CSP** · US Census Bureau Center for Economic Studies. [Startup Dynamics: Transitioning from Nonemployer Firms to Employer Firms, Survival, and Job Creation](https://www2.census.gov/ces/wp/2025/CES-WP-25-26.pdf). 2011 and 2012 starts through 2018 and 2019.
+- **OWN-EXIT** · Quarterly Journal of Economics. [Capitalists in the Twenty-First Century](https://ericzwick.com/capitalists/capitalists.pdf). Four years after owner departure.
+- **OWN-JTC** · JTC Corporation. [Innovation fuelled by curiosity](https://www.jtc.gov.sg/about-jtc/news-and-stories/feature-stories/innovation-fuelled-by-curiosity). 2004–2018.
+- **OWN-GB** · Enterprise Singapore. [Goldbell Group](https://www.enterprisesg.gov.sg/resources/inspiring-stories/goldbell-group). 1980–2019.
+- **OWN-UK2014** · Office for National Statistics. [Business demography, UK, 2019](https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v11/businessdemographyexceltables2019.xlsx). 2014–2019.
+- **OWN-UK2019** · Office for National Statistics. [Business demography, UK, 2024](https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/previous/v19/businessdemographyexceltables2024.xlsx). 2019–2024.
+- **OWN-UK2020** · Office for National Statistics. [Business demography, UK, 2025](https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable/current/businessdemographyexceltables2025.xlsx). 2020–2025.
+- **OWN-ONS** · Office for National Statistics. [Business demography, UK, revision history and notices](https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable). 2025.
+- **OWN-IPOS** · Intellectual Property Office of Singapore. [Ownership and Commercialisation](https://www.ipos.gov.sg/about-ip/copyright/ownership-and-commercialisation/). Current at retrieval.
 - **S-vacancies** · Ministry of Manpower. [Number of Job Vacancy by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view). 1998-01-01 to 2026-06-30.
 - **S-rates** · Ministry of Manpower. [Job Vacancy Rate by Industry - Quarterly](https://data.gov.sg/datasets/d_fe705c7af162331d36cc31193f8f50c9/view). 1998-01-01 to 2026-06-30.
 - **S-wages** · Ministry of Manpower. [Resident Occupational Wages, June 2025](https://data.gov.sg/datasets/d_9917e751f7498502f70052a940a3f312/view). 2025-06-01 to 2025-06-30.
@@ -210,3 +303,12 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **S-SP** · Ministry of Manpower. [Eligibility for S Pass](https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility). 2026–28.
 - **S-SOL** · Ministry of Manpower. [COMPASS C5 Skills bonus – Shortage Occupation List](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol). 2026–27.
 - **S-quota** · Ministry of Manpower. [S Pass quota and levy requirements](https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy/levy-and-quota-requirements). 2025–26.
+- **V-BCA** · Building and Construction Authority. [Building Energy Benchmarking Report and Building Energy Performance Data](https://go.gov.sg/bca-bebr-data). 2022–2025.
+- **V-DEF** · Building and Construction Authority. [Building Energy Benchmarking Report](https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/building-energy-benchmarking-report/). Current at retrieval.
+- **V-TEMP** · National Environment Agency. [Surface Air Temperature - Monthly Mean](https://data.gov.sg/datasets/d_755290a24afe70c8f9e8bcbf9f251573/view). 1982-01 to 2026-11.
+- **V-HOTEL** · Singapore Department of Statistics and Singapore Tourism Board. [Hotel Statistics Annual](https://data.gov.sg/datasets/d_a728577abbe4ff3f3409b9129be28a53/view). 2016–25.
+- **V-SCF** · Federal Reserve Board. [Changes in US Family Finances from 2019 to 2022](https://www.federalreserve.gov/publications/october-2023-changes-in-us-family-finances-from-2019-to-2022.htm). 2022.
+- **V-DBS** · DBS Group Holdings. [DBS Annual Report 2025](https://links.sgx.com/FileOpen/DBS%20Annual%20Report%202025.ashx?App=Announcement&FileID=877753). 2024–25.
+- **V-AGO** · Auditor-General's Office. [Report of the Auditor-General FY2024/25](https://www.ago.gov.sg/files/ARs/ar_fy2024_25.pdf). FY2024/25.
+- **V-AIP** · Infocomm Media Development Authority and AI Verify Foundation. [Annex A - Global AI Assurance Pilot](https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2025/02/singapore-ai-safety-initiatives-global-ai-summit-france/annex-a-global-ai-assurance-pilot.pdf). 2025.
+- **V-GREEN** · Infocomm Media Development Authority. [Practical Green Software Guide for Enterprises](https://www.imda.gov.sg/-/media/imda/files/infocomm-media-landscape/emerging-technologies-and-research/green-computing/imda-practical-green-software-guide-for-enterprises.pdf). 2026 plans.

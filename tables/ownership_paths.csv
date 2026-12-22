@@ -1,0 +1,8 @@
+path,code,occupation,industry,compensation_m,employee_pct,surplus_m,largest_industry,largest_pct,hhi,gross_month_p25,gross_month_p50,gross_month_p75
+Industrial equipment,038,mechanical engineering technician,038 Installation of industrial machinery and equipment,289.335200,64.111060,152.965400,084 Architectural and engineering services,35.955045,0.244150,2951,3780,4960
+Enterprise implementation,069,ict business process consultant/business analyst,"069 Computer programming, consultancy and information services",19341.139400,96.229625,615.518200,"069 Computer programming, consultancy and information services",64.173278,0.423943,5588,8445,11400
+Supply chain,062,logistics/production planner,"062 Cargo handling, warehousing and other support services",3585.672900,56.637857,2562.229300,"062 Cargo handling, warehousing and other support services",39.433228,0.245693,3300,4443,5939
+Electricity,047,electrical engineer,047 Electricity,572.639200,7.736595,6718.963000,"026 Semiconductor devices, electronic components and boards",14.609657,0.057559,4748,6042,7643
+Commodity operations,054,shipping clerk,054 Wholesale trade,28127.900000,21.223765,104245.907100,054 Wholesale trade,8.261440,0.037149,2691,3442,4380
+Financial risk,074,compliance officer/risk analyst (financial),074 Other auxiliary financial services,2480.344300,14.744707,14356.257700,071 Financial services (except insurance and pension funding),23.541080,0.174259,6785,9500,15000
+Infrastructure,059,train operations officer,059 Land transport supporting services,148.751600,22.223338,474.591800,056 Land transport,27.812089,0.148374,3108,3711,4374

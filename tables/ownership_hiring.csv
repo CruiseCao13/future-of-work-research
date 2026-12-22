@@ -1,0 +1,6 @@
+condition,count,base,pct
+Reached employer status,159400,7960400,2.002412
+Active at end,2145400,7960400,26.950907
+Reached employer status and active at end,109400,7960400,1.374303
+Active at end among movers,109400,159400,68.632371
+Reached employer status among those active at end,109400,2145400,5.099282

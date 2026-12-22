@@ -27,3 +27,11 @@ The eight government CSVs were freshly downloaded a second time with the automat
 The apparent September vacancy discrepancy of 1,800 was the difference between seasonally adjusted and raw counts. Report 02 labels both. A reviewer identified blank schools and sensitivity to footnotes. Report 17 now includes the institution removal and relaxed-label comparison. The revised AI notice filter reverses the majority claim, so both counts remain public.
 
 For a clean check run `make setup`, `make reproduce`, `make verify-r` then inspect `git diff --stat`. Rasterisation may vary across systems. Look for table, claim and source changes separately. Static narrative reports are reviewed by hand. The reports target regenerates the bibliography, report index, release metrics and claim exports and validates links. It never auto-generates a conclusion from changed data.
+
+## Opportunity validation · 0.3.0
+
+The published 0.2.0 tag was cloned independently before new analysis. Its 59 Python tests and eight R scripts passed. All 40 prior frozen inputs remain byte-identical. The new [62-file ledger](../data/metadata/frozen_inputs.json) adds 22 reviewed inputs. Classifications and experiment assumptions in data/metadata are versioned in Git. Record pages, studies, sources and unique organisations have distinct denominators.
+
+Added independent base R calculations for dated eligibility, transition cohorts, business accounting and validation experiments. The monthly reconstruction independently schedules 384 paths at five dates. Real balances must agree within S$0.0052, differences of independently rounded balances within S$0.011 and tuition hurdles within S$0.000051. Rates in the scope table agree to 0.000001, energy losses to 0.000006. Comparisons use the same underlying data. Internal readers can share biases.
+
+Full offline checks include archived feature tables and aggregate BCA cells. They cannot verify a later live listing, re-read a withdrawn source or refit the BCA model without the restricted vintage. For the [source-level energy check](../reports/55-energy-validation.md), rerun the frozen local fit separately. Selective source storage protects private information. [Review log](../updates/review-0.3.0.md)
