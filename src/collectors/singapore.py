@@ -8,8 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
+from urllib.parse import urlsplit
 
 DATE = "2026-12-22"
 META = Path("data/metadata")
@@ -38,24 +37,26 @@ def collect():
     out = Path("data/raw") / f"sg-{today}"
     out.mkdir(exist_ok=True, parents=True)
     client = requests.Session()
-    client.mount(
-        "https://",
-        HTTPAdapter(
-            max_retries=Retry(
-                total=3,
-                backoff_factor=3,
-                status_forcelist=[429, 500, 502, 503, 504],
-                allowed_methods={"GET"},
-            )
-        ),
-    )
     client.headers.update({"User-Agent": "FutureOfWorkResearch/0.1 (public statistics)"})
 
     def request(url):
-        time.sleep(4)
-        r = client.get(url, timeout=40)
-        r.raise_for_status()
-        return r
+        for attempt in range(3):
+            time.sleep(6 * (2**attempt))
+            try:
+                r = client.get(url, timeout=45)
+            except (requests.Timeout, requests.ConnectionError):
+                if attempt == 2:
+                    raise
+                continue
+            if r.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                wait = r.headers.get("Retry-After", "0")
+                if not wait.isdigit() or int(wait) > 120:
+                    r.raise_for_status()
+                time.sleep(int(wait))
+                continue
+            r.raise_for_status()
+            return r
+        raise ValueError("No response")
 
     issues = []
     for key, code in CATALOGUE.items():
@@ -74,11 +75,17 @@ def collect():
             ).json()["data"]
             if info["datasetId"] != code or info["isDeprecated"]:
                 raise ValueError("Review catalogue entry")
+            request(f"https://api-open.data.gov.sg/v1/public/api/datasets/{code}/initiate-download")
             result = request(
                 f"https://api-open.data.gov.sg/v1/public/api/datasets/{code}/poll-download"
             ).json()["data"]
             if not result or result["status"] != "DOWNLOAD_SUCCESS":
                 raise ValueError("Unavailable download")
+            target = urlsplit(result["url"])
+            if target.scheme != "https" or not (target.hostname or "").endswith(
+                (".amazonaws.com", ".data.gov.sg")
+            ):
+                raise ValueError("Review provider download host")
             raw = request(result["url"]).content
             if not raw.startswith((b"quarter,", b"year,", b"DataSeries,")):
                 raise ValueError("Unexpected schema")
