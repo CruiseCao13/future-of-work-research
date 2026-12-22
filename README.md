@@ -2,11 +2,19 @@
 
 *An Empirical and Scenario-Based Study of Employment, Skills Demand, Technological Disruption and Structural Economic Change.*
 
-**[First release · 22 December 2026](updates/release-0.1.0.md)** · [Executive summary](reports/00-executive-summary.md) · [All 26 reports](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
+**[v0.2.0 · 22 December 2026](updates/release-0.2.0.md)** · [Opportunity synthesis](reports/46-strategic-synthesis-2027-2036.md) · [All 50 reports](reports/README.md) · [Evidence register](references/claims.csv) · [Research status](RESEARCH_STATUS.md)
 
 Which kinds of work are expanding, how accessible are the new jobs, and who captures the gains from technology? This Singapore-led study compares employment changes, vacancies, wages, graduate outcomes and employer advertisements with investment commitments and international evidence. Five scenarios test where today's signals could break down.
 
-## What the evidence shows
+## How can a worker test an opportunity before committing capital?
+
+[Five entry routes and 90-day tests](reports/47-actionable-pathways.md) · [Two working prototypes](reports/45-opportunity-discovery-and-commercial-validation.md) · [Time and tuition](reports/43-economic-mobility-simulation.md) · [Internal critique](reports/48-independent-critique.md)
+
+- **Read the requirements beyond the title.** Of 42 reviewed entry invitations in a 948-ad subset, 26 lacked both an entry tag and an early-career title. The [expanded archive](reports/38-occupational-entry-barriers.md) includes 2,724 deduplicated advertisements across two frames. Workable's interrupted transfer includes older listings. The archive cannot measure current vacancy stock.
+- **Check who keeps the proceeds.** Among 145 Singapore service activities with more establishments and higher nominal revenue in 2024 than 2019, [51 had lower gross operating surplus](reports/30-industry-selection.md).
+- **Test the adjacent service.** A [public purchasing study](reports/36-second-order-ai-opportunities.md) examines 12,052 tender decisions. A supplier can test scope comparisons and facilities teams can test building energy screening. No buyer has validated either proposed product at a price.
+
+## Findings from the first baseline
 
 - **Employment growth and immediate openings diverged.** Three of 14 Singapore industries grew in each of three study windows and every year from 2023 through 2025. In all three, vacancies fell between September 2025 and September 2026. [Industry analysis](reports/02-singapore-labour-market.md)
 - **Entry became harder relative to 2022.** Full-time permanent employment rates declined in 79 of 84 matched university programme cells by 2024. The median change was −8.4 percentage points. Inflation-adjusted pay among those in qualifying work was roughly flat at the median of paired changes. [Cohorts and sensitivity](reports/17-education-and-credentials.md)
@@ -15,7 +23,7 @@ Which kinds of work are expanding, how accessible are the new jobs, and who capt
 
 ![Employment changes by industry across three windows](figures/sg_jobs.png)
 
-## Coverage
+## Baseline coverage
 
 | Evidence | Unit and period | Interpretation |
 |---|---|---|
@@ -45,10 +53,10 @@ make reproduce
 make verify-r   # separate numerical checks with base R
 ```
 
-Individual targets include `clean-data`, `analyse`, `figures`, `reports`, `validate` and `test`. [Live collection](methodology/data-collection.md) is optional. `make collect` caches current official Singapore files separately. No raw job descriptions are published. See [update history](CHANGELOG.md) and [next steps](NEXT_STEPS.md).
+Individual targets include `clean-data`, `analyse`, `figures`, `reports`, `validate` and `test`. [Live collection](methodology/data-collection.md) is optional. `make collect` caches current official Singapore files separately. [Phase II methods](methodology/opportunities.md) cover additional sources, definitions and the input ledger. No raw job descriptions are published. See [update history](CHANGELOG.md) and [next steps](NEXT_STEPS.md).
 
 ## Citation and reuse
 
-Cite *Future of Work Research contributors (2026), The Future of Work*, v0.1.0, dataset 2026.12.22-1, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
+Cite *Future of Work Research contributors (2026), The Future of Work*, v0.2.0, dataset 2026.12.22-2, the revision and the original providers. [Citation metadata](CITATION.cff) · [Bibliography](references/README.md) · [CSL-JSON](references/bibliography.json)
 
 Original software is MIT licensed. Original research prose and visual designs use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party terms remain separate. Contains information from eight MOM, MOE and SingStat datasets accessed 22 December 2026 via [data.gov.sg](https://data.gov.sg/) under the [Singapore Open Data Licence 1.0](https://data.gov.sg/open-data-licence). See [dataset titles](data/metadata/sg_sources.csv), [O*NET and international attribution](methodology/classification.md) and [licensing scope](LICENSE). This independent study has not undergone external peer review.

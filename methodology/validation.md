@@ -1,5 +1,13 @@
 # Validation ledger
 
+## Phase II verification
+
+The v0.1.0 baseline reproduced before analysis, with 33 tests, four R scripts and a clean working tree. The expanded release passes 59 tests and eight R scripts locally. The review checked all 133 populated source or extract digests at the analytical checkpoint, including three public archive revisions. Earlier and current records can describe the same survey. Eight additional SingStat datasets were independently reacquired. The [frozen manifest](../data/metadata/frozen_inputs.json) covers a different population of files, the 40 public observation inputs.
+
+Separate reconstructions matched 115 overall regret ranks, 67 restricted ranks, the 1,440-case grid, 36 sales scenarios and the deduplicated Workable feature file. Before final additions an isolated offline run regenerated 80 tables and 30 figures identically. Rasterisation can differ across platforms. [Review outcomes](../reports/48-independent-critique.md) include the later tied-link, expanded phrase and employment-type sensitivities. [Methods and tolerances](opportunities.md). No independent academic endorsement is claimed.
+
+## Baseline verification
+
 Last checked 22 December 2026. Numerical replication and analysis review were performed within this project. There has been no external peer review.
 
 ## Provenance
