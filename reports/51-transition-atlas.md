@@ -1,0 +1,72 @@
+# 51 · Which transitions actually happened?
+
+22 December 2026 · Singapore with Australian, UK and US checks · [EXP-034](../experiments/atlas.md)
+
+**The clearest evidence supports testing a change of tasks while still employed.** One factory technician studied while working and advanced to operations management. An engineering assistant entered preventive maintenance with employer training. Another engineer left work, took two internships and entered data analysis before a later postgraduate break. All three routes exist. None establishes a typical timetable, pay increase or probability of entry.
+
+The sharpest challenge to the proposed ownership path is a consultancy that had been formed but was still seeking its first paying customer at interview. A firm, a client and an income stream independent of the founder are separate milestones.
+
+## How often do employees become owners?
+
+Singapore measures a nearby event. The [Ministry of Manpower (MOM), Tables 1–3](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0909-written-answer-to-pq-on-employed-residents-who-changed-employment-status) reports changes in work status over the preceding year. The forward category combines own-account workers and employers. The denominator for each percentage is **all employed residents** in the stated age group, excluding full-time National Servicemen.
+
+| Year | Employee to own-account worker or employer | Share | Reverse direction | Share |
+|---|---:|---:|---:|---:|
+| 2021 | 12,500 | 0.6% | 6,400 | 0.3% |
+| 2022 | 12,000 | 0.5% | 8,100 | 0.4% |
+| 2023 | 9,700 | 0.4% | 4,200 | 0.2% |
+| 2024 | 9,600 | 0.4% | 4,500 | 0.2% |
+| 2025 | 9,900 | 0.4% | 3,900 | 0.2% |
+
+The estimated forward count fell 20.8% from 2021 to 2025. In 2025 the forward share was 0.6% below age 40 and 0.3% at older ages. These rounded flows cannot identify an employee's probability of building a firm. Reverse flows involve different people and cannot measure failure among that year's entrants. Part-time activity can also precede a main-job change. The [2025 labour force study, §§2.34–2.36](https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2025/mrsd_2025LabourForce_survey_findings.pdf) counts 29,000 secondary own-account workers and 71,600 platform workers among 208,200 regular own-account workers. These groups can overlap. Neither operating assets nor profit distributions are measured.
+
+**Entering under pressure matters.** [MOM's November 2026 answer](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1104-written-answer-to-pq-on-retrenched-workers-transitioning-to-self-employment) reports that around 3% of residents retrenched in 2023–25 entered self-employment within six months, including platform work. The group experienced a median decline of about **50%** in average monthly income. About one in ten returned to full-time work within a year of retrenchment. This is an adverse case for relying on self-employment to replace lost pay. Its applicability to a voluntary, pre-sold business is unknown.
+
+A [UK household panel study](https://www.econstor.eu/bitstream/10419/223299/1/1725962845.pdf) separates entrants with and without employees. Table 1 reports 2,448 solo entrants and 318 entrants with staff over 2009–19. Figure 6's discussion puts the proportion mainly self-employed three waves later at about 62% in both groups. Before entry, 37% of solo entrants and 16% of entrants with staff were out of work. Selection, survey attrition and income reporting complicate comparison. A continuing self-employed person could be running a different business. An exit can also be a favourable return to paid work.
+
+## Which bridges are documented?
+
+[The atlas](../tables/atlas_network.csv) distinguishes population flows, workplace groups and individual accounts. [Route details](../data/snapshots/atlas_cases.csv) preserve gaps, training, support and failed attempts. Published profiles overrepresent successful candidates. The following are search leads with gates to verify.
+
+| Observed route | What helped or blocked it | First test before committing |
+|---|---|---|
+| [Electronics engineering support → biomedical preventive maintenance](https://www.mom.gov.sg/newsroom/press-releases/2021/0924-jobs-situation-report-25th-edition) | Equipment assembly and troubleshooting transferred. The employer used conversion funding for production-line skills. | Ask in an authorised internal development review whether supervised fault diagnosis and training are available. Require evidence of comparable machine responsibility before targeting reliability engineering. |
+| [Manufacturing technician → full-time work → operations management](https://www.edb.gov.sg/en/business-insights/insights/jobs-in-singapore-how-i-became-a-team-leader-at-one-of-the-worlds-largest-semiconductor-equipment-manufacturers.html) | A diploma holder joined part-time in 2015, converted to full-time work in 2016 and obtained a degree and promotion in 2022. Company support enabled overlap. The tuition share is unknown. | Check shift flexibility, formal training access and who decides promotion. A seven-year example does not establish a two-year route. |
+| [Passenger transport → warehouse operations](https://www.mom.gov.sg/newsroom/press-releases/2020/1026-jobs-situation-report-11th-edition-27-october-2020) | A referral and prior logistics work helped. A separate group of 21 logistics assistants entered via secondment from an aviation contractor. | Distinguish transferable handling skills from advantages due to a previous employer or a referral. Obtain a supervised inventory assignment. |
+| [Tour guiding → operations executive → master data work](https://www.edb.gov.sg/en/business-insights/insights/dont-let-stereotypes-hold-you-back-supply-chain-management-offers-good-career-prospects.html) | The account describes nine months of conversion training and a shift into checking customer records. Another engineer learned sourcing and progressed into category management. | Compare an order and a customer record against approved rules. Seek access to actual exception resolution before assuming a path into procurement. |
+| [Administration → technical training → apprenticeship → business analysis](https://singapore.generation.org/voices/) | Prior budgeting and procurement, an engineering education, a selected 12-week programme and a hiring partner all appear. The programme title was data engineering. | Confirm the placement function and conversion rules. Course duration alone cannot establish time to hire. |
+| [Rail engineering → internships → analysis → AI implementation](https://www.straitstimes.com/singapore/jobs/mid-career-switch-tech-ai-roles-edb) | Predictive maintenance sparked interest. The worker resigned, studied and completed two internships before the analyst job the next calendar year. Postgraduate study interrupted work later. Another account describes a four-month paid training route into software. Both come from sponsored reporting. | First seek a time-bounded asset data assignment without a pay interruption. Price the gap explicitly if internships require resignation. |
+
+Employer training is a gate. A [supply chain conversion listing](https://conversion.mycareersfuture.gov.sg/Portal/ProgramDetails.aspx?ProgID=P00003675) dated 28 July 2026 is invitation-only and requires Singapore citizenship or permanent residence. Its new-hire route specifies age, time since graduation or National Service, job change and contract conditions. It also excludes shareholders in the hiring company or related companies under its stated definition. Check the programme and work rights separately. A historical placement does not establish current availability.
+
+In [one manufacturing employer's account, paragraph 10](https://www.mom.gov.sg/newsroom/press-releases/2021/0924-jobs-situation-report-25th-edition), 15 graduates and three mid-career participants started training. Eight had converted to full-time jobs by publication, or **8/18**. Ten had no reported conversion at that date. No common follow-up time, recruitment denominator or subgroup result is available. Treating all ten as failures would overstate what is known.
+
+## Failed, interrupted and lower-paid moves
+
+- [CNA's October 2026 interviews](https://www.channelnewsasia.com/singapore/retrenched-workers-50s-older-work-find-jobs-6477801) describe a logistics worker who took a creative role, lost it and explored IT and data work. A referral led back to lower-paid logistics after over a year. Data study continued alongside employment. The intended move remained on hold.
+- In the same reporting, a displaced merchandiser spent six months without callbacks in the previous sector. Forecasting, sourcing and new reporting skills supported entry into manufacturing analytics with a pay cut. A displaced manager tried temporary driving, abandoned it and set up an automation and training consultancy. The search for the first paying customer was ongoing.
+- [An earlier employer interview](https://www.channelnewsasia.com/singapore/covid-19-jobs-unemployment-career-switch-challenges-728686) records engineering traineeship rejections for applicants lacking a technical background. A commercial professional in the same report faced objections both to sector experience and to overqualification for junior work. These pandemic cases are stress examples. Their later outcomes are unknown.
+
+The indirect alternative is to gain responsibility for a decision inside a familiar sector and then test outside demand. Abandon a proposed bridge if it offers no access to the target tasks, leaves a binding qualification unresolved or consumes an unaffordable period without income. No case here demonstrates that a particular bridge raises placement rates relative to a direct move. Direct evidence remains thin for energy trading, financial risk, technical sales, industrial data science and ownership after an asset-management role.
+
+## Does switching pay?
+
+![Income changes by route](../figures/atlas_moves.png)
+
+Among full-time resident employees aged 25–64 who changed **industry** in 2024, 21.7% moved from a lower to a higher productivity group. Within this route 67.8% gained at least 5% in real income and 15.9% lost at least 5%. Among those moving between two lower-group industries the respective shares were 55.8% and 24.9%. Median changes were +13.4% versus +7.8%. The [same-origin contrast](../tables/atlas_contrasts.csv) favours investigating higher-productivity destinations. Job composition, qualifications and voluntary selection could explain the difference. [MOM, Charts A2 and A5](https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2024/mrsd_2024Labourforce_survey_findings.pdf#page=44) classifies industries by prior-year value added per worker. A destination group includes many unrelated jobs.
+
+Across **all job changes** in this full-time resident employee age range in 2025, [MOM Charts 41–43](https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2025/mrsd_2025LabourForce_survey_findings.pdf#page=43) show 59.4% gained at least 5% in real income and 20.4% lost at least 5%. Among those aged 25–29 the shares were 66.9% and 18.0%. The [2026 advance release, note 5](https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026) reports around seven in ten gaining at least **1%**. The threshold changed. An improvement at a common threshold cannot be inferred.
+
+**A denominator check fails.** The reported PMET share of 2025 movers is 73.7%. Weighting the shares in professional, managerial, executive or technician jobs within the three income groups by the income distribution gives 75.38%. Even allowing every input to round independently leaves [a discrepancy above 1.46 percentage points](../tables/atlas_coverage.csv). Income matching or weighting could differ across panels. The [mathematical intersection ranges](../tables/atlas_bounds.csv) require a shared population. Withhold any joint estimate and any claim that entering a PMET job itself caused a gain.
+
+## Keep unsuccessful workers in view
+
+[MOM reports](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1007-written-answer-to-pq-on-pmet-re-employment-outcomes) that 67.4% of **re-employed** retrenched resident PMETs in 2023–25 changed industry and 60.2% of those received lower pay. Thus about **40.6%** of the re-employed group both changed industry and lost pay. This nested calculation is conditional on re-employment. Its wage comparison differs from the real 5% measure above.
+
+The [third quarter 2026 release](https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026) reports re-entry of 58.1% at six months and 73.5% at twelve months. [MOM definitions](https://stats.mom.gov.sg/statistics/re-entry-into-employment/) place the original retrenchments in different quarters. Subtraction cannot identify a recovery curve. The survey covers private establishments with at least 25 employees and the public sector. Administrative tracking misses informal and self-employed outcomes.
+
+[US displacement data, Table 5](https://www.bls.gov/news.release/archives/disp_08272026.htm), show why including other states matters. Among previously long-tenured office and administrative support workers displaced during 2023–25, 63.9% were employed in January 2026, 29.5% unemployed and 6.7% outside the labour force. Observation windows differ. [Australian linked tax records, Figures 4–5](https://www.jobsandskills.gov.au/download/19478/data-occupation-mobility-unpacking-workers-movements/2223/data-occupation-mobility-unpacking-workers-movements/pdf) show store work to warehouse administration and general clerical work to office management among high-volume transitions in 2020–21. These foreign flows cannot supply a Singapore hiring probability.
+
+**Decision.** Test an employed bridge before funding a qualification solely for entry, especially when previous experience can be demonstrated. For ownership, require separate evidence of a paying buyer, a renewal, legal rights to the asset and positive contribution after pricing replacement labour. None of the published occupational histories establishes that final combination.
+
+[Reproduction and limits](../experiments/atlas.md) · [Source metadata](../data/metadata/atlas_sources.csv) · [Claim locators](../data/metadata/atlas_claims.csv)

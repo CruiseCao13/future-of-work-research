@@ -1,0 +1,14 @@
+source_id,market,period,origin,destination,evidence,numerator,denominator,share_pct,precision,population
+AT-LOG,SG,2020,Aviation ground services,Seconded logistics assistants,group,21,,,,One receiving firm
+AT-MED,SG,2021,Trainees and attachments,Full-time conversion,group,8,18,,,One manufacturing employer at report date
+AT-SELF,SG,2023-25,Retrenched residents,Self-employment within six months,cohort,,,3,approximate,Retrenched residents
+AT-SELF,SG,2023-25,Early self-employment,Full-time employment by month twelve,cohort,,,10,approximate,Residents entering self-employment within six months of retrenchment
+AT-RESET,SG,2023-25,Re-employed displaced PMETs,New industry,cohort,,,67.4,rounded,Re-employed retrenched resident PMETs
+AT-RESET,SG,2023-25,New industry,Lower pay,cohort,,,60.2,rounded,Re-employed retrenched resident PMETs who switched industry
+S-release,SG,2026 Q3,Retrenched 2026 Q1,Recorded employment at six months,cohort,,,58.1,rounded,Covered retrenched residents
+S-release,SG,2026 Q3,Retrenched 2025 Q3,Recorded employment at twelve months,cohort,,,73.5,rounded,Covered retrenched residents
+AT-UK,GB,2009-19,Solo self-employment entrant,Mainly self-employed at wave +3,panel,,,62,approximate,UKHLS tracked entrants
+AT-UK,GB,2009-19,Employer entrant,Mainly self-employed at wave +3,panel,,,62,approximate,UKHLS tracked entrants
+AT-AU,AU,2020-21,Storeperson,Warehouse administrator,ranked flow,,,,,Reported high volume sideways flows
+AT-AU,AU,2020-21,Project or programme administrator,Office manager,ranked flow,,,,,Reported high volume sideways flows
+AT-AU,AU,2020-21,General clerk,Office manager,ranked flow,,,,,Reported high volume upward flows
