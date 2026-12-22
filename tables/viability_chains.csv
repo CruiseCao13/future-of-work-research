@@ -1,0 +1,4 @@
+chain,Adjacent,Indirect,Missing,Observed,Planned
+Assurance,0,1,1,0,1
+Compute,1,2,1,0,2
+Procurement,1,0,2,1,0
