@@ -1,0 +1,31 @@
+tender,prior,assessment,basis
+PUB000ETT25000007,PUB000ETT22000006,changed,chemicals differ
+HDB000ETT25000061,HDB000ETT24000221,changed,different development
+HSA000ETT25000059,HSA000ETT22000030,close,same laboratory test
+MAS000ETT25000011,MAS000ETT24000012,close,same supervisory review
+MHA00003000025695,MHA00003000020095,changed,design and maritime scope differ
+HDB000ETT25000033,HDB000ETT23000312,changed,different batch
+BCA000ETT25000009,BCA000ETT23000022,changed,different estate
+HDB000ETT25000240,HDB000ETT23000227,changed,different batch
+NST000ETT25000087,NST000ETT24000032,close,term differs but same guard service
+SFA000ETT25000016,SFA000ETT24000008,changed,instrument configuration differs
+LAWHQ0ETT25000003,LAWHQ0ETT21000007,close,same licence support
+EMA000ETT25000027,EMA000ETT22000012,changed,support versus installation package
+BCA000ETT25000029,BCA000ETT22000022,close,same materials evaluation
+HDB000ETT25000023,HDB000ETT24000221,changed,different development
+PUB000ETT25000102,PUB000ETT22000141,changed,survey geography changes
+HLTHQ0ETT25000042,HLTHQ0ETT23000040,different,electrical versus mockup
+MUI000ETT24000004,MUI000ETT22000004,unclear,generic invitation
+FINCEDETT24000009,FINCEDETT21000006,changed,migration added
+FOR000ETT24000078,FOR000ETT21000055,close,same guard service
+FINVITETT25000004,FINVITETT20300009,close,same venue rate service
+STB000ETT25000020,STB000ETT22000034,close,same evacuation support
+EMA000ETT25000005,EMA000ETT24000018,different,commercial versus technical advice
+HDB000ETT25000120,HDB000ETT23000040,changed,site specificity differs
+CCYNYCETT24000017,CCYNYCETT21000012,close,same logistics operation
+FOR000ETT25000035,FOR000ETT21000029,close,same guard service
+HDB000ETT25000178,HDB000ETT22000066,different,instrumentation versus civil scope
+NYP000ETT25000033,NYP000ETT24000005,changed,training scope differs
+FINCEDETT25000012,FINCEDETT22000010,close,same exhibits storage
+NEA000ETT25000011,NEA000ETT23000084,unclear,roof scope ambiguous
+STB000ETT25000009,STB000ETT24000009,changed,country market changes

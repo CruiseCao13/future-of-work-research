@@ -13,3 +13,7 @@
 ## EXP-031 · Is a monitoring service technically useful?
 
 Before computing recurrence rates, a scan of selected GeBIZ titles revealed two similar building monitoring notices and some spurious keyword hits. Compare a simple normalised title match against within-agency word-set similarity of at least 0.60 (stress at 0.45 and 0.75). Require five distinct informative tokens per title. For each of FY2024 and FY2025, use only earlier fiscal years to build a lookup. Score each current decision once. Compare a one-year archive with all earlier years. Inspect false links, amount and incumbent changes and abstentions. An enriched match is evidence for further review only. A retrospective archive can test retrieval, not the timeliness of a live notification or willingness to pay. Reject a launch based on hit counts alone.
+
+## EXP-032 · Energy screening under changing demand
+
+Before computing building-level distributions, test a second low-cost service prototype using BCA data. Do prior high-intensity buildings remain high within building type and size a year later? For groups of at least 20 usable observations, test a top-quartile flag against a naive peer rate and report attrition. Compare the pre-disruption and 2020 vintages if available. Use neither realised savings nor revenue as an outcome. Same-file historical values can be revised and the reporting frame may select survivors.
