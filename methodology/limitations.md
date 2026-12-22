@@ -1,5 +1,11 @@
 # Unresolved issues and release constraints
 
+## Phase II
+
+See [the unresolved questions](../reports/49-remaining-unknowns.md) and [disagreement register](../reports/48-independent-critique.md). The single-date baseline has been supplemented by a partial Workable archive and three public-service extracts. A consistent private-employer panel remains missing. Archive dates are not repeated verified vacancy observations.
+
+## Baseline limits
+
 | Issue | Current effect | Evidence needed to resolve |
 |---|---|---|
 | One date of recruitment data | Longitudinal changes, duration and true reposts unknown | New dated snapshots with stable employer IDs, continued and closed posts |

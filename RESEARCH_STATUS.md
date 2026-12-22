@@ -1,5 +1,22 @@
 # Research coverage register
 
+## Current release · 0.2.0 · Dataset 2026.12.22-2
+
+22 December 2026 · [Release notes](updates/release-0.2.0.md) · [Machine-readable status](research_state.json)
+
+| Status | Evidence |
+|---|---|
+| Completed | First editions of 50 reports, including [26–49](reports/README.md). 206 source records, 148 claim records, 80 analytical tables and 30 figures. |
+| Executed | [018–019](experiments/expansion.md) archive and public recruitment. 2,724 distinct ad representatives from two unlike frames, 239 labels, 73 numeric SGD disclosures. Public-service IDs excluded. |
+| Executed | [020–022](experiments/markets.md) industry accounts, suppliers, labour compensation and operator outcomes. [023–025](experiments/mobility.md) history, fees, skills and international comparisons. |
+| Executed | [026–032](experiments/opportunity.md) procurement scopes, conditional sales and capital, preference regret, transition barriers, past tender retrieval and building screening. |
+| Validated internally | 59 local tests, eight R scripts, 40 frozen files, 133 source or extract digests. [Adversarial review](reports/48-independent-critique.md). |
+| In progress | SME representation, current employer panel, observed entry costs, commercial validation and 5,000-ad target. |
+| Blocked by evidence | EXP-003 remains blocked. No observed conversion rate, actual savings, household wealth effect or employer adoption counterfactual. |
+| Workflow | [Manual official-data run](https://github.com/CruiseCao13/future-of-work-research/actions/runs/51008254452) succeeded. No scheduled event or update pull request has been verified. |
+
+## Archived baseline
+
 22 December 2026 · v0.1.0 · Dataset 2026.12.22-1 · [Machine-readable checkpoint](research_state.json)
 
 | Status | Evidence and boundary |

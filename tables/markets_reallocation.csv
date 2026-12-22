@@ -1,0 +1,417 @@
+code,industry,universe,base_pct,end_pct,within_pp,mix_pp
+001,001 Agriculture and nursery products,all,0.006688,0.006251,0.000945,-0.001381
+002,002 Livestock,all,0.004266,0.003612,-0.000630,-0.000023
+003,003 Fishing and aquaculture,all,0.004759,0.003704,-0.001170,0.000115
+004,004 Food preparations,all,0.042667,0.033943,-0.001753,-0.006970
+005,005 Oils and fats,all,0.006949,0.006227,-0.000148,-0.000574
+006,006 Dairy products,all,0.049692,0.042205,0.031325,-0.038813
+007,007 Other food products n.e.c,all,0.197334,0.152066,0.028043,-0.073311
+008,008 Beverages and tobacco products,all,0.037924,0.044897,0.026365,-0.019392
+009,009 Textiles,all,0.006229,0.002378,-0.002043,-0.001809
+010,010 Wearing apparel and fur products,all,0.012408,0.005686,-0.001599,-0.005124
+011,011 Footwear and leather products,all,0.005984,0.003604,-0.000283,-0.002097
+012,012 Wood and wooden products (except furniture),all,0.018788,0.017438,-0.002665,0.001316
+013,013 Paper and paper products,all,0.034444,0.024853,-0.001685,-0.007906
+014,014 Printing and reproduction of recorded media,all,0.137155,0.090516,0.051412,-0.098051
+015,015 Petroleum products,all,0.190461,0.196721,-0.823440,0.829699
+016,016 Basic chemicals and chemical products,all,0.043883,0.036097,-0.010345,0.002559
+017,017 Petrochemicals and petrochemical products,all,0.153133,0.152951,0.106982,-0.107164
+018,018 Paints and related products,all,0.022959,0.014242,-0.002409,-0.006308
+019,"019 Detergents, perfumes, cleaning and toilet preparations",all,0.096333,0.091383,-0.006126,0.001175
+020,020 Other chemical products,all,0.150963,0.133311,0.035778,-0.053430
+021,021 Pharmaceuticals and biological products,all,0.246622,0.224084,-0.028458,0.005920
+022,022 Rubber and plastic products,all,0.114100,0.086713,-0.013930,-0.013457
+023,023 Other non-metallic mineral products,all,0.039728,0.035397,-0.001620,-0.002712
+024,024 Basic metals,all,0.027338,0.021813,-0.009733,0.004207
+025,025 Fabricated metal products (except machinery and equipment),all,0.337353,0.245592,-0.023063,-0.068698
+026,"026 Semiconductor devices, electronic components and boards",all,0.874260,0.888418,0.234322,-0.220163
+027,027 Computers and peripheral equipment,all,0.141853,0.154284,0.031872,-0.019441
+028,028 Communications equipment,all,0.075296,0.047337,-0.004740,-0.023218
+029,029 Consumer electronics,all,0.002744,0.003408,0.000593,0.000071
+030,"030 Scientific, photographic and optical products",all,0.323849,0.245240,0.002520,-0.081130
+031,"031 Electrical industrial apparatus, batteries and accumulators",all,0.078907,0.061399,0.007206,-0.024714
+032,032 Electric wiring and lighting equipment,all,0.016077,0.014062,0.001420,-0.003435
+033,033 Domestic appliances,all,0.001615,0.000599,0.000006,-0.001022
+034,034 Other electrical equipment,all,0.014854,0.010162,-0.001447,-0.003245
+035,035 General and special purpose machinery (except oil rigs),all,0.367514,0.262723,0.013364,-0.118155
+036,"036 Mining, quarrying and construction equipment",all,0.263717,0.173819,-0.050225,-0.039672
+037,037 Semiconductor related equipment,all,0.140426,0.206886,-0.017100,0.083559
+038,038 Installation of industrial machinery and equipment,all,0.065552,0.044407,-0.017202,-0.003943
+039,039 Land transport equipment,all,0.036565,0.026898,-0.004222,-0.005445
+040,040 Ships and boats,all,0.269669,0.160048,-0.024014,-0.085607
+041,041 Aircraft and related parts,all,0.397977,0.311744,0.007731,-0.093964
+042,042 Transport equipment n.e.c,all,0.051335,0.028312,0.003183,-0.026205
+043,043 Furniture (except of stone),all,0.053872,0.034026,0.001230,-0.021076
+044,044 Jewellery and related articles,all,0.007436,0.005050,-0.001447,-0.000940
+045,045 Medical and dental instruments and supplies,all,0.208732,0.209347,0.081723,-0.081108
+046,046 Other manufacturing,all,0.063009,0.046951,-0.013357,-0.002700
+047,047 Electricity,all,0.090724,0.087889,-0.081578,0.078742
+048,048 Gas,all,0.013209,0.014340,-0.005303,0.006434
+049,049 Water and sewerage,all,0.077276,0.070453,0.033089,-0.039911
+050,"050 Waste collection, treatment and disposal services",all,0.143900,0.133311,-0.001703,-0.008886
+051,051 Building construction,all,0.826267,0.720039,-0.005368,-0.100860
+052,052 Civil engineering works,all,0.490019,0.394284,0.020714,-0.116449
+053,053 Specialised construction services,all,1.154679,1.461238,-0.050903,0.357462
+054,054 Wholesale trade,all,5.016537,4.317067,-1.495197,0.795727
+055,055 Retail trade,all,0.995973,0.874068,0.041078,-0.162984
+056,056 Land transport,all,0.479738,0.384112,-0.016494,-0.079132
+057,057 Water transport,all,0.489137,0.388881,-0.611782,0.511525
+058,058 Air transport,all,0.486557,0.445325,0.071423,-0.112655
+059,059 Land transport supporting services,all,0.027628,0.022830,0.004159,-0.008957
+060,060 Water transport supporting services,all,0.526019,0.437297,0.070085,-0.158808
+061,061 Air transport supporting services,all,0.155477,0.141239,0.040326,-0.054564
+062,"062 Cargo handling, warehousing and other support services",all,0.546382,0.550329,0.054867,-0.050920
+063,063 Postal and courier services,all,0.122434,0.127242,0.035753,-0.030944
+064,064 Accommodation,all,0.388337,0.298334,-0.050454,-0.039549
+065,065 Food and beverage services,all,0.766781,0.861682,0.119629,-0.024727
+066,066 Publishing,all,0.256421,0.338750,-0.270175,0.352505
+067,067 Media entertainment,all,0.183715,0.194900,0.002250,0.008934
+068,068 Telecommunications,all,0.369904,0.334370,0.077881,-0.113415
+069,"069 Computer programming, consultancy and information services",all,1.958691,2.968476,0.773972,0.235813
+070,070 Banking and finance,all,2.922979,2.746162,-0.077200,-0.099617
+071,071 Financial services (except insurance and pension funding),all,0.698770,0.713475,0.033332,-0.018626
+072,072 Life insurance and reinsurance,all,0.267467,0.234387,-0.014413,-0.018668
+073,073 General insurance and reinsurance,all,0.124760,0.111587,-0.028907,0.015734
+074,074 Other auxiliary financial services,all,0.300009,0.380683,0.055788,0.024886
+075,075 Security Dealing Services,all,0.268856,0.355015,0.011396,0.074763
+076,076 Pension funding and other auxiliary insurance services,all,0.171943,0.190041,0.023455,-0.005357
+077,077 Fund Management,all,0.880306,1.110248,0.109343,0.120598
+078,078 Real estate,all,0.663025,0.582103,0.009995,-0.090917
+079,079 Ownership of dwellings,all,0.000000,0.000000,0.000000,0.000000
+080,080 Legal services,all,0.299475,0.328905,0.032090,-0.002660
+081,"081 Accounting, auditing and tax consultancy services",all,0.255815,0.235779,-0.007160,-0.012875
+082,082 Head offices and business representative offices,all,1.429478,1.416866,0.225806,-0.238419
+083,083 Consultancy services,all,0.494749,0.661415,0.011820,0.154847
+084,084 Architectural and engineering services,all,0.943836,1.068935,0.255808,-0.130709
+085,085 Research and development,all,0.392155,0.402852,0.035047,-0.024350
+086,086 Advertising and market research,all,0.183613,0.211406,-0.011175,0.038968
+087,087 Specialised design services,all,0.122834,0.135490,0.018330,-0.005673
+088,"088 Other professional, scientific and technical services",all,0.028683,0.032093,0.001135,0.002275
+089,089 Veterinary services,all,0.008792,0.013643,-0.000023,0.004874
+090,090 Rental and leasing of tangible assets,all,0.120134,0.098658,0.027595,-0.049072
+091,091 Rental and leasing of intangible assets,all,0.068914,0.039417,0.071006,-0.100503
+092,092 Employment and labour contracting,all,0.536970,0.550468,0.085411,-0.071914
+093,"093 Travel agency, tour operator and reservation services",all,0.083007,0.050880,-0.001266,-0.030861
+094,094 Security and investigation services,all,0.332032,0.303473,0.033281,-0.061840
+095,095 Cleaning and landscape maintenance services,all,0.302054,0.344934,0.052874,-0.009993
+096,096 Office administrative and support services,all,0.128007,0.112484,0.014496,-0.030019
+097,"097 Exhibitions, conventions and other events",all,0.074930,0.059365,-0.005955,-0.009610
+098,098 Public administration and defence,all,2.577988,2.332096,-0.039911,-0.205981
+099,099 Education,all,2.404962,2.093481,0.031591,-0.343072
+100,100 Health services,all,1.798863,1.878508,0.098664,-0.019019
+101,101 Social services,all,0.404377,0.549267,0.087753,0.057138
+102,102 Arts and entertainment,all,0.118953,0.140886,0.024694,-0.002761
+103,103 Recreation and sports,all,0.358655,0.285481,0.030204,-0.103377
+104,104 Member organisations,all,0.184523,0.126457,0.024425,-0.082491
+105,"105 Repair of computers, personal and household goods and vehicles",all,0.092878,0.087469,0.044294,-0.049702
+106,106 Other personal services,all,0.238661,0.288497,0.069810,-0.019974
+107,107 Domestic services,all,0.555187,0.548023,0.011679,-0.018843
+001,001 Agriculture and nursery products,positive_surplus,0.006779,0.006400,0.000962,-0.001340
+002,002 Livestock,positive_surplus,0.004324,0.003698,-0.000642,0.000017
+003,003 Fishing and aquaculture,positive_surplus,0.004823,0.003792,-0.001192,0.000161
+004,004 Food preparations,positive_surplus,0.043244,0.034753,-0.001785,-0.006706
+005,005 Oils and fats,positive_surplus,0.007043,0.006376,-0.000150,-0.000517
+006,006 Dairy products,positive_surplus,0.050364,0.043211,0.031850,-0.039004
+007,007 Other food products n.e.c,positive_surplus,0.200003,0.155693,0.028538,-0.072848
+008,008 Beverages and tobacco products,positive_surplus,0.038437,0.045967,0.026828,-0.019297
+010,010 Wearing apparel and fur products,positive_surplus,0.012576,0.005821,-0.001626,-0.005129
+011,011 Footwear and leather products,positive_surplus,0.006064,0.003689,-0.000288,-0.002087
+012,012 Wood and wooden products (except furniture),positive_surplus,0.019042,0.017854,-0.002716,0.001528
+013,013 Paper and paper products,positive_surplus,0.034910,0.025445,-0.001715,-0.007749
+016,016 Basic chemicals and chemical products,positive_surplus,0.044477,0.036958,-0.010540,0.003021
+017,017 Petrochemicals and petrochemical products,positive_surplus,0.155204,0.156599,0.108807,-0.107413
+018,018 Paints and related products,positive_surplus,0.023270,0.014582,-0.002452,-0.006236
+019,"019 Detergents, perfumes, cleaning and toilet preparations",positive_surplus,0.097637,0.093562,-0.006240,0.002166
+020,020 Other chemical products,positive_surplus,0.153005,0.136490,0.036413,-0.052928
+021,021 Pharmaceuticals and biological products,positive_surplus,0.249959,0.229428,-0.028991,0.008461
+022,022 Rubber and plastic products,positive_surplus,0.115644,0.088781,-0.014185,-0.012677
+023,023 Other non-metallic mineral products,positive_surplus,0.040266,0.036241,-0.001650,-0.002375
+024,024 Basic metals,positive_surplus,0.027708,0.022333,-0.009919,0.004543
+025,025 Fabricated metal products (except machinery and equipment),positive_surplus,0.341916,0.251448,-0.023480,-0.066988
+026,"026 Semiconductor devices, electronic components and boards",positive_surplus,0.886087,0.909605,0.238552,-0.215034
+027,027 Computers and peripheral equipment,positive_surplus,0.143772,0.157963,0.032457,-0.018265
+029,029 Consumer electronics,positive_surplus,0.002781,0.003489,0.000604,0.000104
+030,"030 Scientific, photographic and optical products",positive_surplus,0.328230,0.251088,0.002566,-0.079707
+031,"031 Electrical industrial apparatus, batteries and accumulators",positive_surplus,0.079975,0.062863,0.007334,-0.024445
+032,032 Electric wiring and lighting equipment,positive_surplus,0.016294,0.014397,0.001446,-0.003343
+033,033 Domestic appliances,positive_surplus,0.001637,0.000614,0.000006,-0.001029
+034,034 Other electrical equipment,positive_surplus,0.015055,0.010404,-0.001473,-0.003177
+035,035 General and special purpose machinery (except oil rigs),positive_surplus,0.372486,0.268988,0.013601,-0.117098
+036,"036 Mining, quarrying and construction equipment",positive_surplus,0.267284,0.177964,-0.051140,-0.038180
+037,037 Semiconductor related equipment,positive_surplus,0.142326,0.211819,-0.017440,0.086934
+038,038 Installation of industrial machinery and equipment,positive_surplus,0.066439,0.045466,-0.017520,-0.003452
+039,039 Land transport equipment,positive_surplus,0.037059,0.027539,-0.004299,-0.005221
+040,040 Ships and boats,positive_surplus,0.273317,0.163865,-0.024438,-0.085015
+041,041 Aircraft and related parts,positive_surplus,0.403361,0.319179,0.007870,-0.092053
+042,042 Transport equipment n.e.c,positive_surplus,0.052029,0.028987,0.003237,-0.026279
+045,045 Medical and dental instruments and supplies,positive_surplus,0.211556,0.214339,0.083171,-0.080388
+046,046 Other manufacturing,positive_surplus,0.063861,0.048071,-0.013605,-0.002185
+047,047 Electricity,positive_surplus,0.091951,0.089985,-0.083260,0.081294
+048,048 Gas,positive_surplus,0.013388,0.014682,-0.005409,0.006703
+049,049 Water and sewerage,positive_surplus,0.078321,0.072134,0.033663,-0.039851
+050,"050 Waste collection, treatment and disposal services",positive_surplus,0.145847,0.136490,-0.001734,-0.007622
+051,051 Building construction,positive_surplus,0.837444,0.737210,-0.005467,-0.094768
+052,052 Civil engineering works,positive_surplus,0.496648,0.403687,0.021087,-0.114048
+053,053 Specialised construction services,positive_surplus,1.170299,1.496085,-0.051890,0.377675
+054,054 Wholesale trade,positive_surplus,5.084399,4.420017,-1.523788,0.859406
+055,055 Retail trade,positive_surplus,1.009447,0.894912,0.041827,-0.156362
+056,056 Land transport,positive_surplus,0.486228,0.393272,-0.016794,-0.076161
+057,057 Water transport,positive_surplus,0.495754,0.398154,-0.624618,0.527019
+058,058 Air transport,positive_surplus,0.493139,0.455945,0.072713,-0.109907
+059,059 Land transport supporting services,positive_surplus,0.028002,0.023375,0.004233,-0.008860
+060,060 Water transport supporting services,positive_surplus,0.533135,0.447725,0.071336,-0.156746
+061,061 Air transport supporting services,positive_surplus,0.157580,0.144608,0.041043,-0.054015
+062,"062 Cargo handling, warehousing and other support services",positive_surplus,0.553773,0.563453,0.055879,-0.046200
+063,063 Postal and courier services,positive_surplus,0.124090,0.130277,0.036399,-0.030212
+064,064 Accommodation,positive_surplus,0.393591,0.305449,-0.051382,-0.036760
+065,065 Food and beverage services,positive_surplus,0.777153,0.882231,0.121855,-0.016777
+066,066 Publishing,positive_surplus,0.259889,0.346828,-0.275901,0.362840
+067,067 Media entertainment,positive_surplus,0.186201,0.199547,0.002293,0.011054
+068,068 Telecommunications,positive_surplus,0.374907,0.342344,0.079273,-0.111837
+069,"069 Computer programming, consultancy and information services",positive_surplus,1.985187,3.039266,0.788628,0.265450
+070,070 Banking and finance,positive_surplus,2.962520,2.811651,-0.078636,-0.072234
+071,071 Financial services (except insurance and pension funding),positive_surplus,0.708222,0.730490,0.033953,-0.011685
+072,072 Life insurance and reinsurance,positive_surplus,0.271086,0.239976,-0.014679,-0.016430
+073,073 General insurance and reinsurance,positive_surplus,0.126448,0.114248,-0.029457,0.017257
+074,074 Other auxiliary financial services,positive_surplus,0.304067,0.389761,0.056841,0.028853
+076,076 Pension funding and other auxiliary insurance services,positive_surplus,0.174269,0.194573,0.023891,-0.003588
+077,077 Fund Management,positive_surplus,0.892215,1.136724,0.111421,0.133088
+078,078 Real estate,positive_surplus,0.671994,0.595985,0.010178,-0.086188
+079,079 Ownership of dwellings,positive_surplus,0.000000,0.000000,0.000000,0.000000
+080,080 Legal services,positive_surplus,0.303527,0.336749,0.032689,0.000533
+081,"081 Accounting, auditing and tax consultancy services",positive_surplus,0.259275,0.241402,-0.007293,-0.010581
+082,082 Head offices and business representative offices,positive_surplus,1.448816,1.450655,0.229929,-0.228090
+083,083 Consultancy services,positive_surplus,0.501442,0.677188,0.012049,0.163698
+084,084 Architectural and engineering services,positive_surplus,0.956603,1.094426,0.260504,-0.122681
+085,085 Research and development,positive_surplus,0.397460,0.412459,0.035696,-0.020697
+086,086 Advertising and market research,positive_surplus,0.186096,0.216447,-0.011389,0.041740
+087,087 Specialised design services,positive_surplus,0.124495,0.138721,0.018670,-0.004444
+088,"088 Other professional, scientific and technical services",positive_surplus,0.029071,0.032858,0.001157,0.002631
+089,089 Veterinary services,positive_surplus,0.008911,0.013968,-0.000024,0.005080
+090,090 Rental and leasing of tangible assets,positive_surplus,0.121759,0.101010,0.028080,-0.048829
+091,091 Rental and leasing of intangible assets,positive_surplus,0.069846,0.040357,0.072095,-0.101584
+092,092 Employment and labour contracting,positive_surplus,0.544234,0.563595,0.086979,-0.067617
+093,"093 Travel agency, tour operator and reservation services",positive_surplus,0.084130,0.052093,-0.001289,-0.030748
+094,094 Security and investigation services,positive_surplus,0.336524,0.310710,0.033887,-0.059700
+095,095 Cleaning and landscape maintenance services,positive_surplus,0.306140,0.353160,0.053857,-0.006837
+096,096 Office administrative and support services,positive_surplus,0.129738,0.115166,0.014757,-0.029330
+097,"097 Exhibitions, conventions and other events",positive_surplus,0.075944,0.060781,-0.006065,-0.009099
+098,098 Public administration and defence,positive_surplus,2.612862,2.387710,-0.040648,-0.184504
+099,099 Education,positive_surplus,2.437495,2.143405,0.032169,-0.326259
+100,100 Health services,positive_surplus,1.823198,1.923305,0.100505,-0.000397
+102,102 Arts and entertainment,positive_surplus,0.120562,0.144246,0.025154,-0.001471
+103,103 Recreation and sports,positive_surplus,0.363507,0.292289,0.030743,-0.101961
+105,"105 Repair of computers, personal and household goods and vehicles",positive_surplus,0.094134,0.089555,0.045062,-0.049641
+106,106 Other personal services,positive_surplus,0.241890,0.295377,0.071101,-0.017614
+107,107 Domestic services,positive_surplus,0.562697,0.561092,0.011896,-0.013501
+001,001 Agriculture and nursery products,no_dwellings,0.006951,0.006504,0.000982,-0.001430
+002,002 Livestock,no_dwellings,0.004433,0.003758,-0.000655,-0.000020
+003,003 Fishing and aquaculture,no_dwellings,0.004946,0.003853,-0.001216,0.000124
+004,004 Food preparations,no_dwellings,0.044343,0.035313,-0.001823,-0.007207
+005,005 Oils and fats,no_dwellings,0.007222,0.006479,-0.000153,-0.000590
+006,006 Dairy products,no_dwellings,0.051645,0.043908,0.032567,-0.040303
+007,007 Other food products n.e.c,no_dwellings,0.205087,0.158204,0.029157,-0.076040
+008,008 Beverages and tobacco products,no_dwellings,0.039414,0.046709,0.027412,-0.020117
+009,009 Textiles,no_dwellings,0.006474,0.002474,-0.002124,-0.001876
+010,010 Wearing apparel and fur products,no_dwellings,0.012896,0.005915,-0.001662,-0.005318
+011,011 Footwear and leather products,no_dwellings,0.006219,0.003749,-0.000294,-0.002176
+012,012 Wood and wooden products (except furniture),no_dwellings,0.019526,0.018142,-0.002772,0.001388
+013,013 Paper and paper products,no_dwellings,0.035797,0.025856,-0.001752,-0.008190
+014,014 Printing and reproduction of recorded media,no_dwellings,0.142544,0.094170,0.053448,-0.101823
+015,015 Petroleum products,no_dwellings,0.197944,0.204660,-0.856584,0.863300
+016,016 Basic chemicals and chemical products,no_dwellings,0.045607,0.037554,-0.010757,0.002704
+017,017 Petrochemicals and petrochemical products,no_dwellings,0.159149,0.159124,0.111225,-0.111250
+018,018 Paints and related products,no_dwellings,0.023861,0.014817,-0.002505,-0.006540
+019,"019 Detergents, perfumes, cleaning and toilet preparations",no_dwellings,0.100118,0.095071,-0.006370,0.001323
+020,020 Other chemical products,no_dwellings,0.156894,0.138691,0.037200,-0.055402
+021,021 Pharmaceuticals and biological products,no_dwellings,0.256312,0.233129,-0.029591,0.006408
+022,022 Rubber and plastic products,no_dwellings,0.118583,0.090213,-0.014484,-0.013886
+023,023 Other non-metallic mineral products,no_dwellings,0.041289,0.036825,-0.001685,-0.002779
+024,024 Basic metals,no_dwellings,0.028412,0.022693,-0.010121,0.004401
+025,025 Fabricated metal products (except machinery and equipment),no_dwellings,0.350607,0.255504,-0.023980,-0.071123
+026,"026 Semiconductor devices, electronic components and boards",no_dwellings,0.908609,0.924276,0.243638,-0.227972
+027,027 Computers and peripheral equipment,no_dwellings,0.147426,0.160511,0.033140,-0.020055
+028,028 Communications equipment,no_dwellings,0.078254,0.049248,-0.004929,-0.024078
+029,029 Consumer electronics,no_dwellings,0.002852,0.003545,0.000616,0.000077
+030,"030 Scientific, photographic and optical products",no_dwellings,0.336573,0.255138,0.002621,-0.084055
+031,"031 Electrical industrial apparatus, batteries and accumulators",no_dwellings,0.082007,0.063877,0.007492,-0.025622
+032,032 Electric wiring and lighting equipment,no_dwellings,0.016708,0.014630,0.001477,-0.003555
+033,033 Domestic appliances,no_dwellings,0.001678,0.000624,0.000006,-0.001061
+034,034 Other electrical equipment,no_dwellings,0.015437,0.010572,-0.001505,-0.003360
+035,035 General and special purpose machinery (except oil rigs),no_dwellings,0.381953,0.273327,0.013895,-0.122522
+036,"036 Mining, quarrying and construction equipment",no_dwellings,0.274078,0.180835,-0.052223,-0.041020
+037,037 Semiconductor related equipment,no_dwellings,0.145943,0.215236,-0.017783,0.087075
+038,038 Installation of industrial machinery and equipment,no_dwellings,0.068127,0.046199,-0.017887,-0.004041
+039,039 Land transport equipment,no_dwellings,0.038001,0.027984,-0.004390,-0.005628
+040,040 Ships and boats,no_dwellings,0.280265,0.166508,-0.024968,-0.088789
+041,041 Aircraft and related parts,no_dwellings,0.413613,0.324327,0.008039,-0.097325
+042,042 Transport equipment n.e.c,no_dwellings,0.053351,0.029455,0.003309,-0.027206
+043,043 Furniture (except of stone),no_dwellings,0.055989,0.035400,0.001279,-0.021868
+044,044 Jewellery and related articles,no_dwellings,0.007728,0.005253,-0.001504,-0.000971
+045,045 Medical and dental instruments and supplies,no_dwellings,0.216933,0.217796,0.084969,-0.084106
+046,046 Other manufacturing,no_dwellings,0.065484,0.048846,-0.013889,-0.002749
+047,047 Electricity,no_dwellings,0.094288,0.091436,-0.084843,0.081990
+048,048 Gas,no_dwellings,0.013728,0.014919,-0.005515,0.006706
+049,049 Water and sewerage,no_dwellings,0.080312,0.073297,0.034402,-0.041416
+050,"050 Waste collection, treatment and disposal services",no_dwellings,0.149554,0.138692,-0.001771,-0.009092
+051,051 Building construction,no_dwellings,0.858730,0.749100,-0.005582,-0.104048
+052,052 Civil engineering works,no_dwellings,0.509272,0.410198,0.021537,-0.120611
+053,053 Specialised construction services,no_dwellings,1.200046,1.520215,-0.052934,0.373103
+054,054 Wholesale trade,no_dwellings,5.213633,4.491307,-1.554811,0.832485
+055,055 Retail trade,no_dwellings,1.035105,0.909346,0.042712,-0.168471
+056,056 Land transport,no_dwellings,0.498586,0.399615,-0.017150,-0.081821
+057,057 Water transport,no_dwellings,0.508355,0.404576,-0.636292,0.532513
+058,058 Air transport,no_dwellings,0.505674,0.463299,0.074262,-0.116637
+059,059 Land transport supporting services,no_dwellings,0.028714,0.023752,0.004324,-0.009286
+060,060 Water transport supporting services,no_dwellings,0.546686,0.454946,0.072870,-0.164610
+061,061 Air transport supporting services,no_dwellings,0.161586,0.146940,0.041928,-0.056574
+062,"062 Cargo handling, warehousing and other support services",no_dwellings,0.567849,0.572540,0.057051,-0.052359
+063,063 Postal and courier services,no_dwellings,0.127244,0.132378,0.037175,-0.032041
+064,064 Accommodation,no_dwellings,0.403595,0.310375,-0.052462,-0.040757
+065,065 Food and beverage services,no_dwellings,0.796907,0.896460,0.124392,-0.024839
+066,066 Publishing,no_dwellings,0.266495,0.352422,-0.281005,0.366933
+067,067 Media entertainment,no_dwellings,0.190933,0.202766,0.002340,0.009492
+068,068 Telecommunications,no_dwellings,0.384437,0.347865,0.080976,-0.117548
+069,"069 Computer programming, consultancy and information services",no_dwellings,2.035647,3.088286,0.804815,0.247824
+070,070 Banking and finance,no_dwellings,3.037821,2.857000,-0.080274,-0.100548
+071,071 Financial services (except insurance and pension funding),no_dwellings,0.726224,0.742272,0.034659,-0.018611
+072,072 Life insurance and reinsurance,no_dwellings,0.277976,0.243847,-0.014986,-0.019143
+073,073 General insurance and reinsurance,no_dwellings,0.129662,0.116091,-0.030059,0.016488
+074,074 Other auxiliary financial services,no_dwellings,0.311796,0.396048,0.058011,0.026241
+075,075 Security Dealing Services,no_dwellings,0.279419,0.369344,0.011851,0.078074
+076,076 Pension funding and other auxiliary insurance services,no_dwellings,0.178699,0.197711,0.024389,-0.005377
+077,077 Fund Management,no_dwellings,0.914893,1.155058,0.113702,0.126464
+078,078 Real estate,no_dwellings,0.689075,0.605597,0.010393,-0.093870
+080,080 Legal services,no_dwellings,0.311242,0.342180,0.033368,-0.002430
+081,"081 Accounting, auditing and tax consultancy services",no_dwellings,0.265865,0.245295,-0.007445,-0.013125
+082,082 Head offices and business representative offices,no_dwellings,1.485642,1.474052,0.234789,-0.246379
+083,083 Consultancy services,no_dwellings,0.514187,0.688111,0.012291,0.161632
+084,084 Architectural and engineering services,no_dwellings,0.980918,1.112078,0.265987,-0.134827
+085,085 Research and development,no_dwellings,0.407563,0.419112,0.036442,-0.024893
+086,086 Advertising and market research,no_dwellings,0.190827,0.219938,-0.011620,0.040732
+087,087 Specialised design services,no_dwellings,0.127660,0.140958,0.019059,-0.005761
+088,"088 Other professional, scientific and technical services",no_dwellings,0.029809,0.033388,0.001181,0.002398
+089,089 Veterinary services,no_dwellings,0.009138,0.014193,-0.000024,0.005080
+090,090 Rental and leasing of tangible assets,no_dwellings,0.124854,0.102639,0.028691,-0.050906
+091,091 Rental and leasing of intangible assets,no_dwellings,0.071621,0.041008,0.073809,-0.104423
+092,092 Employment and labour contracting,no_dwellings,0.558067,0.572685,0.088810,-0.074192
+093,"093 Travel agency, tour operator and reservation services",no_dwellings,0.086268,0.052933,-0.001317,-0.032018
+094,094 Security and investigation services,no_dwellings,0.345077,0.315722,0.034605,-0.063961
+095,095 Cleaning and landscape maintenance services,no_dwellings,0.313921,0.358856,0.054979,-0.010044
+096,096 Office administrative and support services,no_dwellings,0.133036,0.117024,0.015072,-0.031084
+097,"097 Exhibitions, conventions and other events",no_dwellings,0.077874,0.061761,-0.006192,-0.009921
+098,098 Public administration and defence,no_dwellings,2.679276,2.426222,-0.041500,-0.211554
+099,099 Education,no_dwellings,2.499451,2.177976,0.032848,-0.354323
+100,100 Health services,no_dwellings,1.869539,1.954326,0.102593,-0.017806
+101,101 Social services,no_dwellings,0.420265,0.571436,0.091250,0.059921
+102,102 Arts and entertainment,no_dwellings,0.123627,0.146572,0.025677,-0.002732
+103,103 Recreation and sports,no_dwellings,0.372746,0.297003,0.031404,-0.107147
+104,104 Member organisations,no_dwellings,0.191773,0.131561,0.025394,-0.085606
+105,"105 Repair of computers, personal and household goods and vehicles",no_dwellings,0.096527,0.091000,0.046051,-0.051579
+106,106 Other personal services,no_dwellings,0.248038,0.300142,0.072589,-0.020486
+107,107 Domestic services,no_dwellings,0.577000,0.570142,0.012144,-0.019002
+001,001 Agriculture and nursery products,no_shipping_wholesale,0.008248,0.008316,0.001206,-0.001138
+002,002 Livestock,no_shipping_wholesale,0.005260,0.004805,-0.000808,0.000352
+003,003 Fishing and aquaculture,no_shipping_wholesale,0.005869,0.004927,-0.001500,0.000559
+004,004 Food preparations,no_shipping_wholesale,0.052615,0.045154,-0.002240,-0.005222
+005,005 Oils and fats,no_shipping_wholesale,0.008569,0.008284,-0.000189,-0.000096
+006,006 Dairy products,no_shipping_wholesale,0.061279,0.056144,0.039581,-0.044716
+007,007 Other food products n.e.c,no_shipping_wholesale,0.243347,0.202290,0.035663,-0.076720
+008,008 Beverages and tobacco products,no_shipping_wholesale,0.046767,0.059725,0.033512,-0.020554
+009,009 Textiles,no_shipping_wholesale,0.007682,0.003164,-0.002596,-0.001922
+010,010 Wearing apparel and fur products,no_shipping_wholesale,0.015301,0.007564,-0.002026,-0.005711
+011,011 Footwear and leather products,no_shipping_wholesale,0.007379,0.004794,-0.000360,-0.002225
+012,012 Wood and wooden products (except furniture),no_shipping_wholesale,0.023168,0.023197,-0.003421,0.003450
+013,013 Paper and paper products,no_shipping_wholesale,0.042475,0.033061,-0.002148,-0.007266
+014,014 Printing and reproduction of recorded media,no_shipping_wholesale,0.169136,0.120411,0.064909,-0.113634
+015,015 Petroleum products,no_shipping_wholesale,0.234872,0.261692,-1.087237,1.114058
+016,016 Basic chemicals and chemical products,no_shipping_wholesale,0.054116,0.048019,-0.013276,0.007179
+017,017 Petrochemicals and petrochemical products,no_shipping_wholesale,0.188839,0.203467,0.135484,-0.120856
+018,018 Paints and related products,no_shipping_wholesale,0.028313,0.018946,-0.003067,-0.006299
+019,"019 Detergents, perfumes, cleaning and toilet preparations",no_shipping_wholesale,0.118796,0.121564,-0.007853,0.010622
+020,020 Other chemical products,no_shipping_wholesale,0.186163,0.177339,0.045539,-0.054363
+021,021 Pharmaceuticals and biological products,no_shipping_wholesale,0.304128,0.298093,-0.036492,0.030457
+022,022 Rubber and plastic products,no_shipping_wholesale,0.140705,0.115352,-0.017809,-0.007544
+023,023 Other non-metallic mineral products,no_shipping_wholesale,0.048992,0.047087,-0.002074,0.000169
+024,024 Basic metals,no_shipping_wholesale,0.033713,0.029017,-0.012514,0.007818
+025,025 Fabricated metal products (except machinery and equipment),no_shipping_wholesale,0.416014,0.326704,-0.029428,-0.059883
+026,"026 Semiconductor devices, electronic components and boards",no_shipping_wholesale,1.078114,1.181838,0.298937,-0.195214
+027,027 Computers and peripheral equipment,no_shipping_wholesale,0.174929,0.205239,0.040750,-0.010440
+028,028 Communications equipment,no_shipping_wholesale,0.092853,0.062972,-0.006032,-0.023850
+029,029 Consumer electronics,no_shipping_wholesale,0.003384,0.004533,0.000760,0.000389
+030,"030 Scientific, photographic and optical products",no_shipping_wholesale,0.399362,0.326236,0.003213,-0.076339
+031,"031 Electrical industrial apparatus, batteries and accumulators",no_shipping_wholesale,0.097306,0.081677,0.009174,-0.024803
+032,032 Electric wiring and lighting equipment,no_shipping_wholesale,0.019825,0.018706,0.001813,-0.002932
+033,033 Domestic appliances,no_shipping_wholesale,0.001991,0.000797,0.000008,-0.001202
+034,034 Other electrical equipment,no_shipping_wholesale,0.018317,0.013518,-0.001846,-0.002953
+035,035 General and special purpose machinery (except oil rigs),no_shipping_wholesale,0.453209,0.349493,0.017008,-0.120723
+036,"036 Mining, quarrying and construction equipment",no_shipping_wholesale,0.325208,0.231227,-0.064152,-0.029830
+037,037 Semiconductor related equipment,no_shipping_wholesale,0.173170,0.275214,-0.022115,0.124159
+038,038 Installation of industrial machinery and equipment,no_shipping_wholesale,0.080837,0.059074,-0.022018,0.000255
+039,039 Land transport equipment,no_shipping_wholesale,0.045091,0.035782,-0.005394,-0.003915
+040,040 Ships and boats,no_shipping_wholesale,0.332549,0.212908,-0.030544,-0.089097
+041,041 Aircraft and related parts,no_shipping_wholesale,0.490775,0.414705,0.009860,-0.085930
+042,042 Transport equipment n.e.c,no_shipping_wholesale,0.063304,0.037663,0.004030,-0.029671
+043,043 Furniture (except of stone),no_shipping_wholesale,0.066434,0.045264,0.001562,-0.022731
+044,044 Jewellery and related articles,no_shipping_wholesale,0.009170,0.006717,-0.001849,-0.000604
+045,045 Medical and dental instruments and supplies,no_shipping_wholesale,0.257403,0.278488,0.104003,-0.082918
+046,046 Other manufacturing,no_shipping_wholesale,0.077701,0.062458,-0.017104,0.001862
+047,047 Electricity,no_shipping_wholesale,0.111878,0.116916,-0.106050,0.111087
+048,048 Gas,no_shipping_wholesale,0.016289,0.019076,-0.006855,0.009642
+049,049 Water and sewerage,no_shipping_wholesale,0.095294,0.093722,0.042000,-0.043572
+050,"050 Waste collection, treatment and disposal services",no_shipping_wholesale,0.177454,0.177340,-0.002180,0.002066
+051,051 Building construction,no_shipping_wholesale,1.018930,0.957847,-0.006863,-0.054219
+052,052 Civil engineering works,no_shipping_wholesale,0.604279,0.524505,0.026417,-0.106191
+053,053 Specialised construction services,no_shipping_wholesale,1.423920,1.943843,-0.065580,0.585504
+055,055 Retail trade,no_shipping_wholesale,1.228208,1.162748,0.052477,-0.117937
+056,056 Land transport,no_shipping_wholesale,0.591600,0.510974,-0.021067,-0.059559
+058,058 Air transport,no_shipping_wholesale,0.600009,0.592404,0.091129,-0.098734
+059,059 Land transport supporting services,no_shipping_wholesale,0.034071,0.030371,0.005295,-0.008995
+060,060 Water transport supporting services,no_shipping_wholesale,0.648673,0.581723,0.089276,-0.156225
+061,061 Air transport supporting services,no_shipping_wholesale,0.191730,0.187887,0.051336,-0.055179
+062,"062 Cargo handling, warehousing and other support services",no_shipping_wholesale,0.673783,0.732087,0.070201,-0.011898
+063,063 Postal and courier services,no_shipping_wholesale,0.150982,0.169267,0.045614,-0.027329
+064,064 Accommodation,no_shipping_wholesale,0.478887,0.396866,-0.064527,-0.017495
+065,065 Food and beverage services,no_shipping_wholesale,0.945573,1.146271,0.153243,0.047455
+066,066 Publishing,no_shipping_wholesale,0.316211,0.450630,-0.352656,0.487075
+067,067 Media entertainment,no_shipping_wholesale,0.226553,0.259269,0.002887,0.029830
+068,068 Telecommunications,no_shipping_wholesale,0.456155,0.444803,0.099223,-0.110576
+069,"069 Computer programming, consultancy and information services",no_shipping_wholesale,2.415405,3.948879,0.993829,0.539645
+070,070 Banking and finance,no_shipping_wholesale,3.604540,3.653142,-0.098883,0.147484
+071,071 Financial services (except insurance and pension funding),no_shipping_wholesale,0.861704,0.949116,0.042701,0.044711
+072,072 Life insurance and reinsurance,no_shipping_wholesale,0.329834,0.311798,-0.018447,0.000411
+073,073 General insurance and reinsurance,no_shipping_wholesale,0.153851,0.148441,-0.037143,0.031734
+074,074 Other auxiliary financial services,no_shipping_wholesale,0.369963,0.506412,0.071604,0.064845
+075,075 Security Dealing Services,no_shipping_wholesale,0.331546,0.472267,0.014673,0.126047
+076,076 Pension funding and other auxiliary insurance services,no_shipping_wholesale,0.212036,0.252806,0.030046,0.010724
+077,077 Fund Management,no_shipping_wholesale,1.085570,1.476931,0.140471,0.250890
+078,078 Real estate,no_shipping_wholesale,0.817625,0.774355,0.012776,-0.056045
+079,079 Ownership of dwellings,no_shipping_wholesale,0.000000,0.000000,0.000000,0.000000
+080,080 Legal services,no_shipping_wholesale,0.369305,0.437533,0.041124,0.027104
+081,"081 Accounting, auditing and tax consultancy services",no_shipping_wholesale,0.315464,0.313650,-0.009168,0.007355
+082,082 Head offices and business representative offices,no_shipping_wholesale,1.762795,1.884817,0.288509,-0.166487
+083,083 Consultancy services,no_shipping_wholesale,0.610111,0.879862,0.015226,0.254525
+084,084 Architectural and engineering services,no_shipping_wholesale,1.163913,1.421974,0.327076,-0.069014
+085,085 Research and development,no_shipping_wholesale,0.483595,0.535903,0.044868,0.007439
+086,086 Advertising and market research,no_shipping_wholesale,0.226426,0.281227,-0.014376,0.069178
+087,087 Specialised design services,no_shipping_wholesale,0.151475,0.180238,0.023474,0.005289
+088,"088 Other professional, scientific and technical services",no_shipping_wholesale,0.035371,0.042692,0.001457,0.005864
+089,089 Veterinary services,no_shipping_wholesale,0.010843,0.018149,-0.000030,0.007336
+090,090 Rental and leasing of tangible assets,no_shipping_wholesale,0.148146,0.131241,0.035077,-0.051982
+091,091 Rental and leasing of intangible assets,no_shipping_wholesale,0.084983,0.052435,0.088768,-0.121316
+092,092 Employment and labour contracting,no_shipping_wholesale,0.662177,0.732272,0.109201,-0.039106
+093,"093 Travel agency, tour operator and reservation services",no_shipping_wholesale,0.102362,0.067684,-0.001609,-0.033069
+094,094 Security and investigation services,no_shipping_wholesale,0.409453,0.403702,0.042501,-0.048252
+095,095 Cleaning and landscape maintenance services,no_shipping_wholesale,0.372485,0.458856,0.067730,0.018642
+096,096 Office administrative and support services,no_shipping_wholesale,0.157854,0.149634,0.018492,-0.026713
+097,"097 Exhibitions, conventions and other events",no_shipping_wholesale,0.092402,0.078971,-0.007613,-0.005818
+098,098 Public administration and defence,no_shipping_wholesale,3.179106,3.102321,-0.051074,-0.025711
+099,099 Education,no_shipping_wholesale,2.965735,2.784898,0.040374,-0.221210
+100,100 Health services,no_shipping_wholesale,2.218310,2.498926,0.126435,0.154181
+101,101 Social services,no_shipping_wholesale,0.498667,0.730675,0.112731,0.119277
+102,102 Arts and entertainment,no_shipping_wholesale,0.146690,0.187417,0.031638,0.009089
+103,103 Recreation and sports,no_shipping_wholesale,0.442284,0.379767,0.038479,-0.100995
+104,104 Member organisations,no_shipping_wholesale,0.227549,0.168222,0.030997,-0.090324
+105,"105 Repair of computers, personal and household goods and vehicles",no_shipping_wholesale,0.114535,0.116358,0.056215,-0.054392
+106,106 Other personal services,no_shipping_wholesale,0.294311,0.383780,0.089350,0.000120
+107,107 Domestic services,no_shipping_wholesale,0.684642,0.729019,0.014959,0.029418

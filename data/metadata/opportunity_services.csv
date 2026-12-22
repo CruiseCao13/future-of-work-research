@@ -1,0 +1,20 @@
+service,prospective_buyer,failure_to_measure,current_substitute,evidence_and_limit,minimum_input,automation_saving,copy_risk_and_defence
+AI implementation,Operations manager,Manual routing minutes,Existing suite,AGC000ETT22000003 taxonomy bundle,Approved examples,Generate mappings,High unless exception rules improve
+AI output verification,Service quality head,Unsupported response rate,Supervisor sample,No narrow model-check phrase hits,Adjudicated cases,Triage claims,High unless error labels are defensible
+Model evaluation,Product release owner,Regressions per version,Vendor benchmark,CPF000ETT22000018 validates an insurance model only,Versioned test set,Suggest edge cases,Medium if private benchmark is maintained
+Data quality assurance,ERP controller,Duplicate order value,Manual reconciliation,Data platform bundles only,Field dictionary,Draft format checks,High without process-specific validation
+Industrial analytics,Plant quality lead,Rework minutes per lot,Spreadsheet chart,Calibration and upkeep as adjacent needs,Process definitions,Summarise shifts,Medium if trusted by line leads
+Predictive maintenance,Maintenance planner,Missed inspections and downtime,Calendar maintenance,HSA000ETT21000049 maintenance only,Service history,Deduplicate work orders,High for dashboards and slower for validated fault rules
+Energy optimisation,Facilities manager,Meter gaps and occupancy-adjusted load,Energy consultant,NEA000ETT22000041 audits only,Peer context and calibrated meter,Flag anomalies,High unless diagnosis is verified
+SME digitalisation,Small wholesaler,Duplicate entries per invoice,SaaS import tool,MKT-C060018 aggregate ICT use only,Redacted sample,Draft data mappings,High where standard connectors work
+Automated financial operations,Financial controller,Unmatched payment balance,ERP rules,IRA000ETT23000004 invoice system only,Approved ledger,Parse inconsistent descriptions,Medium with traceable exceptions
+Procurement intelligence,Equipment supplier bid desk,Hours lost reviewing irrelevant scopes,Free notices,EXP-031 retrieval only,Tender IDs,Extract changes,High without feedback on lost bids
+Supply chain optimisation,Materials planner,Shortages and expedites,ERP reorder points,CCY000ETT25000004 storage and delivery,Lead times and costs,Classify delay text,Medium when policies require approval
+Regulatory reporting,Compliance controller,Unreconciled reporting lines,In-house signoff,CPF000ETT25000017 standards advisory only,Approved templates,Check cross-references,Medium with controls and accountable reviewer
+Technical integration,Software integrator,Failed acceptance cases,Vendor connector,ACR000ETT21000001 platform bundle,Schema and sandbox,Propose test fixtures,High without deployment support
+Robotics maintenance,Robot integrator,Unresolved fault tickets,OEM service,HDB000ETT24000269 robot services only,Supervised service access,Search manuals,Lower for authorised service and high for generic guides
+Equipment servicing,Laboratory operator,Missed calibration dates,OEM contract,HSA000ETT25000001 bundled maintenance,Asset log,Extract expiry dates,High unless integrated with scheduling
+Specialised B2B software,Service contractor,Repeat work-order omissions,Generic ticketing,EMA000ETT24000019 adjacent work only,Access and rollback plan,Draft interfaces,High if incumbent adds feature
+Industry data products,Technical distributor,Duplicate product identifiers,Vendor catalogue,EXP-031 public retrieval analogue,Permitted archive,Link variants,High without corrected history
+Cross-border business services,Importer,Missing shipment documents,Freight agent,HG-jumptrading-8364847 employee evidence only,Authorised checklist,Compare documents,Medium when rule updates need expertise
+Human review,Operations supervisor,False automation approvals,Random sample checks,XW-2B981A433A employee evidence only,Written rubric,Prioritise uncertain cases,High unless the quality standard is scarce

@@ -4,7 +4,7 @@ RSCRIPT ?= Rscript
 export MPLBACKEND = Agg
 export PYTHONHASHSEED = 0
 
-.PHONY: setup collect clean-data validate analyse figures reports test reproduce verify-r monitor
+.PHONY: setup collect clean-data validate analyse figures reports test reproduce verify-r monitor collect-opportunity
 
 setup:
 	$(PYTHON) -m venv .venv
@@ -14,10 +14,14 @@ setup:
 collect:
 	$(P) -m src.collectors.singapore
 
+collect-opportunity:
+	$(P) -m src.opportunity.collect
+
 clean-data:
 	$(P) -m src.singapore clean
 
 validate:
+	$(P) -m src.validation.frozen
 	$(P) -m src.validation.registry
 	$(P) -m src.validation.links
 	$(P) -m src.validation.audit
@@ -30,6 +34,13 @@ analyse:
 	$(P) -m src.comparison.analyse
 	$(P) -m src.profiles
 	$(P) -m src.scenarios.compare
+	$(P) -m src.expansion.analyse
+	$(P) -m src.markets.analyse
+	$(P) -m src.mobility.analyse
+	$(P) -m src.opportunity.tenders
+	$(P) -m src.opportunity.buildings
+	$(P) -m src.opportunity.economics
+	$(P) -m src.opportunity.routes
 
 figures:
 	$(P) -m src.hiring.analyse
@@ -37,6 +48,10 @@ figures:
 	$(P) -m src.industry.analyse --figures
 	$(P) -m src.comparison.figures
 	$(P) -m src.visualisation.singapore
+	$(P) -m src.expansion.analyse
+	$(P) -m src.markets.analyse
+	$(P) -m src.mobility.analyse
+	$(P) -m src.opportunity.figures
 
 reports:
 	$(P) -m src.validation.publication
@@ -51,6 +66,10 @@ verify-r:
 	$(RSCRIPT) --vanilla src/hiring/verify.R
 	$(RSCRIPT) --vanilla src/industry/verify.R
 	$(RSCRIPT) --vanilla src/comparison/verify.R
+	$(RSCRIPT) --vanilla src/expansion/verify.R
+	$(RSCRIPT) --vanilla src/markets/verify.R
+	$(RSCRIPT) --vanilla src/mobility/verify.R
+	$(RSCRIPT) --vanilla src/opportunity/verify.R
 
 monitor:
 	$(P) -m src.monitor

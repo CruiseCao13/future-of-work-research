@@ -1,0 +1,9 @@
+column,age_at_baseline,fixed_effects,coefficient,cluster_se,observations
+1,All,City by year,-0.109,0.020,62395
+2,All,Matched pair,-0.107,0.023,62395
+3,16–20,City by year,-0.121,0.028,25401
+4,16–20,Matched pair,-0.126,0.034,25401
+5,21–25,City by year,-0.099,0.033,25188
+6,21–25,Matched pair,-0.156,0.038,25188
+7,26+,City by year,-0.125,0.033,11806
+8,26+,Matched pair,-0.085,0.056,11806

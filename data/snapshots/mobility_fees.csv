@@ -1,0 +1,13 @@
+programme,group,study,source_id,page,acceptance_sgd,semester1_sgd,semester2_sgd,semester3_sgd,semester4_sgd,fee_sgd,min_months,max_months
+Statistics,Local eligible,PT,MOB-LOCAL,1,10900,0,1852,4905,4905,22562,24,48
+Statistics,International alumni eligible,PT,MOB-INTL,2,10900,0,10028,10464,10464,41856,24,48
+Statistics,International list,PT,MOB-INTL,1,10900,2180,13080,13080,13080,52320,24,48
+Statistics,Local eligible,FT,MOB-LOCAL,1,10900,381,11281,0,0,22562,12,24
+Statistics,International alumni eligible,FT,MOB-INTL,2,10900,10028,20928,0,0,41856,12,24
+Statistics,International list,FT,MOB-INTL,1,10900,15260,26160,0,0,52320,12,24
+DSML,Local eligible,PT,MOB-DSLOCAL,1,10900,0,4942,7012,7012,29866,24,48
+DSML,International alumni eligible,PT,MOB-DSINTL,2,10900,872,11772,11772,11772,47088,24,48
+DSML,International list,PT,MOB-DSINTL,1,10900,3815,14715,14715,14715,58860,24,48
+DSML,Local eligible,FT,MOB-DSLOCAL,1,10900,4033,14933,0,0,29866,12,24
+DSML,International alumni eligible,FT,MOB-DSINTL,2,10900,12644,23544,0,0,47088,12,24
+DSML,International list,FT,MOB-DSINTL,1,10900,18530,29430,0,0,58860,12,24

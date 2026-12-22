@@ -1,0 +1,108 @@
+product,intermediate_m,fixed_capital_m,largest_industry,largest_pct,same_industry_pct,hhi,after_largest_m,outside_m,outside_hhi,largest_external,outside_largest_pct
+001 Agriculture and nursery products,247.662100,0.299300,001 Agriculture and nursery products,52.514979,52.514979,0.325781,117.602400,117.602400,0.221739,065 Food and beverage services,40.286083
+002 Livestock,61.886700,0.452000,004 Food preparations,53.103332,0.000000,0.395155,29.022800,61.886700,0.395155,004 Food preparations,53.103332
+003 Fishing and aquaculture,17.055800,0.042800,065 Food and beverage services,69.916392,0.656668,0.518037,5.131000,16.943800,0.524865,065 Food and beverage services,70.378546
+004 Food preparations,590.065800,0.000000,065 Food and beverage services,68.587419,17.375401,0.504764,185.354900,487.539500,0.695161,065 Food and beverage services,83.010895
+005 Oils and fats,127.648800,0.000000,006 Dairy products,23.217218,22.365584,0.174785,98.012300,99.099400,0.207004,006 Dairy products,29.905832
+006 Dairy products,492.149200,0.000000,006 Dairy products,41.920255,41.920255,0.268713,285.839000,285.839000,0.275644,065 Food and beverage services,39.322416
+007 Other food products n.e.c,1971.105700,0.000000,065 Food and beverage services,48.793654,29.887205,0.333664,1009.331200,1381.997300,0.497049,065 Food and beverage services,69.593081
+008 Beverages and tobacco products,352.210900,0.000000,008 Beverages and tobacco products,52.238758,52.238758,0.336151,168.220300,168.220300,0.277328,065 Food and beverage services,49.036531
+009 Textiles,37.438900,1.134100,054 Wholesale trade,11.840626,0.878231,0.049624,33.005900,37.110100,0.050428,054 Wholesale trade,11.945535
+010 Wearing apparel and fur products,87.381800,0.000000,010 Wearing apparel and fur products,18.916296,18.916296,0.096724,70.852400,70.852400,0.092693,054 Wholesale trade,19.866652
+011 Footwear and leather products,10.550100,0.000000,054 Wholesale trade,18.490820,0.267296,0.072557,8.599300,10.521900,0.072939,054 Wholesale trade,18.540378
+012 Wood and wooden products (except furniture),349.207900,0.355800,066 Publishing,17.815376,6.456698,0.074908,286.995200,326.660600,0.080841,066 Publishing,19.045058
+013 Paper and paper products,542.442800,0.000000,066 Publishing,24.727326,19.272410,0.117875,408.311200,437.901000,0.123881,066 Publishing,30.630576
+014 Printing and reproduction of recorded media,1031.975300,0.000000,054 Wholesale trade,31.289480,2.542619,0.130185,709.075600,1005.736100,0.136385,054 Wholesale trade,32.105808
+015 Petroleum products,20748.246100,0.000000,057 Water transport,47.691101,12.006081,0.262465,10853.179100,18257.194900,0.320357,057 Water transport,54.198178
+016 Basic chemicals and chemical products,1458.636700,0.000000,017 Petrochemicals and petrochemical products,22.153878,15.524908,0.097141,1135.492100,1232.184700,0.102351,017 Petrochemicals and petrochemical products,26.225338
+017 Petrochemicals and petrochemical products,14707.482700,0.000000,017 Petrochemicals and petrochemical products,75.446953,75.446953,0.575756,3611.135200,3611.135200,0.108344,054 Wholesale trade,20.960985
+018 Paints and related products,248.911100,0.000000,066 Publishing,12.643791,5.276663,0.056813,217.439300,235.776900,0.060216,066 Publishing,13.348127
+"019 Detergents, perfumes, cleaning and toilet preparations",1215.332900,0.000000,066 Publishing,24.711920,17.069990,0.116372,915.000800,1007.875700,0.126841,066 Publishing,29.798526
+020 Other chemical products,5395.536500,0.000000,020 Other chemical products,26.713547,26.713547,0.132230,3954.197300,3954.197300,0.113330,"026 Semiconductor devices, electronic components and boards",28.769303
+021 Pharmaceuticals and biological products,949.759600,0.000000,100 Health services,34.342080,32.788571,0.288900,623.592400,638.347000,0.401540,100 Health services,51.095595
+022 Rubber and plastic products,1453.795100,23.310600,045 Medical and dental instruments and supplies,12.714412,7.396400,0.046657,1268.953600,1346.266600,0.048028,045 Medical and dental instruments and supplies,13.729933
+023 Other non-metallic mineral products,1294.081700,11.392400,053 Specialised construction services,36.831732,3.823375,0.269112,817.449000,1244.604100,0.289354,053 Specialised construction services,38.295929
+024 Basic metals,1241.023900,0.661200,025 Fabricated metal products (except machinery and equipment),24.245021,4.059189,0.108434,940.137400,1190.648400,0.116014,025 Fabricated metal products (except machinery and equipment),25.270810
+025 Fabricated metal products (except machinery and equipment),5614.788900,139.042100,053 Specialised construction services,22.504144,8.327597,0.097731,4351.228700,5147.211900,0.108041,053 Specialised construction services,24.548440
+"026 Semiconductor devices, electronic components and boards",11425.548500,0.000000,"026 Semiconductor devices, electronic components and boards",67.350620,67.350620,0.487649,3730.370700,3730.370700,0.319319,027 Computers and peripheral equipment,54.021623
+027 Computers and peripheral equipment,9397.068000,1868.980900,027 Computers and peripheral equipment,54.790387,54.790387,0.361713,4248.378100,4248.378100,0.300964,"069 Computer programming, consultancy and information services",53.526561
+028 Communications equipment,1092.932300,128.870000,028 Communications equipment,19.622652,19.622652,0.092617,878.470000,878.470000,0.083758,068 Telecommunications,19.721755
+029 Consumer electronics,272.634000,20.599500,029 Consumer electronics,25.442828,25.442828,0.138067,203.268200,203.268200,0.131923,068 Telecommunications,26.580105
+"030 Scientific, photographic and optical products",3885.933800,843.441100,"030 Scientific, photographic and optical products",23.975766,23.975766,0.100827,2954.251400,2954.251400,0.074993,"069 Computer programming, consultancy and information services",13.704457
+"031 Electrical industrial apparatus, batteries and accumulators",1331.546700,426.765700,"031 Electrical industrial apparatus, batteries and accumulators",33.480253,33.480253,0.141455,885.741500,885.741500,0.066358,068 Telecommunications,14.297512
+032 Electric wiring and lighting equipment,810.741300,5.964300,"097 Exhibitions, conventions and other events",19.105984,2.691302,0.074982,655.841200,788.921800,0.078422,"097 Exhibitions, conventions and other events",19.634405
+033 Domestic appliances,10.646100,3.793100,068 Telecommunications,37.767821,1.297189,0.180090,6.625300,10.508000,0.184682,068 Telecommunications,38.264180
+034 Other electrical equipment,102.289700,14.074500,034 Other electrical equipment,11.098380,11.098380,0.062705,90.937200,90.937200,0.063754,041 Aircraft and related parts,11.317481
+035 General and special purpose machinery (except oil rigs),3723.012200,673.658800,035 General and special purpose machinery (except oil rigs),19.834571,19.834571,0.087366,2984.568700,2984.568700,0.074730,037 Semiconductor related equipment,19.232869
+"036 Mining, quarrying and construction equipment",3544.644000,248.941000,"036 Mining, quarrying and construction equipment",47.225425,47.225425,0.329369,1870.670800,1870.670800,0.381827,084 Architectural and engineering services,59.767325
+037 Semiconductor related equipment,7896.669800,1595.898200,037 Semiconductor related equipment,54.231762,54.231762,0.404608,3614.166600,3614.166600,0.527510,"026 Semiconductor devices, electronic components and boards",69.600629
+038 Installation of industrial machinery and equipment,1949.834300,0.000000,084 Architectural and engineering services,35.955045,8.042119,0.244150,1248.770500,1793.026300,0.281073,084 Architectural and engineering services,39.099471
+039 Land transport equipment,160.412800,1.953300,039 Land transport equipment,68.896497,68.896497,0.497323,49.894000,49.894000,0.234126,"105 Repair of computers, personal and household goods and vehicles",38.277949
+040 Ships and boats,4339.167000,613.437800,040 Ships and boats,57.655640,57.655640,0.379389,1837.392500,1837.392500,0.261965,057 Water transport,34.078353
+041 Aircraft and related parts,1474.052000,104.481600,041 Aircraft and related parts,66.267045,66.267045,0.504618,497.241300,497.241300,0.575491,098 Public administration and defence,71.623013
+042 Transport equipment n.e.c,333.293700,0.036300,098 Public administration and defence,93.827126,6.168373,0.884158,20.573800,312.734900,0.999904,098 Public administration and defence,99.995204
+043 Furniture (except of stone),434.526200,156.102300,053 Specialised construction services,23.326465,10.955013,0.118971,333.166600,386.923800,0.134909,053 Specialised construction services,26.196269
+044 Jewellery and related articles,47.088900,0.000000,024 Basic metals,29.151456,13.130483,0.157369,33.361800,40.905900,0.185690,024 Basic metals,33.557751
+045 Medical and dental instruments and supplies,1190.578800,1070.327200,100 Health services,52.754954,7.728779,0.320631,562.489500,1098.561600,0.369577,100 Health services,57.173790
+046 Other manufacturing,601.991600,146.131900,046 Other manufacturing,15.497974,15.497974,0.069697,508.695100,508.695100,0.063970,095 Cleaning and landscape maintenance services,12.311717
+047 Electricity,14215.876300,0.000000,"026 Semiconductor devices, electronic components and boards",14.609657,7.814562,0.057559,12138.985600,13104.967800,0.060545,"026 Semiconductor devices, electronic components and boards",15.848118
+048 Gas,2005.828200,0.000000,047 Electricity,57.963788,13.141868,0.363077,843.174200,1742.224900,0.458366,047 Electricity,66.733864
+049 Water and sewerage,2047.411900,0.000000,098 Public administration and defence,28.058726,6.893127,0.109986,1472.934200,1906.281200,0.121394,098 Public administration and defence,30.136042
+"050 Waste collection, treatment and disposal services",3974.527800,0.000000,"050 Waste collection, treatment and disposal services",29.847744,29.847744,0.170943,2788.220900,2788.220900,0.166326,098 Public administration and defence,35.029943
+051 Building construction,0.000000,34269.075400,,,,,0.000000,0.000000,,,
+052 Civil engineering works,46.367900,11349.794000,098 Public administration and defence,64.895758,0.000000,0.537606,16.277100,46.367900,0.537606,098 Public administration and defence,64.895758
+053 Specialised construction services,41023.649800,0.000000,051 Building construction,41.529884,24.230833,0.258498,23986.575700,31083.277600,0.347998,051 Building construction,54.811061
+054 Wholesale trade,32524.274600,6052.304900,054 Wholesale trade,8.261440,8.261440,0.037149,29837.301300,29837.301300,0.036031,017 Petrochemicals and petrochemical products,8.015712
+055 Retail trade,2308.079300,18.968000,054 Wholesale trade,17.339838,11.089359,0.095362,1907.862100,2052.128100,0.105077,054 Wholesale trade,19.502545
+056 Land transport,7269.453100,0.000000,098 Public administration and defence,31.563888,3.809641,0.202585,4974.931100,6992.513000,0.217381,098 Public administration and defence,32.813983
+057 Water transport,64450.418200,0.000000,057 Water transport,65.861455,65.861455,0.496196,22002.435000,22002.435000,0.535619,054 Wholesale trade,71.973392
+058 Air transport,4048.561200,0.000000,058 Air transport,39.270457,39.270457,0.246552,2458.672700,2458.672700,0.250361,054 Wholesale trade,48.619017
+059 Land transport supporting services,1345.960400,0.000000,056 Land transport,27.812089,16.135014,0.148374,971.620700,1128.789500,0.173943,056 Land transport,33.162933
+060 Water transport supporting services,9228.183800,0.000000,060 Water transport supporting services,41.063362,41.063362,0.238811,5438.781300,5438.781300,0.202075,054 Wholesale trade,31.419778
+061 Air transport supporting services,1812.892100,0.000000,058 Air transport,29.611470,16.918299,0.167695,1276.068100,1506.181600,0.201478,058 Air transport,35.641386
+"062 Cargo handling, warehousing and other support services",22350.286900,0.000000,"062 Cargo handling, warehousing and other support services",39.433228,39.433228,0.245693,13536.847200,13536.847200,0.245874,054 Wholesale trade,41.917938
+063 Postal and courier services,2699.216800,0.000000,063 Postal and courier services,29.963558,29.963558,0.162840,1890.435400,1890.435400,0.148944,"069 Computer programming, consultancy and information services",27.540856
+064 Accommodation,1249.034600,0.000000,060 Water transport supporting services,11.722021,0.488906,0.049981,1102.622500,1242.928000,0.050449,060 Water transport supporting services,11.779612
+065 Food and beverage services,7691.889200,0.000000,057 Water transport,18.053017,6.204311,0.067543,6303.271100,7214.660500,0.072399,057 Water transport,19.247172
+066 Publishing,14140.562700,186.619800,"069 Computer programming, consultancy and information services",63.183495,7.562778,0.417598,5206.061000,13071.143400,0.482032,"069 Computer programming, consultancy and information services",68.352870
+067 Media entertainment,5053.131500,0.000000,054 Wholesale trade,33.167494,27.524047,0.213101,3377.134400,3662.305200,0.261470,054 Wholesale trade,45.763447
+068 Telecommunications,6951.880000,0.000000,068 Telecommunications,34.122560,34.122560,0.161033,4579.720600,4579.720600,0.102764,"069 Computer programming, consultancy and information services",24.822527
+"069 Computer programming, consultancy and information services",52473.531200,8651.924200,"069 Computer programming, consultancy and information services",64.173278,64.173278,0.423943,18799.545900,18799.545900,0.094443,054 Wholesale trade,16.987590
+070 Banking and finance,23023.919900,0.000000,078 Real estate,18.997226,3.857862,0.082364,18650.013900,22135.688800,0.087496,078 Real estate,19.759521
+071 Financial services (except insurance and pension funding),12836.148600,0.000000,098 Public administration and defence,13.586706,1.985938,0.061390,11092.138800,12581.230700,0.063493,098 Public administration and defence,13.861997
+072 Life insurance and reinsurance,36.401200,0.000000,072 Life insurance and reinsurance,100.000000,100.000000,1.000000,0.000000,0.000000,,,
+073 General insurance and reinsurance,2891.336300,0.000000,054 Wholesale trade,24.678845,16.031556,0.111186,2177.787900,2427.810100,0.121243,054 Wholesale trade,29.390618
+074 Other auxiliary financial services,8491.634900,0.000000,071 Financial services (except insurance and pension funding),23.541080,20.128000,0.174259,6492.612300,6782.438600,0.209648,071 Financial services (except insurance and pension funding),29.473508
+075 Security Dealing Services,3815.791500,0.000000,054 Wholesale trade,42.825812,2.945190,0.264341,2181.647800,3703.409200,0.279707,054 Wholesale trade,44.125389
+076 Pension funding and other auxiliary insurance services,4323.623900,0.000000,072 Life insurance and reinsurance,78.677489,19.265369,0.656369,921.905200,3490.661800,0.950054,072 Life insurance and reinsurance,97.451970
+077 Fund Management,6471.742400,0.000000,071 Financial services (except insurance and pension funding),36.268094,15.812236,0.216256,4124.564800,5448.415200,0.269844,071 Financial services (except insurance and pension funding),43.080006
+078 Real estate,31078.277600,13408.170500,054 Wholesale trade,15.957256,3.388949,0.060791,26119.037300,30025.050700,0.063900,054 Wholesale trade,16.517009
+079 Ownership of dwellings,0.000000,0.000000,,,,,0.000000,0.000000,,,
+080 Legal services,2165.362800,264.729600,071 Financial services (except insurance and pension funding),27.297075,5.362880,0.157377,1574.282100,2049.237000,0.172508,071 Financial services (except insurance and pension funding),28.843940
+"081 Accounting, auditing and tax consultancy services",3002.386300,0.000000,071 Financial services (except insurance and pension funding),21.037213,0.914046,0.089261,2370.767900,2974.943100,0.090831,071 Financial services (except insurance and pension funding),21.231277
+082 Head offices and business representative offices,17309.788700,0.000000,"069 Computer programming, consultancy and information services",23.983389,6.467342,0.105482,13158.314800,16190.305500,0.115792,"069 Computer programming, consultancy and information services",25.641727
+083 Consultancy services,10939.651200,0.000000,054 Wholesale trade,24.158135,7.073070,0.117684,8296.835500,10165.882000,0.130487,054 Wholesale trade,25.996915
+084 Architectural and engineering services,10166.184500,48.870600,078 Real estate,25.458572,5.062725,0.140035,7578.019100,9651.498500,0.152524,078 Real estate,26.816203
+085 Research and development,201.577800,10848.679900,085 Research and development,100.000000,100.000000,1.000000,0.000000,0.000000,,,
+086 Advertising and market research,19532.055700,0.000000,054 Wholesale trade,37.958745,2.480179,0.197593,12117.932500,19047.625800,0.207124,054 Wholesale trade,38.924133
+087 Specialised design services,3164.275400,0.000000,098 Public administration and defence,29.058311,10.056419,0.150617,2244.790400,2846.062600,0.173679,098 Public administration and defence,32.307265
+"088 Other professional, scientific and technical services",3644.484400,0.000000,"069 Computer programming, consultancy and information services",22.915409,0.407292,0.138323,2809.335900,3629.640700,0.139440,"069 Computer programming, consultancy and information services",23.009123
+089 Veterinary services,7.054600,0.000000,002 Livestock,71.726250,0.000000,0.588791,1.994600,7.054600,0.588791,002 Livestock,71.726250
+090 Rental and leasing of tangible assets,5833.920000,0.000000,057 Water transport,31.368190,6.505423,0.167192,4003.924900,5454.398800,0.186426,057 Water transport,33.550812
+091 Rental and leasing of intangible assets,6617.648700,0.000000,054 Wholesale trade,34.937850,0.651171,0.187965,4305.584500,6574.556500,0.190395,054 Wholesale trade,35.166847
+092 Employment and labour contracting,6062.646900,0.000000,092 Employment and labour contracting,24.159423,24.159423,0.121330,4597.946400,4597.946400,0.109465,078 Real estate,24.417166
+"093 Travel agency, tour operator and reservation services",155.688900,0.000000,071 Financial services (except insurance and pension funding),25.385689,18.459055,0.162822,116.166200,126.950200,0.193638,071 Financial services (except insurance and pension funding),31.132444
+094 Security and investigation services,2761.715800,0.000000,"069 Computer programming, consultancy and information services",30.624552,6.652593,0.200169,1915.952700,2577.990100,0.224637,"069 Computer programming, consultancy and information services",32.807073
+095 Cleaning and landscape maintenance services,5038.030800,0.000000,078 Real estate,16.606826,10.942785,0.068435,4201.373800,4486.729900,0.071188,078 Real estate,18.647367
+096 Office administrative and support services,1733.126900,0.000000,098 Public administration and defence,22.730811,2.533750,0.106072,1339.173100,1689.213800,0.110983,098 Public administration and defence,23.321725
+"097 Exhibitions, conventions and other events",1665.724600,0.000000,071 Financial services (except insurance and pension funding),29.298853,4.230759,0.150046,1177.686400,1595.251800,0.161645,071 Financial services (except insurance and pension funding),30.593177
+098 Public administration and defence,3253.697200,0.000000,098 Public administration and defence,25.176362,25.176362,0.120695,2434.534600,2434.534600,0.102366,078 Real estate,21.254814
+099 Education,1684.537800,0.000000,098 Public administration and defence,28.674097,25.540887,0.161456,1201.511800,1254.291900,0.173556,098 Public administration and defence,38.509856
+100 Health services,4725.691000,0.000000,100 Health services,73.110777,73.110777,0.550190,1270.701600,1270.701600,0.216751,085 Research and development,41.630096
+101 Social services,367.075000,0.000000,098 Public administration and defence,74.415610,17.338882,0.587500,93.913900,303.428300,0.815817,098 Public administration and defence,90.024925
+102 Arts and entertainment,900.415300,0.000000,067 Media entertainment,19.347361,11.590307,0.098616,726.208700,796.054400,0.108980,067 Media entertainment,21.883756
+103 Recreation and sports,786.897700,0.000000,099 Education,16.299781,6.562225,0.085767,658.635100,735.259700,0.093305,099 Education,17.444530
+104 Member organisations,370.550800,0.000000,083 Consultancy services,27.292830,4.201016,0.146775,269.417000,354.983900,0.158007,083 Consultancy services,28.489686
+"105 Repair of computers, personal and household goods and vehicles",2046.169000,0.000000,098 Public administration and defence,16.245994,0.655586,0.074314,1713.748500,2032.754600,0.075255,098 Public administration and defence,16.353204
+106 Other personal services,278.325100,0.000000,099 Education,25.420453,11.562809,0.119490,207.573600,246.142900,0.135684,099 Education,28.744075
+107 Domestic services,0.000000,0.000000,,,,,0.000000,0.000000,,,

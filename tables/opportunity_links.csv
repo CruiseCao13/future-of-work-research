@@ -1,0 +1,137 @@
+ad_id,frame,route,review,signal,tight
+HG-adyen-8098410,legacy,Risk analyst,False,False,False
+HG-adyen-8258553,legacy,Risk analyst,False,False,False
+HG-agoda-8229408,legacy,Data scientist,False,False,False
+HG-airtrunk-8223029003,legacy,Field service engineer,False,False,False
+HG-binance-5002563101,legacy,Data analyst,False,False,False
+HG-binance-5002565101,legacy,Data scientist,False,False,False
+HG-binance-5002729101,legacy,Data scientist,False,False,False
+HG-binance-5004445101,legacy,Data analyst,False,False,False
+HG-binance-5005422101,legacy,Risk analyst,False,False,False
+HG-binance-5009522101,legacy,Data scientist,False,False,False
+HG-binance-5024711101,legacy,Data analyst,False,False,False
+HG-binance-5027208101,legacy,Operations analyst,False,False,False
+HG-boku-6115608004,legacy,Data analyst,False,False,False
+HG-capco-8384835,legacy,Business analyst,False,False,False
+HG-capco-8384842,legacy,Data analyst,False,False,False
+HG-firmus-5291459008,legacy,Project engineer,True,False,False
+HG-gravitonresearchcapital-8593672002,legacy,Operations analyst,True,False,False
+HG-janestreet-8958228002,legacy,Procurement officer,True,False,False
+HG-moneysmart-8355216,legacy,Operations executive,True,False,False
+HG-neteasegames-5224876007,legacy,Data analyst,False,False,False
+HG-neteasegames-5224881007,legacy,Operations executive,False,False,False
+HG-nscaleoperationsukltd-4904465101,legacy,Reliability engineer,False,False,False
+HG-okx-7575853003,legacy,Data scientist,False,False,False
+HG-point72-7001158002,legacy,Data scientist,True,False,False
+HG-point72-7045995002,legacy,Data scientist,False,False,False
+HG-schonfeld-8185691,legacy,Operations executive,False,False,False
+HG-squarepointcapital-8222472,legacy,Procurement analyst,False,False,False
+HG-stripe-8186442,legacy,Data analyst,False,False,False
+HG-stripe-8186445,legacy,Reliability engineer,False,False,False
+HG-stripe-8282171,legacy,Reliability engineer,False,False,False
+HG-temus-5413431008,legacy,Quality engineer,True,False,False
+HG-temus-5417859008,legacy,Business analyst,True,False,False
+HG-temus-5430881008,legacy,Business analyst,True,False,False
+HG-temus-5457843008,legacy,Business analyst,False,False,False
+HG-temus-5473978008,legacy,Business analyst,False,False,False
+HG-towerresearchcapital-8000037,legacy,Reliability engineer,False,False,False
+HG-towerresearchcapital-8129569,legacy,Reliability engineer,False,False,False
+HG-towerresearchcapital-8175995,legacy,Operations executive,True,False,False
+HG-trustbank-7792231003,legacy,Data scientist,False,False,False
+HG-ultimagenomics-6301955004,legacy,Field service engineer,True,False,False
+HG-yipitdata-4568876,legacy,Data analyst,True,False,False
+HL-GoToGroup-082497b7-361d-47f1-a6cd-7232354cbdb6,legacy,Data scientist,False,False,False
+HL-GoToGroup-4f1bb852-bb69-4290-8a68-2bdc5e043ea5,legacy,Data scientist,False,False,False
+HL-GoToGroup-aa6a3e24-a0a9-4aa1-aaa7-415518531c38,legacy,Data scientist,False,False,False
+HL-GoToGroup-dd5c54c3-da1f-4837-9727-83ecffa05c4c,legacy,Data scientist,False,False,False
+HL-GoToGroup-e0f7d539-8a97-4b12-875d-04cc4231a1f9,legacy,Data scientist,False,False,False
+HL-GoToGroup-e5c7656c-3f32-461c-9c5b-073e0b58f2f0,legacy,Data scientist,False,False,False
+HL-GoToGroup-ef836b64-d5cb-4202-bf98-51d89c91bd02,legacy,Data scientist,False,False,False
+HL-crypto-7983ff1a-dd4a-45c2-9f6a-dda28ccca9ce,legacy,Data analyst,True,False,False
+HL-csit-38fd3cdf-f3ed-4c30-b4e5-6c76d4f611be,legacy,Data scientist,False,False,False
+HL-csit-450fba92-18cb-42d5-b802-1130abc565ef,legacy,Reliability engineer,False,False,False
+HL-csit-bf258cfa-b275-4279-9972-295a5ec728f3,legacy,Reliability engineer,False,False,False
+HL-csit-d951f2e3-e5af-4f5e-9d5a-9bb0866fcc65,legacy,Field service engineer,False,False,False
+HL-lalamove-06c50a2e-f6dc-4da3-8158-112240c09485,legacy,Operations executive,True,False,False
+HL-lalamove-1387c30c-6468-47e6-9ea3-ae3478221a84,legacy,Operations executive,True,False,False
+HL-lalamove-e50207ca-046c-4b5a-b3f1-978a01bc3fd8,legacy,Operations executive,True,False,False
+HL-lalamove-f8d617ce-dce0-4b94-8f6e-c4e1cdc0ff4f,legacy,Operations executive,True,False,False
+HL-veeva-873c7161-8ff9-413d-abb4-25a79cb1fa9f,legacy,Data analyst,False,False,False
+XW-022CAE3ACC,archive,Operations executive,False,False,False
+XW-09C663DDEC,archive,Business analyst,False,False,False
+XW-0A4F333368,archive,Operations analyst,True,False,True
+XW-0B55080731,archive,Procurement officer,True,False,True
+XW-0EB3F117A7,archive,Operations executive,False,False,False
+XW-0F38F73E69,archive,Data analyst,False,False,False
+XW-13005E5AB7,archive,Business analyst,False,False,False
+XW-1539402CCE,archive,Quality engineer,True,False,True
+XW-1EDFD4028E,archive,Data analyst,False,False,False
+XW-1F9C67A760,archive,Quality engineer,True,True,True
+XW-21D7B06BCC,archive,Data analyst,True,False,False
+XW-2B981A433A,archive,Quality engineer,True,True,True
+XW-2D36BDF281,archive,Data analyst,False,False,False
+XW-2E20348FA7,archive,Project engineer,True,False,False
+XW-2E28CFC280,archive,Project engineer,True,False,False
+XW-2F4AC69761,archive,Field service engineer,True,False,True
+XW-2FAEF9B092,archive,Project engineer,True,False,True
+XW-32DEA379BC,archive,Project engineer,False,False,False
+XW-34D9F10E3A,archive,Field service engineer,True,False,False
+XW-39EA1E6FFE,archive,Business analyst,True,False,True
+XW-43A187750E,archive,Procurement officer,True,False,False
+XW-44293CFAF0,archive,Data analyst,False,False,False
+XW-5115C61321,archive,Operations executive,True,False,False
+XW-556C042577,archive,Business analyst,True,True,True
+XW-5DBB864487,archive,Operations executive,True,True,True
+XW-61ED814D64,archive,Procurement officer,True,False,True
+XW-6CD96FB815,archive,Project engineer,True,False,False
+XW-6D1524DD13,archive,Operations executive,True,False,True
+XW-6E51C826C0,archive,Quality engineer,True,False,True
+XW-6ECE7C80F9,archive,Project engineer,True,False,False
+XW-7306643489,archive,Business analyst,True,True,False
+XW-73F92A5645,archive,Operations executive,True,True,True
+XW-7482D00413,archive,Business analyst,False,False,False
+XW-770EF9AED8,archive,Business analyst,True,False,False
+XW-7ACBB58C74,archive,Business analyst,False,False,False
+XW-7AE37F8782,archive,Business analyst,True,False,True
+XW-857D6E1CF5,archive,Data scientist,True,False,True
+XW-8D7A41DB04,archive,Operations executive,True,False,True
+XW-94D39EFCD6,archive,Business analyst,True,False,True
+XW-96B02DDB17,archive,Operations executive,True,False,True
+XW-9C95782DD0,archive,Operations executive,True,True,False
+XW-9D535B7F72,archive,Data scientist,False,False,False
+XW-A8CC9BDA53,archive,Operations executive,True,True,False
+XW-A93B7A782C,archive,Field service engineer,True,False,False
+XW-AC314E5477,archive,Operations executive,True,False,True
+XW-ADFA6A0495,archive,Quality engineer,True,False,False
+XW-B04A621F96,archive,Field service engineer,True,False,False
+XW-B096E76144,archive,Data scientist,False,False,False
+XW-B26FFE7D67,archive,Field service engineer,True,False,False
+XW-B6670EDEE4,archive,Quality engineer,True,False,True
+XW-B8493EF347,archive,Quality engineer,False,False,False
+XW-B94ED4B66B,archive,Business analyst,False,False,False
+XW-BAEC7C0A67,archive,Data scientist,True,True,True
+XW-BC3A1CD01D,archive,Business analyst,True,False,False
+XW-BE92C85119,archive,Data scientist,True,False,False
+XW-BEF6198B27,archive,Project engineer,True,False,False
+XW-BF130861EA,archive,Operations analyst,True,True,True
+XW-C1DE2C479E,archive,Quality engineer,True,False,False
+XW-C5505A08C2,archive,Operations executive,True,False,True
+XW-C5C5E12237,archive,Field service engineer,True,False,False
+XW-C87CC279A2,archive,Field service engineer,True,False,False
+XW-C97B3EF587,archive,Field service engineer,True,False,False
+XW-CB00DD6F7C,archive,Data scientist,True,False,True
+XW-CCD7818D09,archive,Business analyst,True,False,False
+XW-CFAB82BA89,archive,Risk analyst,True,False,True
+XW-D589C3361D,archive,Quality engineer,True,False,False
+XW-D68D36BB29,archive,Business analyst,True,False,False
+XW-E167738BC1,archive,Business analyst,True,False,False
+XW-E59CEA178E,archive,Field service engineer,True,True,True
+XW-E66E7628AA,archive,Data scientist,False,False,False
+XW-E8B71B97DD,archive,Field service engineer,True,False,False
+XW-EF0097C521,archive,Business analyst,True,False,True
+XW-EFAA2A5566,archive,Project engineer,True,False,True
+XW-F578036101,archive,Business analyst,True,False,False
+XW-F70B0D22E5,archive,Quality engineer,True,False,False
+XW-F8F87FF946,archive,Data scientist,True,False,False
+XW-FC2C7AA240,archive,Procurement officer,True,False,True
+XW-FEC3D611C5,archive,Project engineer,True,False,False

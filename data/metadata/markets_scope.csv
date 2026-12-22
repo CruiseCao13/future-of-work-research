@@ -1,0 +1,36 @@
+activity,io,account_link,vacancy_proxy,occupation,entry_test,service_hypothesis,failure_risk
+Electricity and power systems,047,Electricity industry,,electrical engineer,Reconcile outage log with meter readings,Asset exception checks,Operator approval
+Energy storage,031,Batteries mixed with electrical apparatus,manufacturing,electrical engineer,Document converter acceptance criteria,Telemetry quality testing,Battery warranty access
+Energy trading,,,,,Reconcile interval settlement against meter revisions,Settlement exception queue,Market data rights
+Oil and gas,015,Petroleum products exclude upstream,"petroleum, chemical and pharmaceutical products",chemical engineer (petroleum),Reconcile inventory by custody transfer,Loss measurement,Commodity cycle
+Commodity trading,054,Whole of wholesale trade,wholesale trade,oil/bunker trader,Explain quantity and price differences,Trade document checks,Counterparty access
+Industrial automation,035,Machinery proxy,"fabricated metal products, machinery and equipment",automation engineer,Diagnose line stoppage,Downtime coding,Site access
+Robotics,035,Machinery includes non-robotics,"fabricated metal products, machinery and equipment",automation technician,Compare commanded and actual cycle times,Integration acceptance tests,Vendor lock-in
+Semiconductor manufacturing,026,Chips with components and boards,"electronic, computer and optical products",semi-conductor engineer,Trace process excursions,Calibration records,Fab qualification
+Semiconductor equipment,037,Semiconductor-related equipment,"fabricated metal products, machinery and equipment",industrial machinery/tools engineer,Interpret tool fault histories,Service record reconciliation,Vendor contracts
+Precision engineering,025,Fabricated metal proxy,"fabricated metal products, machinery and equipment",machining/tooling technician,Measure rework against tolerances,Inspection data audit,Gauge calibration
+Advanced manufacturing,035,Machinery proxy,manufacturing,manufacturing engineer,Validate production yield,Defect taxonomy,Quality approval
+Data centres,,,it and other information services,data centre engineer,Escalate alarms under an approved procedure,Work-order reconciliation,Shifts and rights to work
+AI infrastructure,,,it and other information services,it infrastructure specialist,Account for unused compute capacity,Usage record validation,Incumbent cloud tools
+Cloud computing,069,Programming and information services,it and other information services,cloud specialist,Trace cost by owner and workload,Invoice variance checks,Native features
+Enterprise software,069,Programming and information services,it and other information services,software developer,Reproduce a failed transaction,Migration testing,Customer data access
+Financial services,071,Excludes insurance and pensions,financial services,financial analyst,Document a control failure,Report tie-out,Access controls
+Asset management,077,Fund management,financial services,fund/portfolio manager,Reconcile valuation differences,Model input checks,Fiduciary controls
+Insurance,073,General insurance and reinsurance only,insurance services,insurance underwriter,Classify claim exceptions,Submission checks,Private data
+Risk management,,,financial and insurance services,compliance officer/risk analyst (financial),Trace evidence through a decision,Control testing,Independence
+Quantitative finance,,,financial services,financial product structurer,Reproduce a signal without leakage,Dataset revision tracking,Research credentials
+Banking,070,Banking and finance,financial services,financial analyst,Reconcile repayment schedules,Source document checks,Regulated approval
+Supply chain management,062,Cargo and warehousing proxy,other transport and storage services,logistics/production planner,Explain stockout root causes,Supplier exception reporting,Incomplete histories
+International trade,054,Wholesale proxy,wholesale trade,trade broker,Map shipment to invoice,Discrepancy ageing,Cross-border data rights
+Maritime shipping,057,Water transport,water transport and supporting services,ship charterer,Explain port delays,Delay reconciliation,Freight cycle
+Logistics,062,Cargo and warehousing proxy,other transport and storage services,logistics/production planner,Trace missing scans,Missed delivery review,Thin margins
+Procurement,,,,purchasing agent,Tie order to receipt and invoice,Vendor master clean-up,Supplier relationships
+Railway and transport operations,056,All land transport,land transport and supporting services,rolling stock engineering technician,Triage repeated anomalies,Failure classification,Safety case
+Infrastructure asset management,,,,maintenance planner,Explain repeat work orders,Maintenance register audit,Operational clearance
+Healthcare services,100,Health services,health and social services,diagnostic radiographer,Reconcile scheduling exceptions,Capacity reporting,Privacy and credentials
+Professional services,083,Consultancy subset,professional services,management consultant,Defend cost variance,Review exception evidence,Client acquisition
+Industrial maintenance,038,Installation adjacent to maintenance,manufacturing,maintenance planner,Verify equipment history,Service record repair,Reserved maintenance
+Environmental services,050,Waste services only,,environmental engineer,Check weighing record anomalies,Waste reconciliation,Licensing and measurement
+Education technology,,,,ict business process consultant/business analyst,Trace learning assessment errors,Course data QA,Budget and privacy
+Architectural and engineering services,084,Joint industry,architectural and engineering services,civil engineer,Trace conflicting revisions,Drawing metadata checks,Professional liability
+Accounting and audit,081,Includes tax consultancy,"legal, accounting and management services",auditor (accounting),Link ledger exceptions to documents,Evidence preparation,Independence and liability

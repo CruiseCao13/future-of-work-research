@@ -1,5 +1,13 @@
 # Resume the study
 
+## Resume from v0.2.0
+
+Check [the release](updates/release-0.2.0.md), [current experiments](RESEARCH_STATUS.md) and [decision priorities](RESEARCH_BACKLOG.md). Repeat the baseline steps below against the current branch. Confirm a clean pre-run Git tree and the 40-input ledger. The [Phase II method](methodology/opportunities.md) describes optional dated collection. Current Workable data are incomplete. Check access terms and supplier rate limits before a fresh transfer. The three HRP snapshots lack worksites and remain outside ad totals.
+
+The next experiment number is **EXP-033**. Before viewing new results, freeze dated buyer or employer eligibility, an explicit benchmark and a rule for abandoning the test. The first priority is a held-out review of access signals with comparable current employers. Never infer sponsor willingness. No outreach is authorised by the automated workflow.
+
+## Reproduction and vintage controls
+
 1. Read [the checkpoint](research_state.json), [coverage](RESEARCH_STATUS.md) and [open problems](RESEARCH_BACKLOG.md). Check the current branch and the latest release before editing. Create a feature branch for a new vintage.
 2. Use Python 3.13. Run `make setup`, `make reproduce` and `make verify-r` with base R installed. Confirm tables and registries are unchanged. See [validation tolerances](methodology/validation.md).
 3. Use `make monitor` to compare the current eight open datasets with the released vintage. Review methodology fingerprints and all historical revisions. Move the reviewed packet into a new dated snapshot only after approval and update the pinned catalogue, scripts, tests, reports and changelog together. Preserve the previous version.

@@ -19,6 +19,12 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **C-ILO** · International Labour Organization / ILOSTAT. [Wages and Working Time Statistics (COND). Average monthly earnings of employees by sex and currency (EAR_EMTA_SEX_CUR_NB_A)](https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&lang=en&type=label&format=.csv). 2021.
 - **C-SSOC** · Singapore Department of Statistics. [SSOC 2024 Classification Structure](https://www.singstat.gov.sg/files/b4cb5e81-91bd-4b21-9745-e09383ee6d8e.xlsx). 2024 classification.
 - **C-ISCO** · Singapore Department of Statistics. [SSOC 2024 and ISCO-08 Correspondence Tables](https://www.singstat.gov.sg/files/64fec1e2-8a1f-426b-87f7-07b29aae61b3.xlsx). 2024 classification.
+- **X-W** · Workable. [Jobs by Workable XML feed, fully parsed Singapore-tagged records](https://www.workable.com/boards/workable.xml). Feed dates 2021–2026.
+- **X-GUIDE** · Workable. [Utilizing the XML job feed](https://help.workable.com/hc/en-us/articles/4420464031767-Utilizing-the-XML-job-feed). As retrieved.
+- **X-ARCH** · Open Government Products. [Careersgovsg jobs data, README and disclaimer](https://github.com/opengovsg/careersgovsg-jobs-data). As retrieved.
+- **X-P06** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/7c572d116f6efdbcd54fbe4dc2c5066b1c20a593/data/job-listings.json). 2026-06-19.
+- **X-P09** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/e293034979858a01d43038838003a2719fd023c6/data/job-listings.json). 2026-09-22.
+- **X-P12** · Open Government Products. [Singapore public service role archive, HRP subset](https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/33ce1d1c38e8ae573145cd442ecbfdb58d17d452/data/job-listings.json). 2026-12-22.
 - **HG-okx** · OKX. [OKX public job postings](https://boards-api.greenhouse.io/v1/boards/okx/jobs?content=true). 2026-12-22.
 - **HG-stripe** · Stripe. [Stripe public job postings](https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true). 2026-12-22.
 - **HG-adyen** · Adyen. [Adyen public job postings](https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true). 2026-12-22.
@@ -131,6 +137,63 @@ Contains information from the data.gov.sg datasets listed below, accessed 22 Dec
 - **IQFAB** · Ministry of Digital Development and Information. [Opening Address at the National Quantum Federated Foundry Industry Day](https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-the-national-quantum-federated-foundry--nqff--industry-day/). 2026.
 - **IAMAT** · Applied Materials. [Annual report on Form 10-K for the fiscal year ended October 25, 2026](https://ir.appliedmaterials.com/static-files/0fc05645-c9dc-4413-91ff-c7c654827cbd). Fiscal 2024–2026.
 - **IAMAT25** · Applied Materials. [Annual report for the fiscal year ended October 26, 2025](https://ir.appliedmaterials.com/static-files/115198bd-424c-4a9e-9e40-6f4ce2497e81). Fiscal 2025.
+- **MKT-17833** · Singapore Department of Statistics. [Total Use Table At Purchasers' Prices, 2019](https://tablebuilder.singstat.gov.sg/table/CT/17833). 2019.
+- **MKT-C060017** · Singapore Department of Statistics. [Total Use Table At Purchasers' Prices, 2023](https://tablebuilder.singstat.gov.sg/table/CT/C060017). 2023.
+- **MKT-C060018** · Singapore Department of Statistics. [Domestic Use Table At Basic Prices, 2023](https://tablebuilder.singstat.gov.sg/table/CT/C060018). 2023.
+- **MKT-M015731** · Singapore Department of Statistics. [Gross Domestic Product At Current Prices, By Industry (SSIC 2020), Annual](https://tablebuilder.singstat.gov.sg/table/TS/M015731). 2016–2025 extract.
+- **MKT-M016011** · Singapore Department of Statistics. [Compensation Of Employees By Industry At Current Prices, Annual](https://tablebuilder.singstat.gov.sg/table/TS/M016011). 2016–2025 extract.
+- **MKT-M015811** · Singapore Department of Statistics and Ministry of Manpower. [Value Added Per Worker At Current Prices, By Industry (SSIC 2020), Annual](https://tablebuilder.singstat.gov.sg/table/TS/M015811). 2016–2025 extract.
+- **MKT-M015771** · Singapore Department of Statistics and Ministry of Manpower. [Changes In Value Added Per Worker In Chained (2015) Dollars, By Industry (SSIC 2020), Annual](https://tablebuilder.singstat.gov.sg/table/TS/M015771). 2016–2025 extract.
+- **MKT-EQ** · Equinix, Inc.. [Form 10-K for year ended 31 December 2025](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000032/eqix-20251231.htm). FY2023–FY2025.
+- **MKT-EMC** · Energy Market Company. [Market Players](https://www.home.emcsg.com/about-the-market/Market-Players). 22 December 2026.
+- **MKT-MY** · Micron Technology. [Automation Technician](https://careers.micron.com/careers/job/45568317). 22 December 2026.
+- **MKT-DC3** · Equinix, Inc.. [Data Center Critical Facilities Engineer III](https://careers.equinix.com/data-center-critical-facilities-engineer-iii/job/JR-162907). 22 December 2026.
+- **MKT-DC4** · Equinix, Inc.. [Data Center Critical Facilities IV](https://careers.equinix.com/data-center-critical-facilities-iv/job/JR-165115). 22 December 2026.
+- **MKT-M601481** · Singapore Department of Statistics. [Key Indicators By Detailed Industry In All Services Industries, Annual](https://tablebuilder.singstat.gov.sg/table/TS/M601481). 2019, 2022 and 2024.
+- **MOB-BLS** · US Bureau of Labor Statistics. [34.7 percent of business establishments born in 2013 were still operating in 2023](https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm). March 2013 to March 2023.
+- **MOB-ALLEN** · Explorations in Economic History. [Engels’ pause: Technical change, capital accumulation, and inequality in the British industrial revolution](https://www.nuff.ox.ac.uk/Users/Allen/engelspause.pdf). 1760–1900.
+- **MOB-SPIN** · National Bureau of Economic Research. [Technology Adoption and Productivity Growth: Evidence from Industrialization in France](https://doi.org/10.3386/w27503). First Industrial Revolution.
+- **MOB-GRID** · National Bureau of Economic Research. [Does Electricity Drive Structural Transformation? Evidence from the United States](https://doi.org/10.3386/w26477). 1910–1940.
+- **MOB-BOT** · National Bureau of Economic Research. [Robots and Jobs: Evidence from US Labor Markets](https://doi.org/10.3386/w23285). 1990–2007.
+- **MOB-OFFICE** · National Bureau of Economic Research. [Computerization of White Collar Jobs](https://doi.org/10.3386/w29866). 2007 and 2010–2016 postings.
+- **MOB-NET** · Quarterly Journal of Economics. [The Skill Complementarity of Broadband Internet](https://doi.org/10.1093/qje/qjv028). Public broadband rollout.
+- **MOB-CLOUD** · National Bureau of Economic Research. [The Impact of Cloud Computing and AI on Industry Dynamics and Concentration](https://doi.org/10.3386/w32811). Cloud computing and AI adoption.
+- **MOB-FISH** · Quarterly Journal of Economics. [The Digital Provide: Information (Technology), Market Performance, and Welfare in the South Indian Fisheries Sector](https://doi.org/10.1162/qjec.122.3.879). 1997–2001.
+- **MOB-APP** · National Bureau of Economic Research. [Flexible Pay and Labor Supply: Evidence from Uber’s Instant Pay](https://doi.org/10.3386/w33177). Instant Pay rollout.
+- **MOB-NETWORK** · National Bureau of Economic Research. [Labor Market Networks and Recovery from Mass Layoffs: Evidence from the Great Recession Period](https://doi.org/10.3386/w21262). 2005–2012.
+- **MOB-STEM** · National Bureau of Economic Research. [STEM Careers and the Changing Skill Requirements of Work](https://doi.org/10.3386/w25065). Early career by cohort.
+- **MOB-PATENT** · National Bureau of Economic Research. [Technology and Labor Displacement: Evidence from Linking Patents with Worker-Level Data](https://doi.org/10.3386/w31846). Linked patent and worker data.
+- **MOB-ONLINE** · National Bureau of Economic Research. [Can Online Delivery Increase Access to Education?](https://doi.org/10.3386/w22754). Georgia Tech online MSCS admissions.
+- **MOB-PHONE** · Quarterly Journal of Economics. [Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telephone Operation](https://www.dpgross.com/papers/answering-call-automation.pdf). 1920–1940.
+- **MOB-IFS** · Institute for Fiscal Studies. [The earnings returns to postgraduate degrees in the UK](https://ifs.org.uk/publications/earnings-returns-postgraduate-degrees-uk). Age 35 estimates.
+- **MOB-NUS** · National University of Singapore. [MSc Statistics, prospective students](https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/). AY2027/28.
+- **MOB-LOCAL** · National University of Singapore. [MSc Statistics fees for local students](https://www.stat.nus.edu.sg/wp-content/uploads/sites/8/2026/10/Tuition-Fees-Structure-for-Local-Students_-AY2027-Intake_3.pdf). AY2027/28.
+- **MOB-INTL** · National University of Singapore. [MSc Statistics fees for international students](https://www.stat.nus.edu.sg/wp-content/uploads/sites/8/2026/07/Tuition-Fees-Structure-for-International-Students_-AY2027-Intake_2.pdf). AY2027/28.
+- **MOB-DSML** · National University of Singapore. [MSc Data Science and Machine Learning, prospective students](https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/). AY2027/28.
+- **MOB-DSFAQ** · National University of Singapore. [MSc Data Science and Machine Learning, frequently asked questions](https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/msc-dsml-faq/). AY2027/28.
+- **MOB-DSLOCAL** · National University of Singapore. [MSc Data Science and Machine Learning fees for local students](https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/10/MDSML-AY2027-Local-Students.pdf). AY2027/28.
+- **MOB-DSINTL** · National University of Singapore. [MSc Data Science and Machine Learning fees for international students](https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/05/MDSML-AY2027-International-Students.pdf). AY2027/28.
+- **MOB-OECD** · OECD. [Taxing Wages 2026, Table 1.3](https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html). 2025 average wage, single adult without children.
+- **MOB-USA** · Electronic Code of Federal Regulations. [8 CFR 214.2(h)(4), H-1B specialty occupation](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2). Checked 2026-12-22.
+- **MOB-GBR** · UK Government. [Skilled Worker visa overview](https://www.gov.uk/skilled-worker-visa). Checked 2026-12-22.
+- **MOB-DEU** · German federal government. [EU Blue Card](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card). Checked 2026-12-22.
+- **MOB-CHE** · Swiss authorities. [Working in Switzerland as a foreign national](https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/). Checked 2026-12-22.
+- **MOB-NLD** · Immigration and Naturalisation Service. [Highly skilled migrant](https://ind.nl/en/residence-permits/work/highly-skilled-migrant). Checked 2026-12-22.
+- **MOB-CAN** · Immigration, Refugees and Citizenship Canada. [Find out if you need a work permit](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/need-permit.html). Checked 2026-12-22.
+- **MOB-AUS** · Australian Department of Home Affairs. [Visa options for skilled sponsored workers](https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/learn-about-sponsoring/visa-options). Checked 2026-12-22.
+- **MOB-CHN** · People’s Government of Beijing Municipality. [Employment of foreign workers, municipal guidance](https://english.beijing.gov.cn/12345hotline/faqs/all/202509/t20250925_4210197.html). Checked 2026-12-22.
+- **MOB-HKG** · Hong Kong Immigration Department. [General Employment Policy](https://www.immd.gov.hk/eng/services/visas/GEP.html). Checked 2026-12-22.
+- **MOB-JPN** · Ministry of Foreign Affairs of Japan. [Working visa](https://www.mofa.go.jp/j_info/visit/visa/long/visa1.html). Checked 2026-12-22.
+- **MOB-KOR** · Consulate General of the Republic of Korea in Toronto. [E-7 visa instructions, professional and other designated activities](https://www.mofa.go.kr/ca-toronto-ko/brd/m_5390/view.do?seq=1231182). Checked 2026-12-22.
+- **MOB-ARE** · UAE Government. [Work visa](https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-in-the-uae). Checked 2026-12-22.
+- **O-awards** · Ministry of Finance. [Government Procurement via GeBIZ](https://data.gov.sg/datasets/d_acde1106003906a75c3fa052592f2fcb/view). 2021-04-01 to 2026-03-31.
+- **O-energy2018** · Building and Construction Authority. [Listing of Building Energy Performance Data for Commercial Buildings](https://data.gov.sg/datasets/d_16e7a5921aef24f610f808b16d1480ce/view). 2018-01-01 to 2018-12-31.
+- **O-energy2020** · Building and Construction Authority. [Listing of Building Energy Performance Data 2020](https://data.gov.sg/datasets/d_e86d8a219d0936dbb321ade068a381da/view). 2020-01-01 to 2020-12-31.
+- **O-energy2019** · Building and Construction Authority. [Listing of Building Energy Performance Data 2019](https://data.gov.sg/datasets/d_58ef51877ac0e3018292f6de814af5f7/view). 2019-01-01 to 2019-12-31.
+- **O-MOF** · Ministry of Finance. [Procurement processes](https://www.mof.gov.sg/policies/government-procurement/procurement-processes/). Current at retrieval.
+- **O-MOM** · Ministry of Manpower. [Can a work pass holder work in multiple jobs?](https://www.mom.gov.sg/faq/work-pass-general/can-a-work-pass-holder-work-in-multiple-jobs). Current at retrieval.
+- **O-MTI** · Ministry of Trade and Industry. [Employment dynamics of firms in Singapore: Young firms versus older firms](https://www.mti.gov.sg/-/media/MTI/Legislation/Public-Consultations/2018/Employment-Dynamics-of-Firms-in-Singapore-Young-Firms-vs-Older-Firms/ba1_2q18.pdf?la=en). 2011 to 2016.
+- **O-UP** · OpenAI and Upwork. [The Rebundling of Freelance Work in the AI Age](https://cdn.openai.com/pdf/openai-upwork-full-report.pdf). Price comparisons through April 2026.
 - **S-vacancies** · Ministry of Manpower. [Number of Job Vacancy by Industry and Occupation - Quarterly](https://data.gov.sg/datasets/d_d3f02543c4d0dd197c56637eefc32624/view). 1998-01-01 to 2026-06-30.
 - **S-rates** · Ministry of Manpower. [Job Vacancy Rate by Industry - Quarterly](https://data.gov.sg/datasets/d_fe705c7af162331d36cc31193f8f50c9/view). 1998-01-01 to 2026-06-30.
 - **S-wages** · Ministry of Manpower. [Resident Occupational Wages, June 2025](https://data.gov.sg/datasets/d_9917e751f7498502f70052a940a3f312/view). 2025-06-01 to 2025-06-30.

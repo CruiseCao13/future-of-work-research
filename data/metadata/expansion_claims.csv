@@ -1,0 +1,9 @@
+claim_id,report,claim,source_ids,locator,calculation
+X01,38,"Workable selection, exclusions, linkage and platform scope",X-W;X-GUIDE,Complete job elements through interrupted response. Guide sections Using the XML feed and FAQs,data/metadata/expansion_screen.csv and data/metadata/expansion_edges.csv
+X02,38,Entry signals and employer concentration under changing samples,X-W,"Retained clusters, strict city and sensitivity subsets",tables/expansion_sensitivity.csv
+X03,38,Invitations missed by tags and early titles,X-W,"Strict city 2026, excluding interns. Context labels in data/metadata/expansion_context.csv",tables/expansion_invitations.csv
+X04,38,Sponsorship language and status conditions,X-W,"Representative texts, specific cases with XW posting IDs",data/metadata/expansion_sponsorship.csv and data/metadata/expansion_access.csv
+X05,38,Numeric SGD pay selection and mixed time units,X-W,Representative ID join to monetary review,data/metadata/expansion_pay.csv and data/processed/expansion_ads.csv
+X06,38,HRP tag sensitivity to trainee composition and zero-year ranges,X-ARCH;X-P06;X-P09;X-P12,Official publisher repository copies. HRP distinct job and posting pairs within each archive,tables/expansion_public.csv
+X07,38,Movement of public posting identifiers across observation dates,X-P06;X-P09;X-P12,Intersections of adjacent dated HRP ID sets,data/snapshots/expansion_overlap.csv
+X08,38,Practical opportunity cases and conflicting experience conditions,X-W,"XW-8B239E643A, XW-E59CEA178E, XW-BAEC7C0A67, XW-BF130861EA, XW-5A8A500825, XW-556C042577, XW-2F4AC69761, XW-31FAB2CB0C",tables/expansion_fields.csv and linked advert evidence reviewed at acquisition

@@ -1,0 +1,5 @@
+version,path,sha256
+2026-12-22,data/snapshots/mobility_fees.csv,8fab410a842f2dc7cfe3e6ebc0383342ee10228dcfd5d87b6631398649545afc
+2026-12-22,data/snapshots/mobility_operator.csv,1dc6990110907805f4111b0e4b2da0521da48e7da9c9951290c9966fc8368cc8
+2026-12-22,data/snapshots/mobility_survival.csv,2203abcbeeee88a5a4751d8b7d9d6b1d462017ff5eff96a2400d02b3e4f70d3c
+2026-12-22,data/snapshots/mobility_tax.csv,b87ba609a802c3df3a8b501849949e9ed352f9a64bb19983158156f2742bba13

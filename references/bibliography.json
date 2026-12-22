@@ -354,6 +354,162 @@
     }
   },
   {
+    "id": "X-W",
+    "title": "Jobs by Workable XML feed, fully parsed Singapore-tagged records",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Workable"
+      }
+    ],
+    "URL": "https://www.workable.com/boards/workable.xml",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X-GUIDE",
+    "title": "Utilizing the XML job feed",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Workable"
+      }
+    ],
+    "URL": "https://help.workable.com/hc/en-us/articles/4420464031767-Utilizing-the-XML-job-feed",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X-ARCH",
+    "title": "Careersgovsg jobs data, README and disclaimer",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Open Government Products"
+      }
+    ],
+    "URL": "https://github.com/opengovsg/careersgovsg-jobs-data",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X-P06",
+    "title": "Singapore public service role archive, HRP subset",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Open Government Products"
+      }
+    ],
+    "URL": "https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/7c572d116f6efdbcd54fbe4dc2c5066b1c20a593/data/job-listings.json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X-P09",
+    "title": "Singapore public service role archive, HRP subset",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Open Government Products"
+      }
+    ],
+    "URL": "https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/e293034979858a01d43038838003a2719fd023c6/data/job-listings.json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "X-P12",
+    "title": "Singapore public service role archive, HRP subset",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Open Government Products"
+      }
+    ],
+    "URL": "https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/33ce1d1c38e8ae573145cd442ecbfdb58d17d452/data/job-listings.json",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
     "id": "HG-okx",
     "title": "OKX public job postings",
     "type": "webpage",
@@ -2738,6 +2894,1386 @@
       }
     ],
     "URL": "https://ir.appliedmaterials.com/static-files/115198bd-424c-4a9e-9e40-6f4ce2497e81",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-17833",
+    "title": "Total Use Table At Purchasers' Prices, 2019",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/CT/17833",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-C060017",
+    "title": "Total Use Table At Purchasers' Prices, 2023",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/CT/C060017",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-C060018",
+    "title": "Domestic Use Table At Basic Prices, 2023",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/CT/C060018",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-M015731",
+    "title": "Gross Domestic Product At Current Prices, By Industry (SSIC 2020), Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/TS/M015731",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-M016011",
+    "title": "Compensation Of Employees By Industry At Current Prices, Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/TS/M016011",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-M015811",
+    "title": "Value Added Per Worker At Current Prices, By Industry (SSIC 2020), Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics and Ministry of Manpower"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/TS/M015811",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-M015771",
+    "title": "Changes In Value Added Per Worker In Chained (2015) Dollars, By Industry (SSIC 2020), Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics and Ministry of Manpower"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/TS/M015771",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-EQ",
+    "title": "Form 10-K for year ended 31 December 2025",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Equinix, Inc."
+      }
+    ],
+    "URL": "https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000032/eqix-20251231.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-EMC",
+    "title": "Market Players",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Energy Market Company"
+      }
+    ],
+    "URL": "https://www.home.emcsg.com/about-the-market/Market-Players",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-MY",
+    "title": "Automation Technician",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Micron Technology"
+      }
+    ],
+    "URL": "https://careers.micron.com/careers/job/45568317",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-DC3",
+    "title": "Data Center Critical Facilities Engineer III",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Equinix, Inc."
+      }
+    ],
+    "URL": "https://careers.equinix.com/data-center-critical-facilities-engineer-iii/job/JR-162907",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-DC4",
+    "title": "Data Center Critical Facilities IV",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Equinix, Inc."
+      }
+    ],
+    "URL": "https://careers.equinix.com/data-center-critical-facilities-iv/job/JR-165115",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MKT-M601481",
+    "title": "Key Indicators By Detailed Industry In All Services Industries, Annual",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Singapore Department of Statistics"
+      }
+    ],
+    "URL": "https://tablebuilder.singstat.gov.sg/table/TS/M601481",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-BLS",
+    "title": "34.7 percent of business establishments born in 2013 were still operating in 2023",
+    "type": "report",
+    "author": [
+      {
+        "literal": "US Bureau of Labor Statistics"
+      }
+    ],
+    "URL": "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-ALLEN",
+    "title": "Engels’ pause: Technical change, capital accumulation, and inequality in the British industrial revolution",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Explorations in Economic History"
+      }
+    ],
+    "URL": "https://www.nuff.ox.ac.uk/Users/Allen/engelspause.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.eeh.2009.04.004"
+  },
+  {
+    "id": "MOB-SPIN",
+    "title": "Technology Adoption and Productivity Growth: Evidence from Industrialization in France",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w27503",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w27503"
+  },
+  {
+    "id": "MOB-GRID",
+    "title": "Does Electricity Drive Structural Transformation? Evidence from the United States",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w26477",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w26477"
+  },
+  {
+    "id": "MOB-BOT",
+    "title": "Robots and Jobs: Evidence from US Labor Markets",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w23285",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w23285"
+  },
+  {
+    "id": "MOB-OFFICE",
+    "title": "Computerization of White Collar Jobs",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w29866",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w29866"
+  },
+  {
+    "id": "MOB-NET",
+    "title": "The Skill Complementarity of Broadband Internet",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Quarterly Journal of Economics"
+      }
+    ],
+    "URL": "https://doi.org/10.1093/qje/qjv028",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1093/qje/qjv028",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-CLOUD",
+    "title": "The Impact of Cloud Computing and AI on Industry Dynamics and Concentration",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w32811",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w32811"
+  },
+  {
+    "id": "MOB-FISH",
+    "title": "The Digital Provide: Information (Technology), Market Performance, and Welfare in the South Indian Fisheries Sector",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Quarterly Journal of Economics"
+      }
+    ],
+    "URL": "https://doi.org/10.1162/qjec.122.3.879",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1162/qjec.122.3.879",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          7,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-APP",
+    "title": "Flexible Pay and Labor Supply: Evidence from Uber’s Instant Pay",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w33177",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w33177"
+  },
+  {
+    "id": "MOB-NETWORK",
+    "title": "Labor Market Networks and Recovery from Mass Layoffs: Evidence from the Great Recession Period",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w21262",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w21262"
+  },
+  {
+    "id": "MOB-STEM",
+    "title": "STEM Careers and the Changing Skill Requirements of Work",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w25065",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w25065"
+  },
+  {
+    "id": "MOB-PATENT",
+    "title": "Technology and Labor Displacement: Evidence from Linking Patents with Worker-Level Data",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w31846",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w31846"
+  },
+  {
+    "id": "MOB-ONLINE",
+    "title": "Can Online Delivery Increase Access to Education?",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National Bureau of Economic Research"
+      }
+    ],
+    "URL": "https://doi.org/10.3386/w22754",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.3386/w22754"
+  },
+  {
+    "id": "MOB-PHONE",
+    "title": "Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telephone Operation",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Quarterly Journal of Economics"
+      }
+    ],
+    "URL": "https://www.dpgross.com/papers/answering-call-automation.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1093/qje/qjae005",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-IFS",
+    "title": "The earnings returns to postgraduate degrees in the UK",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Institute for Fiscal Studies"
+      }
+    ],
+    "URL": "https://ifs.org.uk/publications/earnings-returns-postgraduate-degrees-uk",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-NUS",
+    "title": "MSc Statistics, prospective students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-LOCAL",
+    "title": "MSc Statistics fees for local students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.stat.nus.edu.sg/wp-content/uploads/sites/8/2026/10/Tuition-Fees-Structure-for-Local-Students_-AY2027-Intake_3.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-INTL",
+    "title": "MSc Statistics fees for international students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.stat.nus.edu.sg/wp-content/uploads/sites/8/2026/07/Tuition-Fees-Structure-for-International-Students_-AY2027-Intake_2.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-DSML",
+    "title": "MSc Data Science and Machine Learning, prospective students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-DSFAQ",
+    "title": "MSc Data Science and Machine Learning, frequently asked questions",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/msc-dsml-faq/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-DSLOCAL",
+    "title": "MSc Data Science and Machine Learning fees for local students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/10/MDSML-AY2027-Local-Students.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-DSINTL",
+    "title": "MSc Data Science and Machine Learning fees for international students",
+    "type": "report",
+    "author": [
+      {
+        "literal": "National University of Singapore"
+      }
+    ],
+    "URL": "https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/05/MDSML-AY2027-International-Students.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-OECD",
+    "title": "Taxing Wages 2026, Table 1.3",
+    "type": "report",
+    "author": [
+      {
+        "literal": "OECD"
+      }
+    ],
+    "URL": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "DOI": "10.1787/3a5169ef-en"
+  },
+  {
+    "id": "MOB-USA",
+    "title": "8 CFR 214.2(h)(4), H-1B specialty occupation",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Electronic Code of Federal Regulations"
+      }
+    ],
+    "URL": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-GBR",
+    "title": "Skilled Worker visa overview",
+    "type": "report",
+    "author": [
+      {
+        "literal": "UK Government"
+      }
+    ],
+    "URL": "https://www.gov.uk/skilled-worker-visa",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-DEU",
+    "title": "EU Blue Card",
+    "type": "report",
+    "author": [
+      {
+        "literal": "German federal government"
+      }
+    ],
+    "URL": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-CHE",
+    "title": "Working in Switzerland as a foreign national",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Swiss authorities"
+      }
+    ],
+    "URL": "https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-NLD",
+    "title": "Highly skilled migrant",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Immigration and Naturalisation Service"
+      }
+    ],
+    "URL": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-CAN",
+    "title": "Find out if you need a work permit",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Immigration, Refugees and Citizenship Canada"
+      }
+    ],
+    "URL": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/need-permit.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-AUS",
+    "title": "Visa options for skilled sponsored workers",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Australian Department of Home Affairs"
+      }
+    ],
+    "URL": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/learn-about-sponsoring/visa-options",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-CHN",
+    "title": "Employment of foreign workers, municipal guidance",
+    "type": "report",
+    "author": [
+      {
+        "literal": "People’s Government of Beijing Municipality"
+      }
+    ],
+    "URL": "https://english.beijing.gov.cn/12345hotline/faqs/all/202509/t20250925_4210197.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-HKG",
+    "title": "General Employment Policy",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Hong Kong Immigration Department"
+      }
+    ],
+    "URL": "https://www.immd.gov.hk/eng/services/visas/GEP.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-JPN",
+    "title": "Working visa",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Foreign Affairs of Japan"
+      }
+    ],
+    "URL": "https://www.mofa.go.jp/j_info/visit/visa/long/visa1.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-KOR",
+    "title": "E-7 visa instructions, professional and other designated activities",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Consulate General of the Republic of Korea in Toronto"
+      }
+    ],
+    "URL": "https://www.mofa.go.kr/ca-toronto-ko/brd/m_5390/view.do?seq=1231182",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MOB-ARE",
+    "title": "Work visa",
+    "type": "report",
+    "author": [
+      {
+        "literal": "UAE Government"
+      }
+    ],
+    "URL": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-in-the-uae",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-awards",
+    "title": "Government Procurement via GeBIZ",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_acde1106003906a75c3fa052592f2fcb/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-energy2018",
+    "title": "Listing of Building Energy Performance Data for Commercial Buildings",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Building and Construction Authority"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_16e7a5921aef24f610f808b16d1480ce/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-energy2020",
+    "title": "Listing of Building Energy Performance Data 2020",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Building and Construction Authority"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_e86d8a219d0936dbb321ade068a381da/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-energy2019",
+    "title": "Listing of Building Energy Performance Data 2019",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Building and Construction Authority"
+      }
+    ],
+    "URL": "https://data.gov.sg/datasets/d_58ef51877ac0e3018292f6de814af5f7/view",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-MOF",
+    "title": "Procurement processes",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ],
+    "URL": "https://www.mof.gov.sg/policies/government-procurement/procurement-processes/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-MOM",
+    "title": "Can a work pass holder work in multiple jobs?",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Manpower"
+      }
+    ],
+    "URL": "https://www.mom.gov.sg/faq/work-pass-general/can-a-work-pass-holder-work-in-multiple-jobs",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-MTI",
+    "title": "Employment dynamics of firms in Singapore: Young firms versus older firms",
+    "type": "report",
+    "author": [
+      {
+        "literal": "Ministry of Trade and Industry"
+      }
+    ],
+    "URL": "https://www.mti.gov.sg/-/media/MTI/Legislation/Public-Consultations/2018/Employment-Dynamics-of-Firms-in-Singapore-Young-Firms-vs-Older-Firms/ba1_2q18.pdf?la=en",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "O-UP",
+    "title": "The Rebundling of Freelance Work in the AI Age",
+    "type": "report",
+    "author": [
+      {
+        "literal": "OpenAI and Upwork"
+      }
+    ],
+    "URL": "https://cdn.openai.com/pdf/openai-upwork-full-report.pdf",
     "accessed": {
       "date-parts": [
         [
