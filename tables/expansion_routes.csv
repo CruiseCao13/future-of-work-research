@@ -1,0 +1,16 @@
+group,n,posters,largest,largest_n,hhi,entry_tag,body_cue,either,agreed,either_pct,equal_poster_pct,title_early,senior,numeric_text,candidate_floor,candidate_floor_ge3,bachelor_tag,degree_text,communication,management,certifications,sgd,contract,internship,remote,regional,strict,multi,pass_or_status_text,affirmative,explicit_restriction
+Business analyst,9,6,Fuku,3,0.209877,1,0,1,0,11.111111,16.666667,0,2,5,4,4,4,3,9,1,1,0,2,0,0,0,9,0,0,0,0
+Data analyst,3,3,Royal Ocean Marine,1,0.333333,0,0,0,0,0.0,0.0,0,2,2,1,1,2,0,3,0,0,0,0,0,0,0,3,0,0,0,0
+Data engineer,7,5,Fuku,2,0.22449,0,0,0,0,0.0,0.0,0,1,3,3,2,4,2,3,0,0,0,3,0,0,0,7,0,0,0,0
+Data scientist,6,3,Fuku,2,0.333333,0,1,1,0,16.666667,16.666667,1,1,3,2,1,3,1,2,0,0,0,2,0,0,0,6,0,0,0,0
+Field service engineer,3,3,Sécheron Hasler Group,1,0.333333,1,0,1,0,33.333333,33.333333,0,0,2,2,2,1,0,3,0,0,0,1,0,0,0,3,0,1,0,1
+IT support,4,3,Xcellink Pte Ltd,2,0.375,3,1,3,1,75.0,66.666667,0,0,1,0,0,0,0,1,2,0,0,2,0,0,0,4,0,0,0,0
+Laboratory analyst,1,1,Cariflex,1,1.0,1,0,1,0,100.0,100.0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Operations analyst,2,1,Fuku,2,1.0,0,1,1,0,50.0,50.0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0
+Operations executive,7,4,Fuku,3,0.306122,0,2,2,0,28.571429,20.833333,1,0,3,3,0,0,1,4,1,0,0,0,0,0,0,7,0,0,0,0
+Process technician,1,1,Cariflex,1,1.0,0,1,1,0,100.0,100.0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+Procurement officer,3,1,VDL Enabling Technologies Group (Singapore),3,1.0,0,0,0,0,0.0,0.0,0,0,3,3,1,3,2,2,0,0,0,0,0,0,0,3,0,0,0,0
+Project coordinator,1,1,Fuku,1,1.0,0,0,0,0,0.0,0.0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0
+Project engineer,2,1,Fuku,2,1.0,0,0,0,0,0.0,0.0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,2,0,0,0,0
+Quality engineer,6,5,VDL Enabling Technologies Group (Singapore),2,0.222222,1,1,2,0,33.333333,40.0,0,1,5,3,2,3,1,3,0,0,0,0,0,0,0,6,0,0,0,0
+Risk analyst,1,1,SHIELD,1,1.0,0,0,0,0,0.0,0.0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0
